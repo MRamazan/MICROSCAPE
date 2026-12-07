@@ -1,0 +1,1526 @@
+{
+  "schema_version": 1,
+  "binding": "Hero GLB. Resolve by specimen root and node name, with glTF extras as optional confirmation. Preview shares names, but uses separate node indices and simplified bounds.",
+  "coordinates": "Parent-local glTF Y-up authoring scale and x,y,z,w rotation. local_bounds is relative to the instance node and encloses its movable subtree. own_mesh_local_bounds measures its own geometry only.",
+  "shared_knowledge_join": "Join anatomy_type_id to anatomy.json#anatomy_by_id for shared synonyms, shape, biological function, facts and source references.",
+  "restore": "Reattach the node to parent_node, then assign its saved local position, quaternion and scale to restore the authored pose. Use transforms converted into the consuming engine's basis and units. Resolve spatial directions from the active viewer at runtime.",
+  "instances": [
+    {
+      "specimen_id": "animal-cell",
+      "instance_id": "membrane",
+      "anatomy_type_id": "plasma-membrane",
+      "english_name": "Plasma membrane",
+      "visual_color_name": "lavender",
+      "material_colors": [
+        {
+          "material_name": "Lavender membrane",
+          "base_color_linear_rgba": [
+            0.13286831974983215,
+            0.07323895394802094,
+            0.38005632162094116,
+            1
+          ],
+          "srgb_hex": "#664CA6"
+        }
+      ],
+      "parent_node": "animal_cell",
+      "parent_instance_id": null,
+      "mesh_binding": {
+        "node_name": "membrane",
+        "gltf_node_index": 6,
+        "gltf_mesh_index": 6,
+        "gltf_mesh_name": "membrane_mesh"
+      },
+      "original_local_transform": {
+        "translation": [
+          0,
+          -0.5374068021774292,
+          -0.11931455135345459
+        ],
+        "rotation_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "original_local_transform_blender": {
+        "translation": [
+          0.0,
+          0.11931455135345459,
+          -0.5374068021774292
+        ],
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "local_bounds": {
+        "min": [
+          -3.39866304397583,
+          -0.612406849861145,
+          -2.9167652130126953
+        ],
+        "max": [
+          3.39866304397583,
+          0.6124069690704346,
+          2.9167652130126953
+        ]
+      },
+      "own_mesh_local_bounds": {
+        "min": [
+          -3.39866304397583,
+          -0.612406849861145,
+          -2.9167652130126953
+        ],
+        "max": [
+          3.39866304397583,
+          0.612406849861145,
+          2.9167652130126953
+        ]
+      },
+      "selectable": true,
+      "extractable": true,
+      "supports_detailed_inspection": true,
+      "associated_child_instances": [],
+      "related_instance_ids": [
+        "cytoplasm",
+        "fibers"
+      ],
+      "triangles": 12076,
+      "pivot_max_center_error": 5.960464477539063e-08
+    },
+    {
+      "specimen_id": "animal-cell",
+      "instance_id": "cytoplasm",
+      "anatomy_type_id": "cytoplasm",
+      "english_name": "Cytoplasm",
+      "visual_color_name": "blue",
+      "material_colors": [
+        {
+          "material_name": "Blue cytoplasm",
+          "base_color_linear_rgba": [
+            0.03310476616024971,
+            0.10653922706842422,
+            0.2049017697572708,
+            1
+          ],
+          "srgb_hex": "#335C7D"
+        }
+      ],
+      "parent_node": "animal_cell",
+      "parent_instance_id": null,
+      "mesh_binding": {
+        "node_name": "cytoplasm",
+        "gltf_node_index": 1,
+        "gltf_mesh_index": 1,
+        "gltf_mesh_name": "cytoplasm_mesh"
+      },
+      "original_local_transform": {
+        "translation": [
+          0,
+          -0.4799157381057739,
+          -0.11434996128082275
+        ],
+        "rotation_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "original_local_transform_blender": {
+        "translation": [
+          0.0,
+          0.11434996128082275,
+          -0.4799157381057739
+        ],
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "local_bounds": {
+        "min": [
+          -3.201920986175537,
+          -0.519915759563446,
+          -2.7363791465759277
+        ],
+        "max": [
+          3.201920986175537,
+          0.5199158787727356,
+          2.7363791465759277
+        ]
+      },
+      "own_mesh_local_bounds": {
+        "min": [
+          -3.201920986175537,
+          -0.519915759563446,
+          -2.7363791465759277
+        ],
+        "max": [
+          3.201920986175537,
+          0.519915759563446,
+          2.7363791465759277
+        ]
+      },
+      "selectable": false,
+      "extractable": false,
+      "supports_detailed_inspection": false,
+      "associated_child_instances": [],
+      "related_instance_ids": [
+        "membrane",
+        "fibers"
+      ],
+      "triangles": 2086,
+      "pivot_max_center_error": 5.960464477539063e-08
+    },
+    {
+      "specimen_id": "animal-cell",
+      "instance_id": "nucleus",
+      "anatomy_type_id": "nucleus",
+      "english_name": "Nucleus",
+      "visual_color_name": "violet and deep violet",
+      "material_colors": [
+        {
+          "material_name": "Violet nucleus",
+          "base_color_linear_rgba": [
+            0.15487249195575714,
+            0.011645430698990822,
+            0.34239163994789124,
+            1
+          ],
+          "srgb_hex": "#6E1C9E"
+        },
+        {
+          "material_name": "Deep violet nucleolus",
+          "base_color_linear_rgba": [
+            0.05087608844041824,
+            0.0027089782524853945,
+            0.13286831974983215,
+            1
+          ],
+          "srgb_hex": "#400966"
+        }
+      ],
+      "parent_node": "animal_cell",
+      "parent_instance_id": null,
+      "mesh_binding": {
+        "node_name": "nucleus",
+        "gltf_node_index": 12,
+        "gltf_mesh_index": 12,
+        "gltf_mesh_name": "nucleus_mesh"
+      },
+      "original_local_transform": {
+        "translation": [
+          0.25,
+          0.5275728702545166,
+          -0.800000011920929
+        ],
+        "rotation_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "original_local_transform_blender": {
+        "translation": [
+          0.25,
+          0.800000011920929,
+          0.5275728702545166
+        ],
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "local_bounds": {
+        "min": [
+          -1.0149999856948853,
+          -0.47742706537246704,
+          -0.89000004529953
+        ],
+        "max": [
+          1.0149999856948853,
+          0.4774271547794342,
+          0.8899999856948853
+        ]
+      },
+      "own_mesh_local_bounds": {
+        "min": [
+          -1.0149999856948853,
+          -0.47742706537246704,
+          -0.89000004529953
+        ],
+        "max": [
+          1.0149999856948853,
+          0.4774271249771118,
+          0.8899999856948853
+        ]
+      },
+      "selectable": true,
+      "extractable": true,
+      "supports_detailed_inspection": true,
+      "associated_child_instances": [
+        "nucleolus"
+      ],
+      "related_instance_ids": [
+        "nucleolus",
+        "er"
+      ],
+      "triangles": 8624,
+      "pivot_max_center_error": 4.470348358154297e-08
+    },
+    {
+      "specimen_id": "animal-cell",
+      "instance_id": "nucleolus",
+      "anatomy_type_id": "nucleolus",
+      "english_name": "Nucleolus",
+      "visual_color_name": "deep violet",
+      "material_colors": [
+        {
+          "material_name": "Deep violet nucleolus",
+          "base_color_linear_rgba": [
+            0.05087608844041824,
+            0.0027089782524853945,
+            0.13286831974983215,
+            1
+          ],
+          "srgb_hex": "#400966"
+        }
+      ],
+      "parent_node": "nucleus",
+      "parent_instance_id": "nucleus",
+      "mesh_binding": {
+        "node_name": "nucleolus",
+        "gltf_node_index": 11,
+        "gltf_mesh_index": 11,
+        "gltf_mesh_name": "nucleolus_mesh"
+      },
+      "original_local_transform": {
+        "translation": [
+          0,
+          0.09242713451385498,
+          0
+        ],
+        "rotation_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "original_local_transform_blender": {
+        "translation": [
+          0.0,
+          0.0,
+          0.09242713451385498
+        ],
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "local_bounds": {
+        "min": [
+          -0.3699999153614044,
+          -0.3400000035762787,
+          -0.3399999439716339
+        ],
+        "max": [
+          0.36999988555908203,
+          0.3400000035762787,
+          0.3399999439716339
+        ]
+      },
+      "own_mesh_local_bounds": {
+        "min": [
+          -0.3699999153614044,
+          -0.3400000035762787,
+          -0.3399999439716339
+        ],
+        "max": [
+          0.36999988555908203,
+          0.3400000035762787,
+          0.3399999439716339
+        ]
+      },
+      "selectable": true,
+      "extractable": false,
+      "supports_detailed_inspection": true,
+      "associated_child_instances": [],
+      "related_instance_ids": [
+        "nucleus",
+        "ribosomes_free",
+        "ribosomes_er"
+      ],
+      "triangles": 840,
+      "pivot_max_center_error": 1.4901161193847656e-08
+    },
+    {
+      "specimen_id": "animal-cell",
+      "instance_id": "er",
+      "anatomy_type_id": "endoplasmic-reticulum",
+      "english_name": "Endoplasmic reticulum",
+      "visual_color_name": "purple and rose",
+      "material_colors": [
+        {
+          "material_name": "Purple endoplasmic reticulum",
+          "base_color_linear_rgba": [
+            0.11928018927574158,
+            0.027211781591176987,
+            0.2846466898918152,
+            1
+          ],
+          "srgb_hex": "#612E91"
+        },
+        {
+          "material_name": "Rose Golgi apparatus",
+          "base_color_linear_rgba": [
+            0.5382355451583862,
+            0.07323895394802094,
+            0.1873166710138321,
+            1
+          ],
+          "srgb_hex": "#C24C78"
+        }
+      ],
+      "parent_node": "animal_cell",
+      "parent_instance_id": null,
+      "mesh_binding": {
+        "node_name": "er",
+        "gltf_node_index": 3,
+        "gltf_mesh_index": 3,
+        "gltf_mesh_name": "er_mesh"
+      },
+      "original_local_transform": {
+        "translation": [
+          -0.09818136692047119,
+          0.19782382249832153,
+          -0.7918397188186646
+        ],
+        "rotation_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "original_local_transform_blender": {
+        "translation": [
+          -0.09818136692047119,
+          0.7918397188186646,
+          0.19782382249832153
+        ],
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "local_bounds": {
+        "min": [
+          -2.1110739707946777,
+          -0.6107945442199707,
+          -1.4216433763504028
+        ],
+        "max": [
+          2.1110739707946777,
+          0.6107944846153259,
+          1.4216433763504028
+        ]
+      },
+      "own_mesh_local_bounds": {
+        "min": [
+          -2.1110739707946777,
+          -0.6107945442199707,
+          -1.4216433763504028
+        ],
+        "max": [
+          2.1110739707946777,
+          0.5420963168144226,
+          1.4216433763504028
+        ]
+      },
+      "selectable": true,
+      "extractable": true,
+      "supports_detailed_inspection": true,
+      "associated_child_instances": [
+        "ribosomes_er"
+      ],
+      "related_instance_ids": [
+        "nucleus",
+        "golgi",
+        "ribosomes_free",
+        "ribosomes_er"
+      ],
+      "triangles": 17208,
+      "pivot_max_center_error": 2.9802322387695312e-08
+    },
+    {
+      "specimen_id": "animal-cell",
+      "instance_id": "golgi",
+      "anatomy_type_id": "golgi-apparatus",
+      "english_name": "Golgi apparatus",
+      "visual_color_name": "rose pink",
+      "material_colors": [
+        {
+          "material_name": "Rose Golgi apparatus",
+          "base_color_linear_rgba": [
+            0.5382355451583862,
+            0.07323895394802094,
+            0.1873166710138321,
+            1
+          ],
+          "srgb_hex": "#C24C78"
+        }
+      ],
+      "parent_node": "animal_cell",
+      "parent_instance_id": null,
+      "mesh_binding": {
+        "node_name": "golgi",
+        "gltf_node_index": 5,
+        "gltf_mesh_index": 5,
+        "gltf_mesh_name": "golgi_mesh"
+      },
+      "original_local_transform": {
+        "translation": [
+          -1.2853357791900635,
+          0.3520602583885193,
+          0.6890867352485657
+        ],
+        "rotation_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "original_local_transform_blender": {
+        "translation": [
+          -1.2853357791900635,
+          -0.6890867352485657,
+          0.3520602583885193
+        ],
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "local_bounds": {
+        "min": [
+          -0.7714295387268066,
+          -0.5122743844985962,
+          -0.7291592359542847
+        ],
+        "max": [
+          0.7714295387268066,
+          0.512274444103241,
+          0.7291592955589294
+        ]
+      },
+      "own_mesh_local_bounds": {
+        "min": [
+          -0.7714295387268066,
+          -0.5122743844985962,
+          -0.7291592359542847
+        ],
+        "max": [
+          0.7714295387268066,
+          0.512274444103241,
+          0.7291592955589294
+        ]
+      },
+      "selectable": true,
+      "extractable": true,
+      "supports_detailed_inspection": true,
+      "associated_child_instances": [],
+      "related_instance_ids": [
+        "er",
+        "vesicles"
+      ],
+      "triangles": 8532,
+      "pivot_max_center_error": 2.9802322387695312e-08
+    },
+    {
+      "specimen_id": "animal-cell",
+      "instance_id": "fibers",
+      "anatomy_type_id": "cytoskeleton",
+      "english_name": "Cytoskeleton",
+      "visual_color_name": "powder blue",
+      "material_colors": [
+        {
+          "material_name": "Powder blue cytoskeleton",
+          "base_color_linear_rgba": [
+            0.17064493894577026,
+            0.4064483046531677,
+            0.5382355451583862,
+            1
+          ],
+          "srgb_hex": "#73ABC2"
+        }
+      ],
+      "parent_node": "animal_cell",
+      "parent_instance_id": null,
+      "mesh_binding": {
+        "node_name": "fibers",
+        "gltf_node_index": 4,
+        "gltf_mesh_index": 4,
+        "gltf_mesh_name": "fibers_mesh"
+      },
+      "original_local_transform": {
+        "translation": [
+          -0.02866506576538086,
+          -0.502468466758728,
+          -0.09640920162200928
+        ],
+        "rotation_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "original_local_transform_blender": {
+        "translation": [
+          -0.02866506576538086,
+          0.09640920162200928,
+          -0.502468466758728
+        ],
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "local_bounds": {
+        "min": [
+          -2.9321372509002686,
+          -0.34123724699020386,
+          -2.4797067642211914
+        ],
+        "max": [
+          2.9321372509002686,
+          0.34123727679252625,
+          2.4797067642211914
+        ]
+      },
+      "own_mesh_local_bounds": {
+        "min": [
+          -2.9321372509002686,
+          -0.34123724699020386,
+          -2.4797067642211914
+        ],
+        "max": [
+          2.9321372509002686,
+          0.34123724699020386,
+          2.4797067642211914
+        ]
+      },
+      "selectable": true,
+      "extractable": false,
+      "supports_detailed_inspection": false,
+      "associated_child_instances": [],
+      "related_instance_ids": [
+        "membrane",
+        "centrioles"
+      ],
+      "triangles": 7344,
+      "pivot_max_center_error": 1.4901161193847656e-08
+    },
+    {
+      "specimen_id": "animal-cell",
+      "instance_id": "vesicles",
+      "anatomy_type_id": "vesicle",
+      "english_name": "Vesicle group",
+      "visual_color_name": "golden yellow",
+      "material_colors": [
+        {
+          "material_name": "Golden vesicles",
+          "base_color_linear_rgba": [
+            0.8275708556175232,
+            0.3931231200695038,
+            0.03968190774321556,
+            1
+          ],
+          "srgb_hex": "#EBA838"
+        }
+      ],
+      "parent_node": "animal_cell",
+      "parent_instance_id": null,
+      "mesh_binding": {
+        "node_name": "vesicles",
+        "gltf_node_index": 14,
+        "gltf_mesh_index": 14,
+        "gltf_mesh_name": "vesicles_mesh"
+      },
+      "original_local_transform": {
+        "translation": [
+          0.07947838306427002,
+          -0.3712754547595978,
+          -0.040487051010131836
+        ],
+        "rotation_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "original_local_transform_blender": {
+        "translation": [
+          0.07947838306427002,
+          0.040487051010131836,
+          -0.3712754547595978
+        ],
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "local_bounds": {
+        "min": [
+          -2.715270519256592,
+          -0.27103614807128906,
+          -2.113889217376709
+        ],
+        "max": [
+          2.7152700424194336,
+          0.27103617787361145,
+          2.113889217376709
+        ]
+      },
+      "own_mesh_local_bounds": {
+        "min": [
+          -2.715270519256592,
+          -0.2710360884666443,
+          -2.113889217376709
+        ],
+        "max": [
+          2.7152700424194336,
+          0.2710360884666443,
+          2.113889217376709
+        ]
+      },
+      "selectable": true,
+      "extractable": false,
+      "supports_detailed_inspection": false,
+      "associated_child_instances": [],
+      "related_instance_ids": [
+        "er",
+        "golgi"
+      ],
+      "triangles": 3360,
+      "pivot_max_center_error": 2.384185791015625e-07
+    },
+    {
+      "specimen_id": "animal-cell",
+      "instance_id": "centrioles",
+      "anatomy_type_id": "centriole",
+      "english_name": "Centriole pair",
+      "visual_color_name": "ochre gold",
+      "material_colors": [
+        {
+          "material_name": "Ochre centrioles",
+          "base_color_linear_rgba": [
+            0.7677687406539917,
+            0.295699805021286,
+            0.017389101907610893,
+            1
+          ],
+          "srgb_hex": "#E39424"
+        }
+      ],
+      "parent_node": "animal_cell",
+      "parent_instance_id": null,
+      "mesh_binding": {
+        "node_name": "centrioles",
+        "gltf_node_index": 0,
+        "gltf_mesh_index": 0,
+        "gltf_mesh_name": "centrioles_mesh"
+      },
+      "original_local_transform": {
+        "translation": [
+          0.35322919487953186,
+          0.11221536993980408,
+          0.8681186437606812
+        ],
+        "rotation_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "original_local_transform_blender": {
+        "translation": [
+          0.35322919487953186,
+          -0.8681186437606812,
+          0.11221536993980408
+        ],
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "local_bounds": {
+        "min": [
+          -0.526770830154419,
+          -0.33778461813926697,
+          -0.2702321410179138
+        ],
+        "max": [
+          0.526770830154419,
+          0.33778461813926697,
+          0.2702322006225586
+        ]
+      },
+      "own_mesh_local_bounds": {
+        "min": [
+          -0.526770830154419,
+          -0.33778461813926697,
+          -0.2702321410179138
+        ],
+        "max": [
+          0.526770830154419,
+          0.33778461813926697,
+          0.2702322006225586
+        ]
+      },
+      "selectable": true,
+      "extractable": true,
+      "supports_detailed_inspection": true,
+      "associated_child_instances": [],
+      "related_instance_ids": [
+        "fibers"
+      ],
+      "triangles": 288,
+      "pivot_max_center_error": 2.9802322387695312e-08
+    },
+    {
+      "specimen_id": "animal-cell",
+      "instance_id": "ribosomes_free",
+      "anatomy_type_id": "ribosome",
+      "english_name": "Free ribosomes",
+      "visual_color_name": "pale lavender",
+      "material_colors": [
+        {
+          "material_name": "Pale ribosomes",
+          "base_color_linear_rgba": [
+            0.5382355451583862,
+            0.2846466898918152,
+            0.6920710802078247,
+            1
+          ],
+          "srgb_hex": "#C291D9"
+        }
+      ],
+      "parent_node": "animal_cell",
+      "parent_instance_id": null,
+      "mesh_binding": {
+        "node_name": "ribosomes_free",
+        "gltf_node_index": 13,
+        "gltf_mesh_index": 13,
+        "gltf_mesh_name": "ribosomes_free_mesh"
+      },
+      "original_local_transform": {
+        "translation": [
+          -0.27771830558776855,
+          -0.364213228225708,
+          0.28238147497177124
+        ],
+        "rotation_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "original_local_transform_blender": {
+        "translation": [
+          -0.27771830558776855,
+          -0.28238147497177124,
+          -0.364213228225708
+        ],
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "local_bounds": {
+        "min": [
+          -2.496854305267334,
+          -0.27189040184020996,
+          -2.1009254455566406
+        ],
+        "max": [
+          2.496854305267334,
+          0.27189046144485474,
+          2.1009254455566406
+        ]
+      },
+      "own_mesh_local_bounds": {
+        "min": [
+          -2.496854305267334,
+          -0.2718903422355652,
+          -2.1009254455566406
+        ],
+        "max": [
+          2.496854305267334,
+          0.2718903720378876,
+          2.1009254455566406
+        ]
+      },
+      "selectable": true,
+      "extractable": false,
+      "supports_detailed_inspection": false,
+      "associated_child_instances": [],
+      "related_instance_ids": [
+        "nucleolus",
+        "er"
+      ],
+      "triangles": 1920,
+      "pivot_max_center_error": 2.9802322387695312e-08
+    },
+    {
+      "specimen_id": "animal-cell",
+      "instance_id": "ribosomes_er",
+      "anatomy_type_id": "ribosome",
+      "english_name": "Rough ER ribosomes",
+      "visual_color_name": "pale lavender",
+      "material_colors": [
+        {
+          "material_name": "Pale ribosomes",
+          "base_color_linear_rgba": [
+            0.5382355451583862,
+            0.2846466898918152,
+            0.6920710802078247,
+            1
+          ],
+          "srgb_hex": "#C291D9"
+        }
+      ],
+      "parent_node": "er",
+      "parent_instance_id": "er",
+      "mesh_binding": {
+        "node_name": "ribosomes_er",
+        "gltf_node_index": 2,
+        "gltf_mesh_index": 2,
+        "gltf_mesh_name": "ribosomes_er_mesh"
+      },
+      "original_local_transform": {
+        "translation": [
+          0.36822086572647095,
+          0.04822757840156555,
+          -0.034545838832855225
+        ],
+        "rotation_xyzw": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "original_local_transform_blender": {
+        "translation": [
+          0.36822086572647095,
+          0.034545838832855225,
+          0.04822757840156555
+        ],
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "local_bounds": {
+        "min": [
+          -1.543520212173462,
+          -0.5625669360160828,
+          -1.2173187732696533
+        ],
+        "max": [
+          1.543520212173462,
+          0.5625669360160828,
+          1.2173187732696533
+        ]
+      },
+      "own_mesh_local_bounds": {
+        "min": [
+          -1.543520212173462,
+          -0.5625669956207275,
+          -1.2173187732696533
+        ],
+        "max": [
+          1.543520212173462,
+          0.5625669956207275,
+          1.2173187732696533
+        ]
+      },
+      "selectable": true,
+      "extractable": false,
+      "supports_detailed_inspection": false,
+      "associated_child_instances": [],
+      "related_instance_ids": [
+        "nucleolus",
+        "er"
+      ],
+      "triangles": 3024,
+      "pivot_max_center_error": 0.0
+    },
+    {
+      "specimen_id": "animal-cell",
+      "instance_id": "mitochondrion_01",
+      "anatomy_type_id": "mitochondrion",
+      "english_name": "Mitochondrion 1",
+      "visual_color_name": "coral and peach",
+      "material_colors": [
+        {
+          "material_name": "Coral mitochondria",
+          "base_color_linear_rgba": [
+            0.4623613655567169,
+            0.0300741046667099,
+            0.01960664801299572,
+            1
+          ],
+          "srgb_hex": "#B53026"
+        },
+        {
+          "material_name": "Peach cristae",
+          "base_color_linear_rgba": [
+            0.9551045894622803,
+            0.23302200436592102,
+            0.13286831974983215,
+            1
+          ],
+          "srgb_hex": "#FA8566"
+        }
+      ],
+      "parent_node": "animal_cell",
+      "parent_instance_id": null,
+      "mesh_binding": {
+        "node_name": "mitochondrion_01",
+        "gltf_node_index": 7,
+        "gltf_mesh_index": 7,
+        "gltf_mesh_name": "mitochondrion_01_mesh"
+      },
+      "original_local_transform": {
+        "translation": [
+          -1.8499999046325684,
+          0.08752267807722092,
+          -1.0500003099441528
+        ],
+        "rotation_xyzw": [
+          0,
+          0.19866934418678284,
+          0,
+          0.9800665974617004
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "original_local_transform_blender": {
+        "translation": [
+          -1.8499999046325684,
+          1.0500003099441528,
+          0.08752267807722092
+        ],
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.19866932928562164,
+          0.9800665974617004
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "local_bounds": {
+        "min": [
+          -0.6949999332427979,
+          -0.15747731924057007,
+          -0.4149998724460602
+        ],
+        "max": [
+          0.6949999332427979,
+          0.15747733414173126,
+          0.4150002598762512
+        ]
+      },
+      "own_mesh_local_bounds": {
+        "min": [
+          -0.6949999332427979,
+          -0.15747731924057007,
+          -0.4149998724460602
+        ],
+        "max": [
+          0.6949999332427979,
+          0.15747731924057007,
+          0.4150002598762512
+        ]
+      },
+      "selectable": true,
+      "extractable": true,
+      "supports_detailed_inspection": true,
+      "associated_child_instances": [],
+      "related_instance_ids": [
+        "cytoplasm"
+      ],
+      "triangles": 3660,
+      "pivot_max_center_error": 1.9371509552001953e-07
+    },
+    {
+      "specimen_id": "animal-cell",
+      "instance_id": "mitochondrion_02",
+      "anatomy_type_id": "mitochondrion",
+      "english_name": "Mitochondrion 2",
+      "visual_color_name": "coral and peach",
+      "material_colors": [
+        {
+          "material_name": "Coral mitochondria",
+          "base_color_linear_rgba": [
+            0.4623613655567169,
+            0.0300741046667099,
+            0.01960664801299572,
+            1
+          ],
+          "srgb_hex": "#B53026"
+        },
+        {
+          "material_name": "Peach cristae",
+          "base_color_linear_rgba": [
+            0.9551045894622803,
+            0.23302200436592102,
+            0.13286831974983215,
+            1
+          ],
+          "srgb_hex": "#FA8566"
+        }
+      ],
+      "parent_node": "animal_cell",
+      "parent_instance_id": null,
+      "mesh_binding": {
+        "node_name": "mitochondrion_02",
+        "gltf_node_index": 8,
+        "gltf_mesh_index": 8,
+        "gltf_mesh_name": "mitochondrion_02_mesh"
+      },
+      "original_local_transform": {
+        "translation": [
+          1.9800000190734863,
+          0.08752267807722092,
+          -0.4500001072883606
+        ],
+        "rotation_xyzw": [
+          0,
+          0.5226873159408569,
+          0,
+          0.85252445936203
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "original_local_transform_blender": {
+        "translation": [
+          1.9800000190734863,
+          0.4500001072883606,
+          0.08752267807722092
+        ],
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.5226873159408569,
+          0.85252445936203
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "local_bounds": {
+        "min": [
+          -0.6950002908706665,
+          -0.15747733414173126,
+          -0.4149998724460602
+        ],
+        "max": [
+          0.6949998140335083,
+          0.15747733414173126,
+          0.41500017046928406
+        ]
+      },
+      "own_mesh_local_bounds": {
+        "min": [
+          -0.6950002312660217,
+          -0.15747733414173126,
+          -0.41499990224838257
+        ],
+        "max": [
+          0.6949998140335083,
+          0.15747731924057007,
+          0.41500014066696167
+        ]
+      },
+      "selectable": true,
+      "extractable": true,
+      "supports_detailed_inspection": true,
+      "associated_child_instances": [],
+      "related_instance_ids": [
+        "cytoplasm"
+      ],
+      "triangles": 3660,
+      "pivot_max_center_error": 2.384185791015625e-07
+    },
+    {
+      "specimen_id": "animal-cell",
+      "instance_id": "mitochondrion_03",
+      "anatomy_type_id": "mitochondrion",
+      "english_name": "Mitochondrion 3",
+      "visual_color_name": "coral and peach",
+      "material_colors": [
+        {
+          "material_name": "Coral mitochondria",
+          "base_color_linear_rgba": [
+            0.4623613655567169,
+            0.0300741046667099,
+            0.01960664801299572,
+            1
+          ],
+          "srgb_hex": "#B53026"
+        },
+        {
+          "material_name": "Peach cristae",
+          "base_color_linear_rgba": [
+            0.9551045894622803,
+            0.23302200436592102,
+            0.13286831974983215,
+            1
+          ],
+          "srgb_hex": "#FA8566"
+        }
+      ],
+      "parent_node": "animal_cell",
+      "parent_instance_id": null,
+      "mesh_binding": {
+        "node_name": "mitochondrion_03",
+        "gltf_node_index": 9,
+        "gltf_mesh_index": 9,
+        "gltf_mesh_name": "mitochondrion_03_mesh"
+      },
+      "original_local_transform": {
+        "translation": [
+          1.450000286102295,
+          0.06752268224954605,
+          1.3200000524520874
+        ],
+        "rotation_xyzw": [
+          0,
+          -0.24740399420261383,
+          0,
+          0.9689124226570129
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "original_local_transform_blender": {
+        "translation": [
+          1.450000286102295,
+          -1.3200000524520874,
+          0.06752268224954605
+        ],
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          -0.24740400910377502,
+          0.9689124226570129
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "local_bounds": {
+        "min": [
+          -0.6950000524520874,
+          -0.15747731924057007,
+          -0.41499996185302734
+        ],
+        "max": [
+          0.6950001120567322,
+          0.15747733414173126,
+          0.4150001108646393
+        ]
+      },
+      "own_mesh_local_bounds": {
+        "min": [
+          -0.6950000524520874,
+          -0.15747731924057007,
+          -0.41499996185302734
+        ],
+        "max": [
+          0.6950001120567322,
+          0.15747731924057007,
+          0.4150001108646393
+        ]
+      },
+      "selectable": true,
+      "extractable": true,
+      "supports_detailed_inspection": true,
+      "associated_child_instances": [],
+      "related_instance_ids": [
+        "cytoplasm"
+      ],
+      "triangles": 3660,
+      "pivot_max_center_error": 7.450580596923828e-08
+    },
+    {
+      "specimen_id": "animal-cell",
+      "instance_id": "mitochondrion_04",
+      "anatomy_type_id": "mitochondrion",
+      "english_name": "Mitochondrion 4",
+      "visual_color_name": "coral and peach",
+      "material_colors": [
+        {
+          "material_name": "Coral mitochondria",
+          "base_color_linear_rgba": [
+            0.4623613655567169,
+            0.0300741046667099,
+            0.01960664801299572,
+            1
+          ],
+          "srgb_hex": "#B53026"
+        },
+        {
+          "material_name": "Peach cristae",
+          "base_color_linear_rgba": [
+            0.9551045894622803,
+            0.23302200436592102,
+            0.13286831974983215,
+            1
+          ],
+          "srgb_hex": "#FA8566"
+        }
+      ],
+      "parent_node": "animal_cell",
+      "parent_instance_id": null,
+      "mesh_binding": {
+        "node_name": "mitochondrion_04",
+        "gltf_node_index": 10,
+        "gltf_mesh_index": 10,
+        "gltf_mesh_name": "mitochondrion_04_mesh"
+      },
+      "original_local_transform": {
+        "translation": [
+          -0.10000002384185791,
+          -0.06247731298208237,
+          1.8999998569488525
+        ],
+        "rotation_xyzw": [
+          0,
+          0.0998334214091301,
+          0,
+          0.9950041770935059
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "original_local_transform_blender": {
+        "translation": [
+          -0.10000002384185791,
+          -1.8999998569488525,
+          -0.06247731298208237
+        ],
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0998334139585495,
+          0.9950041770935059
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "local_bounds": {
+        "min": [
+          -0.6949999928474426,
+          -0.15747733414173126,
+          -0.4150000512599945
+        ],
+        "max": [
+          0.6949999928474426,
+          0.15747733414173126,
+          0.4150000810623169
+        ]
+      },
+      "own_mesh_local_bounds": {
+        "min": [
+          -0.6949999928474426,
+          -0.15747733414173126,
+          -0.4150000512599945
+        ],
+        "max": [
+          0.6949999928474426,
+          0.15747731924057007,
+          0.4150000810623169
+        ]
+      },
+      "selectable": true,
+      "extractable": true,
+      "supports_detailed_inspection": true,
+      "associated_child_instances": [],
+      "related_instance_ids": [
+        "cytoplasm"
+      ],
+      "triangles": 3660,
+      "pivot_max_center_error": 1.4901161193847656e-08
+    }
+  ]
+}

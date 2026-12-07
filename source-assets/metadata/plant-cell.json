@@ -1,0 +1,253 @@
+{
+  "specimenId": "plant-cell",
+  "displayName": "Plant cell",
+  "classification": "Leaf mesophyll cell",
+  "widthCm": 32,
+  "developmentOnly": true,
+  "boundaryId": "plant_wall",
+  "source": "Cell Atelier plant-cell.blend",
+  "license": "../LICENSE",
+  "knowledgeSource": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells",
+  "instances": [
+    {
+      "id": "plant_chloroplast_01",
+      "node": "plant_chloroplast_01",
+      "anatomyType": "chloroplast",
+      "parent": null,
+      "selectable": true,
+      "extractable": true,
+      "gltfLocalTransform": {
+        "translation": [
+          -2.1468756198883057,
+          0.10114845633506775,
+          -0.6453908085823059
+        ]
+      }
+    },
+    {
+      "id": "plant_chloroplast_02",
+      "node": "plant_chloroplast_02",
+      "anatomyType": "chloroplast",
+      "parent": null,
+      "selectable": true,
+      "extractable": true,
+      "gltfLocalTransform": {
+        "translation": [
+          -2.0288400650024414,
+          0.10114847123622894,
+          1.2871999740600586
+        ]
+      }
+    },
+    {
+      "id": "plant_chloroplast_03",
+      "node": "plant_chloroplast_03",
+      "anatomyType": "chloroplast",
+      "parent": null,
+      "selectable": true,
+      "extractable": true,
+      "gltfLocalTransform": {
+        "translation": [
+          2.0477099418640137,
+          0.10114847123622894,
+          0.945970892906189
+        ]
+      }
+    },
+    {
+      "id": "plant_chloroplast_04",
+      "node": "plant_chloroplast_04",
+      "anatomyType": "chloroplast",
+      "parent": null,
+      "selectable": true,
+      "extractable": true,
+      "gltfLocalTransform": {
+        "translation": [
+          2.0244805812835693,
+          0.10114847123622894,
+          -0.7709706425666809
+        ]
+      }
+    },
+    {
+      "id": "plant_chloroplast_05",
+      "node": "plant_chloroplast_05",
+      "anatomyType": "chloroplast",
+      "parent": null,
+      "selectable": true,
+      "extractable": true,
+      "gltfLocalTransform": {
+        "translation": [
+          -0.66526859998703,
+          0.10114847123622894,
+          1.8541874885559082
+        ]
+      }
+    },
+    {
+      "id": "plant_cytoplasm",
+      "node": "plant_cytoplasm",
+      "anatomyType": "cytoplasm",
+      "parent": null,
+      "selectable": false,
+      "extractable": false,
+      "gltfLocalTransform": {
+        "translation": [
+          0,
+          -0.6150000095367432,
+          0
+        ]
+      }
+    },
+    {
+      "id": "plant_er",
+      "node": "plant_er",
+      "anatomyType": "endoplasmic-reticulum",
+      "parent": null,
+      "selectable": true,
+      "extractable": true,
+      "gltfLocalTransform": {
+        "translation": [
+          0.5501290559768677,
+          0.2923160493373871,
+          -1.7301640510559082
+        ]
+      }
+    },
+    {
+      "id": "plant_golgi",
+      "node": "plant_golgi",
+      "anatomyType": "golgi-apparatus",
+      "parent": null,
+      "selectable": true,
+      "extractable": true,
+      "gltfLocalTransform": {
+        "translation": [
+          -1.1030747890472412,
+          0.22491241991519928,
+          -1.4964087009429932
+        ]
+      }
+    },
+    {
+      "id": "plant_membrane",
+      "node": "plant_membrane",
+      "anatomyType": "plasma-membrane",
+      "parent": null,
+      "selectable": true,
+      "extractable": false,
+      "gltfLocalTransform": {
+        "translation": [
+          0,
+          -0.23604799807071686,
+          -3.814697265625e-06
+        ]
+      }
+    },
+    {
+      "id": "plant_mitochondrion_01",
+      "node": "plant_mitochondrion_01",
+      "anatomyType": "mitochondrion",
+      "parent": null,
+      "selectable": true,
+      "extractable": true,
+      "gltfLocalTransform": {
+        "translation": [
+          1.2000000476837158,
+          0.10751538723707199,
+          1.9500000476837158
+        ]
+      }
+    },
+    {
+      "id": "plant_mitochondrion_02",
+      "node": "plant_mitochondrion_02",
+      "anatomyType": "mitochondrion",
+      "parent": null,
+      "selectable": true,
+      "extractable": true,
+      "gltfLocalTransform": {
+        "translation": [
+          -1.9800000190734863,
+          0.10751538723707199,
+          -1.7099997997283936
+        ]
+      }
+    },
+    {
+      "id": "plant_nucleolus",
+      "node": "plant_nucleolus",
+      "anatomyType": "nucleolus",
+      "parent": "plant_nucleus",
+      "selectable": true,
+      "extractable": false,
+      "gltfLocalTransform": {
+        "translation": [
+          1.7821788787841797e-05,
+          0.012453019618988037,
+          0
+        ]
+      }
+    },
+    {
+      "id": "plant_nucleus",
+      "node": "plant_nucleus",
+      "anatomyType": "nucleus",
+      "parent": null,
+      "selectable": true,
+      "extractable": true,
+      "gltfLocalTransform": {
+        "translation": [
+          0.5499822497367859,
+          0.5975469946861267,
+          -1.4600000381469727
+        ]
+      }
+    },
+    {
+      "id": "plant_ribosomes",
+      "node": "plant_ribosomes",
+      "anatomyType": "ribosome",
+      "parent": "plant_er",
+      "selectable": true,
+      "extractable": false,
+      "gltfLocalTransform": {
+        "translation": [
+          -0.628031849861145,
+          -0.12751862406730652,
+          1.6257717609405518
+        ]
+      }
+    },
+    {
+      "id": "plant_vacuole",
+      "node": "plant_vacuole",
+      "anatomyType": "central-vacuole",
+      "parent": null,
+      "selectable": true,
+      "extractable": false,
+      "gltfLocalTransform": {
+        "translation": [
+          -0.11999988555908203,
+          -0.12000000476837158,
+          0.28000009059906006
+        ]
+      }
+    },
+    {
+      "id": "plant_wall",
+      "node": "plant_wall",
+      "anatomyType": "cell-wall",
+      "parent": null,
+      "selectable": true,
+      "extractable": false,
+      "gltfLocalTransform": {
+        "translation": [
+          0,
+          -0.21212145686149597,
+          0
+        ]
+      }
+    }
+  ]
+}

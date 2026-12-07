@@ -1,0 +1,413 @@
+{
+  "status": "Asset preparation only. Native permissions are disabled until integration and validation.",
+  "license": "../LICENSE",
+  "specimens": [
+    {
+      "specimenId": "cyanobacterium",
+      "name": "Cyanobacterium",
+      "classification": "Photosynthetic bacterium",
+      "description": "A cutaway showing bacterial envelope layers, DNA and photosynthetic membranes.",
+      "proposedDisplayWidthCm": 34,
+      "proposedPresentationPitch": 1.1,
+      "status": "asset-only",
+      "hero": "../models/cyanobacterium.glb",
+      "gallery": "../models/cyanobacterium-preview.glb",
+      "editable": "../models/cyanobacterium.blend",
+      "scientificReference": "https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells",
+      "educationalLimit": "Uses internal thylakoid membranes for oxygen-producing photosynthesis. It has a nucleoid and lacks mitochondria and a membrane-bound nucleus.",
+      "instances": [
+        {
+          "id": "cyanobacterium:cytoplasm",
+          "node": "cytoplasm",
+          "parentNode": "cyanobacterium",
+          "name": "Cytoplasm",
+          "type": "cytoplasm",
+          "primaryFunction": "Contains the cell’s machinery and supports many metabolic reactions.",
+          "sourceMaterials": [
+            "cytoplasm"
+          ],
+          "selectable": false,
+          "extractable": false
+        },
+        {
+          "id": "cyanobacterium:membrane",
+          "node": "membrane",
+          "parentNode": "cyanobacterium",
+          "name": "Plasma membrane",
+          "type": "plasma-membrane",
+          "primaryFunction": "Controls the movement of substances between the cell and its surroundings.",
+          "sourceMaterials": [
+            "membrane"
+          ],
+          "selectable": false,
+          "extractable": false
+        },
+        {
+          "id": "cyanobacterium:nucleoid",
+          "node": "nucleoid",
+          "parentNode": "cyanobacterium",
+          "name": "Nucleoid",
+          "type": "nucleoid",
+          "primaryFunction": "Contains the principal bacterial chromosome without a surrounding nuclear membrane.",
+          "sourceMaterials": [
+            "nucleoid"
+          ],
+          "selectable": false,
+          "extractable": false
+        },
+        {
+          "id": "cyanobacterium:ribosomes",
+          "node": "ribosomes",
+          "parentNode": "cyanobacterium",
+          "name": "Ribosomes",
+          "type": "ribosome",
+          "primaryFunction": "Assemble proteins by reading messenger RNA.",
+          "sourceMaterials": [
+            "ribosomes"
+          ],
+          "selectable": false,
+          "extractable": false
+        },
+        {
+          "id": "cyanobacterium:thylakoids",
+          "node": "thylakoids",
+          "parentNode": "cyanobacterium",
+          "name": "Thylakoid membranes",
+          "type": "thylakoid",
+          "primaryFunction": "Contain machinery that captures light energy during photosynthesis. The source depicts the membranes and associated antenna detail together.",
+          "sourceMaterials": [
+            "thylakoids",
+            "antennae"
+          ],
+          "selectable": false,
+          "extractable": false
+        },
+        {
+          "id": "cyanobacterium:wall",
+          "node": "wall",
+          "parentNode": "cyanobacterium",
+          "name": "Cell wall",
+          "type": "cell-wall",
+          "primaryFunction": "Supports the cell envelope and helps resist osmotic pressure.",
+          "sourceMaterials": [
+            "wall"
+          ],
+          "selectable": false,
+          "extractable": false
+        }
+      ]
+    },
+    {
+      "specimenId": "neuron",
+      "name": "Neuron",
+      "classification": "Myelinated nerve cell",
+      "description": "Follow the branching dendrites and the long myelinated axon.",
+      "proposedDisplayWidthCm": 38,
+      "proposedPresentationPitch": 1.45,
+      "status": "asset-only",
+      "hero": "../models/neuron.glb",
+      "gallery": "../models/neuron-preview.glb",
+      "editable": "../models/neuron.blend",
+      "scientificReference": "https://openstax.org/books/biology-2e/pages/35-1-neurons-and-glial-cells",
+      "educationalLimit": "The planar arrangement is illustrative. Glial cells supply the myelin around the axon.",
+      "instances": [
+        {
+          "id": "neuron:axon",
+          "node": "axon",
+          "parentNode": "neuron",
+          "name": "Axon",
+          "type": "axon",
+          "primaryFunction": "Carries electrical signals away from the cell body.",
+          "sourceMaterials": [
+            "Axon"
+          ],
+          "selectable": false,
+          "extractable": false
+        },
+        {
+          "id": "neuron:dendrites",
+          "node": "dendrites",
+          "parentNode": "neuron",
+          "name": "Dendrites",
+          "type": "dendrite",
+          "primaryFunction": "Receive and relay input toward the cell body.",
+          "sourceMaterials": [
+            "Dendritic arbors"
+          ],
+          "selectable": false,
+          "extractable": false
+        },
+        {
+          "id": "neuron:membrane",
+          "node": "membrane",
+          "parentNode": "neuron",
+          "name": "Cell membrane",
+          "type": "plasma-membrane",
+          "primaryFunction": "Regulates ion movement across the neuronal boundary.",
+          "sourceMaterials": [
+            "Neuron soma"
+          ],
+          "selectable": false,
+          "extractable": false
+        },
+        {
+          "id": "neuron:myelin",
+          "node": "myelin",
+          "parentNode": "neuron",
+          "name": "Myelin sheath",
+          "type": "myelin",
+          "primaryFunction": "Insulates the axon and speeds electrical signal conduction.",
+          "sourceMaterials": [
+            "Myelin sheath"
+          ],
+          "selectable": false,
+          "extractable": false
+        },
+        {
+          "id": "neuron:nucleolus",
+          "node": "nucleolus",
+          "parentNode": "nucleus",
+          "name": "Nucleolus",
+          "type": "nucleolus",
+          "primaryFunction": "Assembles parts of the ribosome.",
+          "sourceMaterials": [
+            "Deep violet nucleolus"
+          ],
+          "selectable": false,
+          "extractable": false
+        },
+        {
+          "id": "neuron:nucleus",
+          "node": "nucleus",
+          "parentNode": "neuron",
+          "name": "Nucleus",
+          "type": "nucleus",
+          "primaryFunction": "Houses the neuron’s DNA and helps regulate gene expression.",
+          "sourceMaterials": [
+            "Violet nucleus"
+          ],
+          "selectable": false,
+          "extractable": false
+        },
+        {
+          "id": "neuron:soma",
+          "node": "soma",
+          "parentNode": "neuron",
+          "name": "Cell body",
+          "type": "soma",
+          "primaryFunction": "Contains the nucleus and supports the neuron's metabolism.",
+          "sourceMaterials": [
+            "Soma cytoplasm"
+          ],
+          "selectable": false,
+          "extractable": false
+        },
+        {
+          "id": "neuron:terminals",
+          "node": "terminals",
+          "parentNode": "neuron",
+          "name": "Axon terminals",
+          "type": "axon-terminal",
+          "primaryFunction": "Send signals to other cells by releasing chemical messengers at synapses.",
+          "sourceMaterials": [
+            "Axon terminals"
+          ],
+          "selectable": false,
+          "extractable": false
+        }
+      ]
+    },
+    {
+      "specimenId": "red-blood-cell",
+      "name": "Mature red blood cell",
+      "classification": "Mature mammalian erythrocyte",
+      "description": "Inspect the biconcave profile and hemoglobin-rich interior.",
+      "proposedDisplayWidthCm": 23,
+      "proposedPresentationPitch": 0.52,
+      "status": "asset-only",
+      "hero": "../models/red-blood-cell.glb",
+      "gallery": "../models/red-blood-cell-preview.glb",
+      "editable": "../models/red-blood-cell.blend",
+      "scientificReference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+      "educationalLimit": "The mature human cell has no nucleus or mitochondria. The two surfaces are nested and require an explicit visibility policy during runtime integration.",
+      "instances": [
+        {
+          "id": "red-blood-cell:membrane",
+          "node": "membrane",
+          "parentNode": "red_blood_cell",
+          "name": "Plasma membrane",
+          "type": "plasma-membrane",
+          "primaryFunction": "Keeps the cell intact while allowing it to flex through small vessels.",
+          "sourceMaterials": [
+            "Erythrocyte surface"
+          ],
+          "selectable": false,
+          "extractable": false
+        },
+        {
+          "id": "red-blood-cell:rbc_cytoplasm",
+          "node": "rbc_cytoplasm",
+          "parentNode": "red_blood_cell",
+          "name": "Hemoglobin-rich cytoplasm",
+          "type": "cytoplasm",
+          "primaryFunction": "Contains hemoglobin, which binds oxygen for transport.",
+          "sourceMaterials": [
+            "Hemoglobin-rich cytoplasm volume"
+          ],
+          "selectable": false,
+          "extractable": false
+        }
+      ]
+    },
+    {
+      "specimenId": "sperm-cell",
+      "name": "Sperm cell",
+      "classification": "Human male gamete",
+      "description": "Inspect the head, mitochondrial sheath and long flagellum.",
+      "proposedDisplayWidthCm": 36,
+      "proposedPresentationPitch": 1.4,
+      "status": "asset-only",
+      "hero": "../models/sperm-cell.glb",
+      "gallery": "../models/sperm-cell-preview.glb",
+      "editable": "../models/sperm-cell.blend",
+      "scientificReference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+      "educationalLimit": "The midpiece sheath is a single modeled region. The flagellum is represented as one connected form without an animation rig.",
+      "instances": [
+        {
+          "id": "sperm-cell:acrosome",
+          "node": "acrosome",
+          "parentNode": "sperm_cell",
+          "name": "Acrosome",
+          "type": "acrosome",
+          "primaryFunction": "Stores enzymes that help the sperm cross layers around the egg.",
+          "sourceMaterials": [
+            "Acrosome cap"
+          ],
+          "selectable": false,
+          "extractable": false
+        },
+        {
+          "id": "sperm-cell:flagellum",
+          "node": "flagellum",
+          "parentNode": "sperm_cell",
+          "name": "Flagellum",
+          "type": "flagellum",
+          "primaryFunction": "Propels the cell through its beating motion.",
+          "sourceMaterials": [
+            "Flagellum"
+          ],
+          "selectable": false,
+          "extractable": false
+        },
+        {
+          "id": "sperm-cell:mitochondria",
+          "node": "mitochondria",
+          "parentNode": "sperm_cell",
+          "name": "Mitochondrial sheath",
+          "type": "mitochondrial-sheath",
+          "primaryFunction": "Contains the mitochondria arranged around the sperm midpiece.",
+          "sourceMaterials": [
+            "Mitochondrial sheath"
+          ],
+          "selectable": false,
+          "extractable": false
+        },
+        {
+          "id": "sperm-cell:nucleus",
+          "node": "nucleus",
+          "parentNode": "sperm_cell",
+          "name": "Condensed nucleus",
+          "type": "nucleus",
+          "primaryFunction": "Holds the sperm’s haploid set of chromosomes.",
+          "sourceMaterials": [
+            "Condensed nucleus"
+          ],
+          "selectable": false,
+          "extractable": false
+        }
+      ]
+    },
+    {
+      "specimenId": "neutrophil",
+      "name": "Neutrophil",
+      "classification": "Granulocytic white blood cell",
+      "description": "Inspect the lobed nucleus and grouped cytoplasmic granules.",
+      "proposedDisplayWidthCm": 27,
+      "proposedPresentationPitch": 1.12,
+      "status": "asset-only",
+      "hero": "../models/white-blood-cell.glb",
+      "gallery": "../models/white-blood-cell-preview.glb",
+      "editable": "../models/white-blood-cell.blend",
+      "scientificReference": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-4-leukocytes-and-platelets",
+      "educationalLimit": "The file’s white-blood-cell label is historical. The lobed nucleus identifies the depicted teaching model as a neutrophil.",
+      "instances": [
+        {
+          "id": "neutrophil:cytoplasm",
+          "node": "cytoplasm",
+          "parentNode": "white_blood_cell",
+          "name": "Cytoplasm",
+          "type": "cytoplasm",
+          "primaryFunction": "Supports metabolism and surrounds the cell’s internal structures.",
+          "sourceMaterials": [
+            "Leukocyte interior"
+          ],
+          "selectable": false,
+          "extractable": false
+        },
+        {
+          "id": "neutrophil:granules",
+          "node": "granules",
+          "parentNode": "white_blood_cell",
+          "name": "Cytoplasmic granules",
+          "type": "granule",
+          "primaryFunction": "Store proteins and enzymes that help the neutrophil respond to invading microbes.",
+          "sourceMaterials": [
+            "Cytoplasmic granules"
+          ],
+          "selectable": false,
+          "extractable": false
+        },
+        {
+          "id": "neutrophil:membrane",
+          "node": "membrane",
+          "parentNode": "white_blood_cell",
+          "name": "Plasma membrane",
+          "type": "plasma-membrane",
+          "primaryFunction": "Regulates traffic across the cell boundary and participates in sensing the environment.",
+          "sourceMaterials": [
+            "Leukocyte membrane"
+          ],
+          "selectable": false,
+          "extractable": false
+        },
+        {
+          "id": "neutrophil:mitochondria",
+          "node": "mitochondria",
+          "parentNode": "white_blood_cell",
+          "name": "Mitochondria group",
+          "type": "mitochondrion",
+          "primaryFunction": "Contributes to cell metabolism. The examples remain one mesh group.",
+          "sourceMaterials": [
+            "Coral mitochondria",
+            "Peach cristae"
+          ],
+          "selectable": false,
+          "extractable": false
+        },
+        {
+          "id": "neutrophil:nucleus",
+          "node": "nucleus",
+          "parentNode": "white_blood_cell",
+          "name": "Lobed nucleus",
+          "type": "nucleus",
+          "primaryFunction": "Contains DNA. Its connected lobes form a single mature nucleus.",
+          "sourceMaterials": [
+            "Violet nucleus"
+          ],
+          "selectable": false,
+          "extractable": false
+        }
+      ]
+    }
+  ]
+}

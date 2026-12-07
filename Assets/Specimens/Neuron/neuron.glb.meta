@@ -1,0 +1,430 @@
+- !<AssetImportMetadata/b701d3fc-aa73-4ff4-b9e3-188c08a6ecc2>
+  ImportedAssetIds:
+    .hidden/Axon: !<reference> b8ba0af1-9451-4a04-8f76-ca48f9514ee3
+    01e9fcb5c5a29035: !<reference> 59490abf-8e0e-48c3-b04c-5aa2ad94d2e5
+    07cb08a5e7ccd9a0: !<reference> 910704c6-8d42-49c0-831f-05df86cf0782
+    1130cfb102b054a1: !<reference> ff34df34-514c-464e-b5a9-9c0f8d07c3bf
+    26ba073d67b9d0dd: !<reference> 9ad2ea7e-2863-4293-81c6-c7e95240fb29
+    2b8cdc8ae6edd5fd: !<reference> e687fcd3-6c99-487f-91df-ac2c22fc9c93
+    2d154a9923e18469: !<reference> d031fb33-1866-4758-b4c8-2f2f598201bc
+    3442a037f8f46544: !<reference> 8dcb15c6-f6eb-4d21-86c7-14adf94a8867
+    657c264db4d38ac9: !<reference> ec3fd988-968b-475e-aee9-1b2e6169a616
+    88ab437fd121cc69: !<reference> c6b48e22-a57e-4729-b135-796905e2ef83
+    94e03d416d3d2597: !<reference> b751b121-5419-47d6-bf8c-e2f2465df4c8
+    Materials/Axon: !<reference> 2c286484-5be0-45f6-b397-2d046890a5ca
+    Materials/Axon terminals: !<reference> cfa4a362-67e2-46fd-ae51-bbbd5eb0a0b7
+    Materials/Axon terminals|Axon terminals|GraphPassInfo: !<reference> d38a6881-9d01-4f4e-9903-1f5190083910
+    Materials/Axon|Axon|GraphPassInfo: !<reference> a9826e20-7ee0-4697-83d2-73f0439ac0fd
+    Materials/Deep violet nucleolus: !<reference> 5754c797-cbdf-4b98-8c40-57439a372847
+    Materials/Deep violet nucleolus|Deep violet nucleolus|GraphPassInfo: !<reference> 4c395cd7-854b-4e8f-8f79-adb064a1936e
+    Materials/Dendritic arbors: !<reference> b94e63e6-6e3f-48e8-9b60-fb55bf54896c
+    Materials/Dendritic arbors|Dendritic arbors|GraphPassInfo: !<reference> 9b964dcd-5a4b-414f-a168-7cafbfa66403
+    Materials/Myelin sheath: !<reference> ecb48458-cbcc-4a4a-affd-97dc81678dd6
+    Materials/Myelin sheath|Myelin sheath|GraphPassInfo: !<reference> 622deb2f-ece1-4185-b4ae-a538d7828caf
+    Materials/Neuron soma: !<reference> b6d37699-f14f-4901-a73c-cc36d16d8351
+    Materials/Neuron soma|Neuron soma|GraphPassInfo: !<reference> 37bba02f-0c65-47cc-ad57-bf296c24d9cc
+    Materials/Soma cytoplasm: !<reference> 2a9940cd-a541-4afd-87d4-9d769befedf5
+    Materials/Soma cytoplasm|Soma cytoplasm|GraphPassInfo: !<reference> f364b9b4-9380-4206-9b82-9992cf71048b
+    Materials/Violet nucleus: !<reference> 982ebcb5-7c95-4184-af09-7fe36867b707
+    Materials/Violet nucleus|Violet nucleus|GraphPassInfo: !<reference> ddfce015-754a-426c-99c1-a2a88f2392de
+    Meshes/Sphere.327: !<reference> 74bd4a60-dbdf-4763-929b-964d18565ba1
+    Meshes/axon: !<reference> 8e9b8c2b-f378-40cb-9075-740fbcc9d749
+    Meshes/dendrites: !<reference> 233494c9-a7fa-44fb-8c79-a59687460246
+    Meshes/membrane.011: !<reference> 816292c7-4f07-4b6f-b5b4-cf99b06e7979
+    Meshes/myelin: !<reference> d5563706-a05d-4021-8a39-48c87f65618b
+    Meshes/nucleus.001: !<reference> 06d6082f-d82c-4b79-9e84-ffb1d7f8f1a9
+    Meshes/soma: !<reference> 8a823ad5-6196-41a0-bd21-c5988c8d9d0b
+    Meshes/terminals: !<reference> 07bd888f-dc8a-452b-96e0-5ace9be19d1e
+    Scene: !<reference> e0801cfc-d101-42f9-bba3-a1accedccf94
+    a34ff1f297139c4d: !<reference> 6627f5af-72ea-4351-be37-dbf2e6b8af38
+    aab451a7630cc55e: !<reference> 5fc073bb-3d5e-4c4c-af57-5337616c1144
+    ab7b8dd071108bb7: !<reference> 4d1620b4-4773-4b96-a25e-62db9256f79e
+    b6740832a0a13027: !<reference> 1f155ded-bd27-4c50-a42d-afdb6b4d359f
+    b69126a37abacb27: !<reference> a3cb3b99-1a34-432f-939d-d3d6681e3a0c
+    d3d4fbdfa49aec69: !<reference> 2885c210-28a3-4849-991c-9b9fe8f1346b
+    d6a013d5c3aac51e: !<reference> cde0daa5-834a-40b8-813c-6ff0ba94d0fd
+    d8c06d041e12e2a4: !<reference> 9654fb85-2841-47b0-8163-4f8ecdff87c5
+    f2f0a1cc36aad882: !<reference> a02f084d-01d7-4227-b2be-21603e684459
+    f65d27fe6096ce34: !<reference> c89cd603-b5f5-4055-86d8-dd5871d76f87
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> e0801cfc-d101-42f9-bba3-a1accedccf94
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 1f7ac9f4-7d9c-4037-ab77-82ac3b4e0207
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/1f155ded-bd27-4c50-5bd2-502494b2ca60>
+  PrefabRemaps:
+    []
+  Name: soma
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -2.150000, y: 0.180000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 5fc073bb-3d5e-4c4c-50a8-acc89e93eebb
+- !<ObjectPrefabAssetData/1f7ac9f4-7d9c-4037-ab77-82ac3b4e0207>
+  Prototype: !<ObjectOwner/290dd24b-25d3-4a84-91f4-555a0b5f9bf6>
+    PackagePath: ""
+    objects:
+      - !<own> 9ad2ea7e-2863-4293-7e39-3816adbf04d6
+- !<SceneObject/2885c210-28a3-4849-66e3-6460170ecb94>
+  PrefabRemaps:
+    []
+  Name: nucleolus
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: -0.140000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> a3cb3b99-1a34-432f-6c62-2c2997e1c5f3
+- !<RenderMeshVisual/4d1620b4-4773-4b96-5da1-9d246da90861>
+  PrefabRemaps:
+    []
+  Name: myelin
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> ecb48458-cbcc-4a4a-affd-97dc81678dd6
+  Mesh: !<reference> d5563706-a05d-4021-8a39-48c87f65618b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/59490abf-8e0e-48c3-4fb3-a55d526b2d1a>
+  PrefabRemaps:
+    []
+  Name: axon
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 2c286484-5be0-45f6-b397-2d046890a5ca
+  Mesh: !<reference> 8e9b8c2b-f378-40cb-9075-740fbcc9d749
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/5fc073bb-3d5e-4c4c-50a8-acc89e93eebb>
+  PrefabRemaps:
+    []
+  Name: soma
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 2a9940cd-a541-4afd-87d4-9d769befedf5
+  Mesh: !<reference> 8a823ad5-6196-41a0-bd21-c5988c8d9d0b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/6627f5af-72ea-4351-41c8-240d194750c7>
+  PrefabRemaps:
+    []
+  Name: membrane
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -2.150000, y: 0.180000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> a02f084d-01d7-4227-4d41-de9fc197bba6
+- !<SceneObject/8dcb15c6-f6eb-4d21-7938-eb5206b57798>
+  PrefabRemaps:
+    []
+  Name: axon
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 59490abf-8e0e-48c3-4fb3-a55d526b2d1a
+- !<RenderMeshVisual/910704c6-8d42-49c0-7ce0-fa207930f87d>
+  PrefabRemaps:
+    []
+  Name: nucleus.001
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 982ebcb5-7c95-4184-af09-7fe36867b707
+  Mesh: !<reference> 06d6082f-d82c-4b79-9e84-ffb1d7f8f1a9
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/9654fb85-2841-47b0-7e9c-b0713200783a>
+  PrefabRemaps:
+    []
+  Name: neuron
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 8dcb15c6-f6eb-4d21-7938-eb5206b57798
+    - !<own> ff34df34-514c-464e-4a56-63f072f83c40
+    - !<own> 6627f5af-72ea-4351-41c8-240d194750c7
+    - !<own> e687fcd3-6c99-487f-6e20-53d3dd03636c
+    - !<own> d031fb33-1866-4758-4b37-d0d0a67dfe43
+    - !<own> 1f155ded-bd27-4c50-5bd2-502494b2ca60
+    - !<own> cde0daa5-834a-40b8-7ec3-900f456b2f02
+  Components:
+    []
+- !<SceneObject/9ad2ea7e-2863-4293-7e39-3816adbf04d6>
+  PrefabRemaps:
+    []
+  Name: neuron
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> c6b48e22-a57e-4729-4eca-8696fa1d107c
+  Components:
+    []
+- !<RenderMeshVisual/a02f084d-01d7-4227-4d41-de9fc197bba6>
+  PrefabRemaps:
+    []
+  Name: membrane.011
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> b6d37699-f14f-4901-a73c-cc36d16d8351
+  Mesh: !<reference> 816292c7-4f07-4b6f-b5b4-cf99b06e7979
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/a3cb3b99-1a34-432f-6c62-2c2997e1c5f3>
+  PrefabRemaps:
+    []
+  Name: Sphere.327
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 5754c797-cbdf-4b98-8c40-57439a372847
+  Mesh: !<reference> 74bd4a60-dbdf-4763-929b-964d18565ba1
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/b751b121-5419-47d6-4073-1d0db9a20b37>
+  PrefabRemaps:
+    []
+  Name: dendrites
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> b94e63e6-6e3f-48e8-9b60-fb55bf54896c
+  Mesh: !<reference> 233494c9-a7fa-44fb-8c79-a59687460246
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/c6b48e22-a57e-4729-4eca-8696fa1d107c>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> ec3fd988-968b-475e-5116-e4d19e9659e9
+  Components:
+    []
+- !<RenderMeshVisual/c89cd603-b5f5-4055-7927-22a78e289078>
+  PrefabRemaps:
+    []
+  Name: terminals
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> cfa4a362-67e2-46fd-ae51-bbbd5eb0a0b7
+  Mesh: !<reference> 07bd888f-dc8a-452b-96e0-5ace9be19d1e
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/cde0daa5-834a-40b8-7ec3-900f456b2f02>
+  PrefabRemaps:
+    []
+  Name: terminals
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> c89cd603-b5f5-4055-7927-22a78e289078
+- !<SceneObject/d031fb33-1866-4758-4b37-d0d0a67dfe43>
+  PrefabRemaps:
+    []
+  Name: nucleus
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -2.150000, y: 0.100000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 2885c210-28a3-4849-66e3-6460170ecb94
+  Components:
+    - !<own> 910704c6-8d42-49c0-7ce0-fa207930f87d
+- !<SceneObject/e687fcd3-6c99-487f-6e20-53d3dd03636c>
+  PrefabRemaps:
+    []
+  Name: myelin
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 4d1620b4-4773-4b96-5da1-9d246da90861
+- !<SceneObject/ec3fd988-968b-475e-5116-e4d19e9659e9>
+  PrefabRemaps:
+    []
+  Name: Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9654fb85-2841-47b0-7e9c-b0713200783a
+  Components:
+    []
+- !<SceneObject/ff34df34-514c-464e-4a56-63f072f83c40>
+  PrefabRemaps:
+    []
+  Name: dendrites
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b751b121-5419-47d6-4073-1d0db9a20b37

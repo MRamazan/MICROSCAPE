@@ -1,0 +1,374 @@
+- !<AssetImportMetadata/fc6f318b-eb9e-4985-ae1b-58731bce3121>
+  ImportedAssetIds:
+    .hidden/antennae: !<reference> 596efd5a-55cd-4953-870c-cd308f79079e
+    04ee5deed2f4f54c: !<reference> 58ff1bd6-9bd8-4833-8dd6-10eb200ee32b
+    0f54aa03579a0f58: !<reference> 6aa4c063-9ebd-40bc-b1a2-bd3472791e8a
+    186cc105b59fb332: !<reference> b36186ab-5979-46f5-b2f3-767bf3442b6c
+    26ba073d67b9d0dd: !<reference> 85702423-d659-4dd8-91a7-427eec9fa018
+    36555502c9e997a6: !<reference> e5104006-f5c7-4f50-a5fe-63a97ff87783
+    36e62b7400a91de2: !<reference> 7cc02d55-b0d7-4dee-9288-3b88d4f05f99
+    3d4c3d3e8d2c5d9a: !<reference> db637abd-4180-4f00-bcd5-66fd4267a836
+    56eb38b1503338fb: !<reference> 21af2589-5710-4b40-b459-6ca5c03338fe
+    657c264db4d38ac9: !<reference> 1886022e-85d9-44ce-9ee8-4bc9e8087063
+    67a2cca6d2823033: !<reference> 200297b3-7a50-44cc-ab38-700d9e68288d
+    81725d22db90a166: !<reference> a63f87ed-43fe-4636-8d93-d73d028f8c42
+    885ec6a6a3536495: !<reference> e5d37137-e906-4727-92cb-f36a81ff7007
+    88ab437fd121cc69: !<reference> ee9a7acb-2934-4789-b532-bfa868a25253
+    907a4d13abd55464: !<reference> 3df1fa4c-bdd2-4593-87d2-f615fd7c70fd
+    Materials/antennae: !<reference> 3267ac7a-5cf2-4187-807e-f03ea18bfe66
+    Materials/antennae|antennae|GraphPassInfo: !<reference> de18c0b2-c9a5-4893-b7dc-3e2f0eca88b6
+    Materials/cytoplasm: !<reference> 3740778d-1688-4db3-9a6d-657486d1bdd4
+    Materials/cytoplasm|cytoplasm|GraphPassInfo: !<reference> e4e019b8-6cf1-4d1b-a226-18cc8a61f8a1
+    Materials/membrane: !<reference> 3f235b11-bb11-4601-bee9-e7bce103a986
+    Materials/membrane|membrane|GraphPassInfo: !<reference> cdc78156-d575-4550-889e-a8f8e9cb45bf
+    Materials/nucleoid: !<reference> aa591a8c-9462-46a9-ac79-d7b6c14bb852
+    Materials/nucleoid|nucleoid|GraphPassInfo: !<reference> cc07e845-491e-49d4-9dad-7f58e11cef89
+    Materials/ribosomes: !<reference> 1388473b-2fbe-4255-8295-ee29cc0aa01b
+    Materials/ribosomes|ribosomes|GraphPassInfo: !<reference> 3e648f8e-be30-461f-bd51-c84d579cd749
+    Materials/thylakoids: !<reference> 26e95711-7f94-4c32-85c1-c6e8e244ac7c
+    Materials/thylakoids|thylakoids|GraphPassInfo: !<reference> 7fa948a0-bb1d-40a5-9bbb-fea6bfad53fe
+    Materials/wall: !<reference> 9dd46ebd-81c7-4ce0-8799-39a4f4800089
+    Materials/wall|wall|GraphPassInfo: !<reference> ff261b42-6d2d-4906-94ac-c5de7c066f22
+    Meshes/Sphere.096: !<reference> 6180852c-cc3e-43f1-b02f-74b9927607ca
+    Meshes/cytoplasm: !<reference> a0723bf6-140b-4349-badb-14926ac11f9f
+    Meshes/membrane: !<reference> 4a48a87e-e115-41b0-ba6b-60850b79a3bf
+    Meshes/nucleoid: !<reference> 3e50996b-dbb4-4412-83ac-bbf81603b357
+    Meshes/thylakoids: !<reference> 0258e82e-8a68-49b7-aa42-9a741a02f0e5
+    Meshes/thylakoids1: !<reference> 1c722d0e-0079-457e-b82c-fa37e4dd1518
+    Meshes/wall: !<reference> 1e66cb9d-4f02-4890-bd7b-28c8e593cf4b
+    Scene: !<reference> 8d25d531-1903-4f20-8722-b472ce81251d
+    a7c9fd79a4804211: !<reference> 068ad3e3-e3e0-4d03-8109-9032d292c391
+    f735f4c71420ffc0: !<reference> 61cfc02d-770d-49b3-93d5-f23068d6ac97
+    fbd95f9ba04542f5: !<reference> 52b4a226-0edd-451d-be08-90747617468c
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 8d25d531-1903-4f20-8722-b472ce81251d
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> a43ddd8f-b937-44fa-ac68-555a0013e0e2
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/068ad3e3-e3e0-4d03-7ef6-6fcd2d6d3c6e>
+  PrefabRemaps:
+    []
+  Name: cyanobacterium
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 7cc02d55-b0d7-4dee-6d77-c4772b0fa066
+    - !<own> a63f87ed-43fe-4636-726c-28c2fd7073bd
+    - !<own> 21af2589-5710-4b40-4ba6-935a3fccc701
+    - !<own> e5d37137-e906-4727-6d34-0c957e008ff8
+    - !<own> 6aa4c063-9ebd-40bc-4e5d-42cb8d86e175
+    - !<own> 200297b3-7a50-44cc-54c7-8ff26197d772
+  Components:
+    []
+- !<SceneObject/1886022e-85d9-44ce-6117-b43617f78f9c>
+  PrefabRemaps:
+    []
+  Name: Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 068ad3e3-e3e0-4d03-7ef6-6fcd2d6d3c6e
+  Components:
+    []
+- !<SceneObject/200297b3-7a50-44cc-54c7-8ff26197d772>
+  PrefabRemaps:
+    []
+  Name: wall
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 61cfc02d-770d-49b3-6c2a-0dcf97295368
+- !<SceneObject/21af2589-5710-4b40-4ba6-935a3fccc701>
+  PrefabRemaps:
+    []
+  Name: nucleoid
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 52b4a226-0edd-451d-41f7-6f8b89e8b973
+- !<RenderMeshVisual/3df1fa4c-bdd2-4593-782d-09ea02838f02>
+  PrefabRemaps:
+    []
+  Name: membrane
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 3f235b11-bb11-4601-bee9-e7bce103a986
+  Mesh: !<reference> 4a48a87e-e115-41b0-ba6b-60850b79a3bf
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/52b4a226-0edd-451d-41f7-6f8b89e8b973>
+  PrefabRemaps:
+    []
+  Name: nucleoid
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> aa591a8c-9462-46a9-ac79-d7b6c14bb852
+  Mesh: !<reference> 3e50996b-dbb4-4412-83ac-bbf81603b357
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/58ff1bd6-9bd8-4833-7229-ef14dff11cd4>
+  PrefabRemaps:
+    []
+  Name: thylakoids
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 26e95711-7f94-4c32-85c1-c6e8e244ac7c
+  Mesh: !<reference> 0258e82e-8a68-49b7-aa42-9a741a02f0e5
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/61cfc02d-770d-49b3-6c2a-0dcf97295368>
+  PrefabRemaps:
+    []
+  Name: wall
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 9dd46ebd-81c7-4ce0-8799-39a4f4800089
+  Mesh: !<reference> 1e66cb9d-4f02-4890-bd7b-28c8e593cf4b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/6aa4c063-9ebd-40bc-4e5d-42cb8d86e175>
+  PrefabRemaps:
+    []
+  Name: thylakoids
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 58ff1bd6-9bd8-4833-7229-ef14dff11cd4
+    - !<own> b36186ab-5979-46f5-4d0c-89840cbbd493
+- !<SceneObject/7cc02d55-b0d7-4dee-6d77-c4772b0fa066>
+  PrefabRemaps:
+    []
+  Name: cytoplasm
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> db637abd-4180-4f00-432a-9902bd9857c9
+- !<SceneObject/85702423-d659-4dd8-6e58-bd8113605fe7>
+  PrefabRemaps:
+    []
+  Name: cyanobacterium-preview
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> ee9a7acb-2934-4789-4acd-4057975dadac
+  Components:
+    []
+- !<ObjectPrefabAssetData/a43ddd8f-b937-44fa-ac68-555a0013e0e2>
+  Prototype: !<ObjectOwner/0fcdb384-d61c-4eaf-bed8-61d8eb4a46f7>
+    PackagePath: ""
+    objects:
+      - !<own> 85702423-d659-4dd8-6e58-bd8113605fe7
+- !<SceneObject/a63f87ed-43fe-4636-726c-28c2fd7073bd>
+  PrefabRemaps:
+    []
+  Name: membrane
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 3df1fa4c-bdd2-4593-782d-09ea02838f02
+- !<RenderMeshVisual/b36186ab-5979-46f5-4d0c-89840cbbd493>
+  PrefabRemaps:
+    []
+  Name: thylakoids
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 3267ac7a-5cf2-4187-807e-f03ea18bfe66
+  Mesh: !<reference> 1c722d0e-0079-457e-b82c-fa37e4dd1518
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/db637abd-4180-4f00-432a-9902bd9857c9>
+  PrefabRemaps:
+    []
+  Name: cytoplasm
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 3740778d-1688-4db3-9a6d-657486d1bdd4
+  Mesh: !<reference> a0723bf6-140b-4349-badb-14926ac11f9f
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/e5104006-f5c7-4f50-5a01-9c568007887c>
+  PrefabRemaps:
+    []
+  Name: Sphere.096
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 1388473b-2fbe-4255-8295-ee29cc0aa01b
+  Mesh: !<reference> 6180852c-cc3e-43f1-b02f-74b9927607ca
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/e5d37137-e906-4727-6d34-0c957e008ff8>
+  PrefabRemaps:
+    []
+  Name: ribosomes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.700275, y: 0.015549, z: 0.645997}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> e5104006-f5c7-4f50-5a01-9c568007887c
+- !<SceneObject/ee9a7acb-2934-4789-4acd-4057975dadac>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 1886022e-85d9-44ce-6117-b43617f78f9c
+  Components:
+    []

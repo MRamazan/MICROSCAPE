@@ -1,0 +1,330 @@
+{
+  "schema_version": 1,
+  "anatomy_by_id": {
+    "plasma-membrane": {
+      "english_name": "Plasma membrane",
+      "synonyms": [
+        "cell membrane",
+        "outer membrane"
+      ],
+      "shape_description": "A thin boundary shown as a rounded cutaway shell.",
+      "function": "Controls what enters and leaves the cell and helps the cell respond to signals.",
+      "facts": [
+        "The open edge and thickness are exaggerated so you can see inside."
+      ],
+      "related_anatomy_type_ids": [
+        "cytoplasm",
+        "cytoskeleton"
+      ],
+      "source_references": [
+        {
+          "path": "asset-audit/organelle_manifest.json",
+          "entry": "animal-cell:membrane"
+        },
+        {
+          "path": "build_animal_detailed.py",
+          "entry": "membrane"
+        },
+        {
+          "path": "README.md",
+          "entry": "Animal Cell teaching scope"
+        }
+      ]
+    },
+    "cytoplasm": {
+      "english_name": "Cytoplasm",
+      "synonyms": [
+        "cell interior"
+      ],
+      "shape_description": "A shallow blue cutaway surface representing the cell interior.",
+      "function": "Provides the environment where many cell processes take place.",
+      "facts": [
+        "In this model the blue mesh stands for the surrounding interior."
+      ],
+      "related_anatomy_type_ids": [
+        "plasma-membrane",
+        "cytoskeleton"
+      ],
+      "source_references": [
+        {
+          "path": "asset-audit/organelle_manifest.json",
+          "entry": "animal-cell:cytoplasm"
+        },
+        {
+          "path": "build_animal_detailed.py",
+          "entry": "cytoplasm"
+        },
+        {
+          "path": "README.md",
+          "entry": "Animal Cell teaching scope"
+        }
+      ]
+    },
+    "nucleus": {
+      "english_name": "Nucleus",
+      "synonyms": [
+        "cell nucleus"
+      ],
+      "shape_description": "A rounded purple compartment with an open cutaway and a dark sphere inside.",
+      "function": "Holds most of the cell's DNA and helps control which genes are active.",
+      "facts": [
+        "The dark sphere represents the nucleolus."
+      ],
+      "related_anatomy_type_ids": [
+        "nucleolus",
+        "endoplasmic-reticulum"
+      ],
+      "source_references": [
+        {
+          "path": "asset-audit/organelle_manifest.json",
+          "entry": "animal-cell:nucleus"
+        },
+        {
+          "path": "build_animal_detailed.py",
+          "entry": "nucleus"
+        },
+        {
+          "path": "README.md",
+          "entry": "Animal Cell teaching scope"
+        }
+      ]
+    },
+    "nucleolus": {
+      "english_name": "Nucleolus",
+      "synonyms": [
+        "nuclear body"
+      ],
+      "shape_description": "A dark violet sphere within the nucleus cutaway.",
+      "function": "Helps assemble the parts that become ribosomes.",
+      "facts": [
+        "The nucleolus has no membrane of its own."
+      ],
+      "related_anatomy_type_ids": [
+        "nucleus",
+        "ribosome"
+      ],
+      "source_references": [
+        {
+          "path": "asset-audit/organelle_manifest.json",
+          "entry": "animal-cell:nucleolus"
+        },
+        {
+          "path": "build_animal_detailed.py",
+          "entry": "nucleolus"
+        },
+        {
+          "path": "README.md",
+          "entry": "Animal Cell teaching scope"
+        }
+      ]
+    },
+    "endoplasmic-reticulum": {
+      "english_name": "Endoplasmic reticulum",
+      "synonyms": [
+        "ER",
+        "rough ER",
+        "smooth ER"
+      ],
+      "shape_description": "Folded purple sheets dotted with particles and adjoining rose-colored tubules.",
+      "function": "Helps make and process proteins and lipids.",
+      "facts": [
+        "Rough ER has attached ribosomes. Smooth ER lacks them."
+      ],
+      "related_anatomy_type_ids": [
+        "nucleus",
+        "ribosome",
+        "golgi-apparatus"
+      ],
+      "source_references": [
+        {
+          "path": "asset-audit/organelle_manifest.json",
+          "entry": "animal-cell:er"
+        },
+        {
+          "path": "build_animal_detailed.py",
+          "entry": "er"
+        },
+        {
+          "path": "README.md",
+          "entry": "Animal Cell teaching scope"
+        }
+      ]
+    },
+    "golgi-apparatus": {
+      "english_name": "Golgi apparatus",
+      "synonyms": [
+        "Golgi",
+        "Golgi body",
+        "Golgi complex"
+      ],
+      "shape_description": "Curved rose-colored stacks with small round vesicles.",
+      "function": "Modifies, sorts, and packages proteins and lipids for delivery.",
+      "facts": [
+        "The flattened sacs in the stack are called cisternae."
+      ],
+      "related_anatomy_type_ids": [
+        "endoplasmic-reticulum",
+        "vesicle"
+      ],
+      "source_references": [
+        {
+          "path": "asset-audit/organelle_manifest.json",
+          "entry": "animal-cell:golgi"
+        },
+        {
+          "path": "build_animal_detailed.py",
+          "entry": "golgi"
+        },
+        {
+          "path": "README.md",
+          "entry": "Animal Cell teaching scope"
+        }
+      ]
+    },
+    "mitochondrion": {
+      "english_name": "Mitochondrion",
+      "synonyms": [
+        "mitochondria",
+        "mitochondrial organelle"
+      ],
+      "shape_description": "An oval coral cutaway with a peach rim and repeated inner folds.",
+      "function": "Makes much of the cell's ATP during aerobic respiration.",
+      "facts": [
+        "The inner-membrane folds are called cristae. They increase the membrane's surface area.",
+        "The four examples are schematic and do not represent a typical count."
+      ],
+      "related_anatomy_type_ids": [
+        "cytoplasm"
+      ],
+      "source_references": [
+        {
+          "path": "asset-audit/organelle_manifest.json",
+          "entry": "animal-cell:mitochondria"
+        },
+        {
+          "path": "build_animal_detailed.py",
+          "entry": "mitochondria"
+        },
+        {
+          "path": "README.md",
+          "entry": "Animal Cell teaching scope"
+        }
+      ]
+    },
+    "cytoskeleton": {
+      "english_name": "Cytoskeleton",
+      "synonyms": [
+        "cell scaffold",
+        "cytoskeletal fibers"
+      ],
+      "shape_description": "A loose network of fine pale-blue strands.",
+      "function": "Helps maintain cell shape and supports movement and transport inside the cell.",
+      "related_anatomy_type_ids": [
+        "centriole",
+        "plasma-membrane"
+      ],
+      "source_references": [
+        {
+          "path": "asset-audit/organelle_manifest.json",
+          "entry": "animal-cell:fibers"
+        },
+        {
+          "path": "build_animal_detailed.py",
+          "entry": "fibers"
+        },
+        {
+          "path": "README.md",
+          "entry": "Animal Cell teaching scope"
+        }
+      ]
+    },
+    "vesicle": {
+      "english_name": "Vesicle",
+      "synonyms": [
+        "vesicles",
+        "membrane sac"
+      ],
+      "shape_description": "Small rounded sacs shown as gold particles in the cytoplasm.",
+      "function": "Carries or stores material inside the cell.",
+      "related_anatomy_type_ids": [
+        "golgi-apparatus",
+        "endoplasmic-reticulum"
+      ],
+      "source_references": [
+        {
+          "path": "asset-audit/organelle_manifest.json",
+          "entry": "animal-cell:vesicles"
+        },
+        {
+          "path": "build_animal_detailed.py",
+          "entry": "vesicles"
+        },
+        {
+          "path": "README.md",
+          "entry": "Animal Cell teaching scope"
+        }
+      ]
+    },
+    "ribosome": {
+      "english_name": "Ribosome",
+      "synonyms": [
+        "ribosomes",
+        "free ribosomes",
+        "ER-bound ribosomes"
+      ],
+      "shape_description": "Tiny lavender particles shown free in the cytoplasm or attached to rough ER.",
+      "function": "Reads messenger RNA to build proteins.",
+      "facts": [
+        "The model exaggerates ribosome size. Some are free and some are bound to rough ER."
+      ],
+      "related_anatomy_type_ids": [
+        "endoplasmic-reticulum",
+        "nucleolus"
+      ],
+      "source_references": [
+        {
+          "path": "asset-audit/organelle_manifest.json",
+          "entry": "animal-cell:ribosomes"
+        },
+        {
+          "path": "build_animal_detailed.py",
+          "entry": "ribosomes"
+        },
+        {
+          "path": "README.md",
+          "entry": "Animal Cell teaching scope"
+        }
+      ]
+    },
+    "centriole": {
+      "english_name": "Centriole",
+      "synonyms": [
+        "centrioles",
+        "centriole pair"
+      ],
+      "shape_description": "Two roughly perpendicular golden cylinders, each shown as a ring of tubes.",
+      "function": "Helps the centrosome organize microtubules, including during cell division.",
+      "facts": [
+        "This cell shows a pair of centrioles.",
+        "The tube bundles simplify the nine sets of microtubule triplets in each centriole."
+      ],
+      "related_anatomy_type_ids": [
+        "cytoskeleton"
+      ],
+      "source_references": [
+        {
+          "path": "asset-audit/organelle_manifest.json",
+          "entry": "animal-cell:centrioles"
+        },
+        {
+          "path": "build_animal_detailed.py",
+          "entry": "centrioles"
+        },
+        {
+          "path": "README.md",
+          "entry": "Animal Cell teaching scope"
+        }
+      ]
+    }
+  }
+}

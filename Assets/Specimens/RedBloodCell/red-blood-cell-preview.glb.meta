@@ -1,0 +1,185 @@
+- !<AssetImportMetadata/123a3bf8-826c-4d41-965f-6ea69e956079>
+  ImportedAssetIds:
+    .hidden/Erythrocyte surface: !<reference> 1dde798b-c853-41ac-b0ff-ce2ce2b0b854
+    00e44ec55f9e0e9d: !<reference> 743e696c-9fee-4289-8414-4ce61e3ee140
+    05600ca501ef1dc8: !<reference> 5696f815-1db8-466b-8f47-a3ec8ac8a8a7
+    26ba073d67b9d0dd: !<reference> 9b5022b9-00ce-46a5-bca8-53a90316aa86
+    657c264db4d38ac9: !<reference> 0367c31c-7184-49a0-a035-6f228bda2785
+    6a59daf1bee33d87: !<reference> 9564032d-3ee9-428c-ae2e-e613eb68b59f
+    88ab437fd121cc69: !<reference> 050625cf-f373-41cd-920d-11e7e51e33c6
+    Materials/Erythrocyte surface: !<reference> 34a37d51-a0b7-4d0a-8977-cb5d7171557c
+    Materials/Erythrocyte surface|Erythrocyte surface|GraphPassInfo: !<reference> 29723795-00f7-4aa4-890b-895d08b4ab08
+    Materials/Hemoglobin-rich cytoplasm volume: !<reference> b406a1bb-4779-4165-97b3-6cdb154064fb
+    Materials/Hemoglobin-rich cytoplasm volume|Hemoglobin-rich cytoplasm volume|GraphPassInfo: !<reference> 2a61fca6-5162-42dc-b4a2-2a191c60106a
+    Meshes/membrane: !<reference> e3ca07bc-e7ff-4e18-89ea-72ba4df80bbb
+    Meshes/rbc_cytoplasm: !<reference> 0c3d3357-5dc4-435e-829f-c69cf425ffe6
+    Scene: !<reference> e48a167c-c655-4a78-91fd-e3f25a558091
+    a1ea14ff55d253c9: !<reference> 8ebab37e-7782-4b3c-9847-ad6242559db3
+    f6a99b166f373d09: !<reference> 5a93e1b0-a4bd-49af-9331-aa1753fbed06
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> e48a167c-c655-4a78-91fd-e3f25a558091
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 4362933a-0da8-47ac-994b-62a94c8a86d7
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/0367c31c-7184-49a0-5fca-90dd7425d87a>
+  PrefabRemaps:
+    []
+  Name: Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 8ebab37e-7782-4b3c-67b8-529dbdaa624c
+  Components:
+    []
+- !<SceneObject/050625cf-f373-41cd-6df2-ee181ae1cc39>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 0367c31c-7184-49a0-5fca-90dd7425d87a
+  Components:
+    []
+- !<ObjectPrefabAssetData/4362933a-0da8-47ac-994b-62a94c8a86d7>
+  Prototype: !<ObjectOwner/3cdad3d1-2d17-44a0-80fb-7afbaccef38e>
+    PackagePath: ""
+    objects:
+      - !<own> 9b5022b9-00ce-46a5-4357-ac56fce95579
+- !<RenderMeshVisual/5696f815-1db8-466b-70b8-5c1375375758>
+  PrefabRemaps:
+    []
+  Name: membrane
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 34a37d51-a0b7-4d0a-8977-cb5d7171557c
+  Mesh: !<reference> e3ca07bc-e7ff-4e18-89ea-72ba4df80bbb
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/5a93e1b0-a4bd-49af-6cce-55e8ac0412f9>
+  PrefabRemaps:
+    []
+  Name: rbc_cytoplasm
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 743e696c-9fee-4289-7beb-b319e1c11ebf
+- !<RenderMeshVisual/743e696c-9fee-4289-7beb-b319e1c11ebf>
+  PrefabRemaps:
+    []
+  Name: rbc_cytoplasm
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> b406a1bb-4779-4165-97b3-6cdb154064fb
+  Mesh: !<reference> 0c3d3357-5dc4-435e-829f-c69cf425ffe6
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/8ebab37e-7782-4b3c-67b8-529dbdaa624c>
+  PrefabRemaps:
+    []
+  Name: red_blood_cell
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9564032d-3ee9-428c-51d1-19ec14974a60
+    - !<own> 5a93e1b0-a4bd-49af-6cce-55e8ac0412f9
+  Components:
+    []
+- !<SceneObject/9564032d-3ee9-428c-51d1-19ec14974a60>
+  PrefabRemaps:
+    []
+  Name: membrane
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 5696f815-1db8-466b-70b8-5c1375375758
+- !<SceneObject/9b5022b9-00ce-46a5-4357-ac56fce95579>
+  PrefabRemaps:
+    []
+  Name: red-blood-cell-preview
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 050625cf-f373-41cd-6df2-ee181ae1cc39
+  Components:
+    []

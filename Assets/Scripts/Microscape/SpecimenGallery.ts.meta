@@ -1,0 +1,89 @@
+- !<AssetImportMetadata/5745e02c-491b-4c21-9c35-00eb0b91bcbe>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> ddb2868f-1090-43fe-8588-f9399fa0f959
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> ddb2868f-1090-43fe-8588-f9399fa0f959
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 5f9d4959-9b27-46a1-8ece-de718fb0a5be
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/5f9d4959-9b27-46a1-8ece-de718fb0a5be>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 8485930d-00e6-4e07-8b33-60e79b548203
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cyanobacteriumHero: false
+    cyanobacteriumThumbnail: false
+    holoMaterial: false
+    neuronHero: false
+    neuronThumbnail: false
+    neutrophilHero: false
+    neutrophilThumbnail: false
+    plantHero: false
+    plantThumbnail: false
+    redBloodCellHero: false
+    redBloodCellThumbnail: false
+    spermCellHero: false
+    spermCellThumbnail: false
+    thumbnail: false
+    workspace: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - workspace: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      thumbnail: !<reference.ObjectPrefab> 00000000-0000-0000-0000-000000000000
+      holoMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      plantHero: !<reference.ObjectPrefab> 00000000-0000-0000-0000-000000000000
+      plantThumbnail: !<reference.ObjectPrefab> 00000000-0000-0000-0000-000000000000
+      cyanobacteriumHero: !<reference.ObjectPrefab> 00000000-0000-0000-0000-000000000000
+      cyanobacteriumThumbnail: !<reference.ObjectPrefab> 00000000-0000-0000-0000-000000000000
+      neuronHero: !<reference.ObjectPrefab> 00000000-0000-0000-0000-000000000000
+      neuronThumbnail: !<reference.ObjectPrefab> 00000000-0000-0000-0000-000000000000
+      neutrophilHero: !<reference.ObjectPrefab> 00000000-0000-0000-0000-000000000000
+      neutrophilThumbnail: !<reference.ObjectPrefab> 00000000-0000-0000-0000-000000000000
+      redBloodCellHero: !<reference.ObjectPrefab> 00000000-0000-0000-0000-000000000000
+      redBloodCellThumbnail: !<reference.ObjectPrefab> 00000000-0000-0000-0000-000000000000
+      spermCellHero: !<reference.ObjectPrefab> 00000000-0000-0000-0000-000000000000
+      spermCellThumbnail: !<reference.ObjectPrefab> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input AssignableType_1 workspace
+    - // @input Asset.ObjectPrefab thumbnail
+    - // @input Asset.Material holoMaterial
+    - // @input Asset.ObjectPrefab plantHero
+    - // @input Asset.ObjectPrefab plantThumbnail
+    - // @input Asset.ObjectPrefab cyanobacteriumHero
+    - // @input Asset.ObjectPrefab cyanobacteriumThumbnail
+    - // @input Asset.ObjectPrefab neuronHero
+    - // @input Asset.ObjectPrefab neuronThumbnail
+    - // @input Asset.ObjectPrefab neutrophilHero
+    - // @input Asset.ObjectPrefab neutrophilThumbnail
+    - // @input Asset.ObjectPrefab redBloodCellHero
+    - // @input Asset.ObjectPrefab redBloodCellThumbnail
+    - // @input Asset.ObjectPrefab spermCellHero
+    - // @input Asset.ObjectPrefab spermCellThumbnail

@@ -1,0 +1,1047 @@
+{
+  "schemaVersion": 1,
+  "sourceRepository": "https://github.com/Irissunsun/cell-atelier",
+  "sourceHashesSha256": {
+    "LICENSE": "8c002c42950168d38bbb3dbd8001387cef5165397572b6b917b30c87a8c7572b",
+    "src.js": "f372923e43f680a5dc0018773677afa75ee44711eac984545a98a1eb7e22ff7f",
+    "specimens.js": "6921cf4b56c6c328161762f4b07658d9d076d21c7a938a5990143d3032ac8fc0"
+  },
+  "attribution": "Cell Atelier contributors, Copyright (c) 2026. MIT. See source-assets/LICENSE and the project attribution report.",
+  "extractionEvidence": "Local authored src.js and specimens.js, checked against the local resolved-entry audit. English translations cover the original description field. The longer educational description supports AI explanations. The card description gives the primary function in one view.",
+  "records": [
+    {
+      "specimenId": "animal-cell",
+      "anatomyTypeId": "plasma-membrane",
+      "sourceSpecimen": "animal-cell",
+      "sourceCategory": "membrane",
+      "sourceReference": {
+        "file": "src.js",
+        "line": 16
+      },
+      "originalNameZh": "细胞膜",
+      "originalDescriptionZh": "细胞与外部环境之间的选择性边界，参与物质运输、细胞识别和信号交流。",
+      "translatedDescription": "A selective boundary between the cell and its environment. It participates in material transport, cell recognition, and signaling.",
+      "cardDescription": "Controls what enters and leaves the cell and helps the cell respond to signals.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": "The website's membrane hiding control is not part of the Lens card.",
+      "fallback": null,
+      "instanceIds": [
+        "membrane"
+      ],
+      "educationalDescription": "The plasma membrane is a selective boundary between the cell and its surroundings. Its double layer of lipids and embedded proteins regulate what moves through it. Proteins at the surface also help cells recognize signals and respond to them."
+    },
+    {
+      "specimenId": "animal-cell",
+      "anatomyTypeId": "cytoplasm",
+      "sourceSpecimen": "animal-cell",
+      "sourceCategory": null,
+      "sourceReference": null,
+      "originalNameZh": null,
+      "originalDescriptionZh": null,
+      "translatedDescription": null,
+      "cardDescription": "Provides the environment where many cell processes take place.",
+      "translationStatus": "no_direct_source",
+      "summarizationStatus": "supplemented",
+      "scientificOrModelNotes": null,
+      "fallback": "No dedicated Cell Atelier interactive entry for this depicted cytoplasm. The English card uses locally verified supplemental content.",
+      "instanceIds": [
+        "cytoplasm"
+      ],
+      "educationalDescription": "The cytoplasm is the material inside the cell membrane outside the nucleus. It includes the fluid called cytosol and the structures suspended in it. Many chemical reactions take place in the cytosol, while the model shows the cytoplasm as a simplified colored region."
+    },
+    {
+      "specimenId": "animal-cell",
+      "anatomyTypeId": "nucleus",
+      "sourceSpecimen": "animal-cell",
+      "sourceCategory": "nucleus",
+      "sourceReference": {
+        "file": "src.js",
+        "line": 12
+      },
+      "originalNameZh": "细胞核",
+      "originalDescriptionZh": "细胞的遗传信息中心。核膜包裹着染色质，内部的核仁参与核糖体的形成。",
+      "translatedDescription": "The center of the cell's genetic information. The nuclear envelope encloses chromatin, and the nucleolus inside participates in forming ribosomes.",
+      "cardDescription": "Holds most of the cell's DNA and helps control which genes are active.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "nucleus"
+      ],
+      "educationalDescription": "The nucleus holds most of the cell's DNA and helps regulate which genes are active. A two-layered membrane surrounds the DNA and its associated proteins. The dark sphere in the cutaway represents the nucleolus, which helps assemble ribosomes."
+    },
+    {
+      "specimenId": "animal-cell",
+      "anatomyTypeId": "nucleolus",
+      "sourceSpecimen": "animal-cell",
+      "sourceCategory": "nucleus",
+      "sourceReference": {
+        "file": "src.js",
+        "line": 12
+      },
+      "originalNameZh": "细胞核",
+      "originalDescriptionZh": "细胞的遗传信息中心。核膜包裹着染色质，内部的核仁参与核糖体的形成。",
+      "translatedDescription": "The center of the cell's genetic information. The nuclear envelope encloses chromatin, and the nucleolus inside participates in forming ribosomes.",
+      "cardDescription": "Helps assemble the parts that become ribosomes.",
+      "translationStatus": "parent_category_only",
+      "summarizationStatus": "supplemented",
+      "scientificOrModelNotes": null,
+      "fallback": "The source nucleus entry mentions the nucleolus. The separate native instance uses locally verified supplemental content.",
+      "instanceIds": [
+        "nucleolus"
+      ],
+      "educationalDescription": "The nucleolus is a dense region inside the nucleus with no membrane of its own. It makes and processes ribosomal RNA and combines it with proteins to assemble ribosome subunits. These subunits leave the nucleus and take part in protein production."
+    },
+    {
+      "specimenId": "animal-cell",
+      "anatomyTypeId": "mitochondrion",
+      "sourceSpecimen": "animal-cell",
+      "sourceCategory": "mitochondria",
+      "sourceReference": {
+        "file": "src.js",
+        "line": 13
+      },
+      "originalNameZh": "线粒体",
+      "originalDescriptionZh": "细胞进行有氧呼吸的重要场所。内部膜折叠形成嵴，为能量转换提供更大的表面积。",
+      "translatedDescription": "An important site of aerobic respiration in the cell. The inner membrane folds into cristae, providing more surface area for energy conversion.",
+      "cardDescription": "Makes ATP during respiration. Inner folds called cristae give ATP-making proteins more space.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "mitochondrion_01",
+        "mitochondrion_02",
+        "mitochondrion_03",
+        "mitochondrion_04"
+      ],
+      "educationalDescription": "Mitochondria are major sites of aerobic respiration. Folds called cristae give the inner membrane more surface area for proteins that work together to make ATP. Cells use ATP to power many activities, including movement and the transport of molecules."
+    },
+    {
+      "specimenId": "animal-cell",
+      "anatomyTypeId": "endoplasmic-reticulum",
+      "sourceSpecimen": "animal-cell",
+      "sourceCategory": "er",
+      "sourceReference": {
+        "file": "src.js",
+        "line": 14
+      },
+      "originalNameZh": "内质网",
+      "originalDescriptionZh": "核周围相互连通的膜性结构。紫色片层表示粗面内质网，粉色分支管道表示光面内质网；粗面内质网上附着核糖体。",
+      "translatedDescription": "An interconnected membrane structure around the nucleus. Purple sheets represent rough endoplasmic reticulum and pink branching tubes represent smooth endoplasmic reticulum. Ribosomes attach to the rough endoplasmic reticulum.",
+      "cardDescription": "Helps make and process proteins and lipids.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "er"
+      ],
+      "educationalDescription": "The endoplasmic reticulum is a connected network of membranes near the nucleus. Ribosomes on rough ER make proteins that the ER helps process. Smooth ER lacks attached ribosomes and helps make lipids. The model shows these regions as folded sheets and branching tubes."
+    },
+    {
+      "specimenId": "animal-cell",
+      "anatomyTypeId": "golgi-apparatus",
+      "sourceSpecimen": "animal-cell",
+      "sourceCategory": "golgi",
+      "sourceReference": {
+        "file": "src.js",
+        "line": 15
+      },
+      "originalNameZh": "高尔基体",
+      "originalDescriptionZh": "由层叠的扁平膜囊组成，接收来自内质网的物质，进一步修饰、分类并包装。",
+      "translatedDescription": "A stack of flattened membrane sacs that receives material from the endoplasmic reticulum and modifies, sorts, and packages it.",
+      "cardDescription": "Modifies, sorts, and packages proteins and lipids for delivery.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "golgi"
+      ],
+      "educationalDescription": "The Golgi apparatus is a stack of flattened membrane sacs that receives material from the endoplasmic reticulum. It modifies and sorts proteins and lipids, then packages them for delivery. The small round structures near the stack represent transport vesicles."
+    },
+    {
+      "specimenId": "animal-cell",
+      "anatomyTypeId": "cytoskeleton",
+      "sourceSpecimen": "animal-cell",
+      "sourceCategory": "fibers",
+      "sourceReference": {
+        "file": "src.js",
+        "line": 17
+      },
+      "originalNameZh": "细胞骨架",
+      "originalDescriptionZh": "贯穿细胞质的蛋白质纤维网络，帮助细胞维持形态，并参与运动和胞内运输。",
+      "translatedDescription": "A network of protein fibers throughout the cytoplasm. It helps the cell maintain its shape and takes part in movement and transport within the cell.",
+      "cardDescription": "Helps maintain cell shape and supports movement and transport inside the cell.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "fibers"
+      ],
+      "educationalDescription": "The cytoskeleton is a network of protein fibers that helps maintain cell shape. Its fibers also support movement and act as tracks for transporting material within the cell. The pale strands in the model simplify several different kinds of fibers."
+    },
+    {
+      "specimenId": "animal-cell",
+      "anatomyTypeId": "centriole",
+      "sourceSpecimen": "animal-cell",
+      "sourceCategory": "centrioles",
+      "sourceReference": {
+        "file": "src.js",
+        "line": 18
+      },
+      "originalNameZh": "中心粒",
+      "originalDescriptionZh": "由微管构成的圆筒形结构，通常在动物细胞的中心体中成对出现。",
+      "translatedDescription": "Cylindrical structures made of microtubules that usually occur in pairs in the centrosome of animal cells.",
+      "cardDescription": "Helps the centrosome organize microtubules, including during cell division.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": "The source category's individual model note says one centriole. The final source specimen summary and the imported model both depict a pair.",
+      "fallback": null,
+      "instanceIds": [
+        "centrioles"
+      ],
+      "educationalDescription": "Centrioles are cylinders built from nine groups of microtubules. They usually occur as a pair in an animal cell's centrosome, which helps organize microtubules, including those involved in cell division. This model shows a pair of centrioles at roughly right angles."
+    },
+    {
+      "specimenId": "animal-cell",
+      "anatomyTypeId": "vesicle",
+      "sourceSpecimen": "animal-cell",
+      "sourceCategory": "vesicles",
+      "sourceReference": {
+        "file": "src.js",
+        "line": 19
+      },
+      "originalNameZh": "囊泡",
+      "originalDescriptionZh": "膜包裹的小型囊状结构，负责运输、储存和处理多种细胞内物质。",
+      "translatedDescription": "Small membrane-enclosed sacs that transport, store, and handle various substances inside the cell.",
+      "cardDescription": "Carries or stores material inside the cell.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "vesicles"
+      ],
+      "educationalDescription": "Vesicles are small sacs surrounded by membranes. Some carry proteins and other cargo between compartments or to the cell surface. Others store substances temporarily. The gold spheres stand for vesicles dispersed in the cytoplasm, and their sizes are illustrative."
+    },
+    {
+      "specimenId": "animal-cell",
+      "anatomyTypeId": "ribosome",
+      "sourceSpecimen": "animal-cell",
+      "sourceCategory": "ribosomes",
+      "sourceReference": {
+        "file": "src.js",
+        "line": 20
+      },
+      "originalNameZh": "核糖体",
+      "originalDescriptionZh": "由核糖体 RNA 和蛋白质构成，是细胞中合成蛋白质的场所。",
+      "translatedDescription": "Made of ribosomal RNA and proteins. They are the sites where the cell builds proteins.",
+      "cardDescription": "Reads messenger RNA to build proteins.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "ribosomes_free",
+        "ribosomes_er"
+      ],
+      "educationalDescription": "Ribosomes use instructions carried by messenger RNA to join amino acids into proteins. Each ribosome has two subunits made of RNA and proteins, with no enclosing membrane. Ribosomes can work freely in the cytoplasm or attach to the rough endoplasmic reticulum."
+    },
+    {
+      "specimenId": "plant-cell",
+      "anatomyTypeId": "plasma-membrane",
+      "sourceSpecimen": "plant-cell",
+      "sourceCategory": "membrane",
+      "sourceReference": {
+        "file": "src.js",
+        "line": 16
+      },
+      "originalNameZh": "细胞膜",
+      "originalDescriptionZh": "细胞与外部环境之间的选择性边界，参与物质运输、细胞识别和信号交流。",
+      "translatedDescription": "A selective boundary between the cell and its environment. It participates in material transport, cell recognition, and signaling.",
+      "cardDescription": "Controls what enters and leaves the cell and helps the cell respond to signals.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": "The website's membrane hiding control is not part of the Lens card.",
+      "fallback": null,
+      "instanceIds": [
+        "plant_membrane"
+      ],
+      "educationalDescription": "The plasma membrane is a selective boundary between the cell and its surroundings. Its double layer of lipids and embedded proteins regulate what moves through it. Proteins at the surface also help cells recognize signals and respond to them."
+    },
+    {
+      "specimenId": "plant-cell",
+      "anatomyTypeId": "cytoplasm",
+      "sourceSpecimen": "plant-cell",
+      "sourceCategory": null,
+      "sourceReference": null,
+      "originalNameZh": null,
+      "originalDescriptionZh": null,
+      "translatedDescription": null,
+      "cardDescription": "Provides the environment where many cell processes take place.",
+      "translationStatus": "no_direct_source",
+      "summarizationStatus": "supplemented",
+      "scientificOrModelNotes": null,
+      "fallback": "No dedicated Cell Atelier interactive entry for this depicted cytoplasm. The English card uses locally verified supplemental content.",
+      "instanceIds": [
+        "plant_cytoplasm"
+      ],
+      "educationalDescription": "The cytoplasm is the material inside the cell membrane outside the nucleus. It includes the fluid called cytosol and the structures suspended in it. Many chemical reactions take place in the cytosol, while the model shows the cytoplasm as a simplified colored region."
+    },
+    {
+      "specimenId": "plant-cell",
+      "anatomyTypeId": "nucleus",
+      "sourceSpecimen": "plant-cell",
+      "sourceCategory": "nucleus",
+      "sourceReference": {
+        "file": "src.js",
+        "line": 12
+      },
+      "originalNameZh": "细胞核",
+      "originalDescriptionZh": "细胞的遗传信息中心。核膜包裹着染色质，内部的核仁参与核糖体的形成。",
+      "translatedDescription": "The center of the cell's genetic information. The nuclear envelope encloses chromatin, and the nucleolus inside participates in forming ribosomes.",
+      "cardDescription": "Holds most of the cell's DNA and helps control which genes are active.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "plant_nucleus"
+      ],
+      "educationalDescription": "The nucleus holds most of the cell's DNA and helps regulate which genes are active. A two-layered membrane surrounds the DNA and its associated proteins. The dark sphere in the cutaway represents the nucleolus, which helps assemble ribosomes."
+    },
+    {
+      "specimenId": "plant-cell",
+      "anatomyTypeId": "nucleolus",
+      "sourceSpecimen": "plant-cell",
+      "sourceCategory": "nucleus",
+      "sourceReference": {
+        "file": "src.js",
+        "line": 12
+      },
+      "originalNameZh": "细胞核",
+      "originalDescriptionZh": "细胞的遗传信息中心。核膜包裹着染色质，内部的核仁参与核糖体的形成。",
+      "translatedDescription": "The center of the cell's genetic information. The nuclear envelope encloses chromatin, and the nucleolus inside participates in forming ribosomes.",
+      "cardDescription": "Helps assemble the parts that become ribosomes.",
+      "translationStatus": "parent_category_only",
+      "summarizationStatus": "supplemented",
+      "scientificOrModelNotes": null,
+      "fallback": "The source nucleus entry mentions the nucleolus. The separate native instance uses locally verified supplemental content.",
+      "instanceIds": [
+        "plant_nucleolus"
+      ],
+      "educationalDescription": "The nucleolus is a dense region inside the nucleus with no membrane of its own. It makes and processes ribosomal RNA and combines it with proteins to assemble ribosome subunits. These subunits leave the nucleus and take part in protein production."
+    },
+    {
+      "specimenId": "plant-cell",
+      "anatomyTypeId": "mitochondrion",
+      "sourceSpecimen": "plant-cell",
+      "sourceCategory": "mitochondria",
+      "sourceReference": {
+        "file": "src.js",
+        "line": 13
+      },
+      "originalNameZh": "线粒体",
+      "originalDescriptionZh": "细胞进行有氧呼吸的重要场所。内部膜折叠形成嵴，为能量转换提供更大的表面积。",
+      "translatedDescription": "An important site of aerobic respiration in the cell. The inner membrane folds into cristae, providing more surface area for energy conversion.",
+      "cardDescription": "Makes ATP during respiration. Inner folds called cristae give ATP-making proteins more space.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "plant_mitochondrion_01",
+        "plant_mitochondrion_02"
+      ],
+      "educationalDescription": "Mitochondria are major sites of aerobic respiration. Folds called cristae give the inner membrane more surface area for proteins that work together to make ATP. Cells use ATP to power many activities, including movement and the transport of molecules."
+    },
+    {
+      "specimenId": "plant-cell",
+      "anatomyTypeId": "endoplasmic-reticulum",
+      "sourceSpecimen": "plant-cell",
+      "sourceCategory": "er",
+      "sourceReference": {
+        "file": "specimens.js",
+        "line": 13
+      },
+      "originalNameZh": "内质网",
+      "originalDescriptionZh": "位于细胞核附近的膜性管道与囊腔系统。本模型展示附着核糖体的粗面内质网片层。",
+      "translatedDescription": "A system of membrane tubes and compartments near the nucleus. This model shows sheets of rough endoplasmic reticulum with attached ribosomes.",
+      "cardDescription": "Ribosomes on rough ER make proteins. The ER helps process and transport them.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "plant_er"
+      ],
+      "educationalDescription": "The endoplasmic reticulum is a connected system of membrane sacs and tubes near the nucleus. The folded layers in this plant model represent rough ER, with ribosomes attached. Proteins made there can be processed and carried to other parts of the cell."
+    },
+    {
+      "specimenId": "plant-cell",
+      "anatomyTypeId": "golgi-apparatus",
+      "sourceSpecimen": "plant-cell",
+      "sourceCategory": "golgi",
+      "sourceReference": {
+        "file": "specimens.js",
+        "line": 14
+      },
+      "originalNameZh": "高尔基体",
+      "originalDescriptionZh": "植物细胞也具有高尔基体，可参与蛋白质的加工运输以及某些细胞壁多糖的合成。",
+      "translatedDescription": "Plant cells also have a Golgi apparatus. It helps process and transport proteins and synthesize certain cell-wall polysaccharides.",
+      "cardDescription": "Modifies, sorts, and packages proteins and lipids for delivery.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "plant_golgi"
+      ],
+      "educationalDescription": "The plant Golgi apparatus modifies and sorts proteins for delivery and helps make some of the carbohydrates in the cell wall. Its stack of flat membrane sacs is shown near small vesicles, which represent carriers moving material to and from the stack."
+    },
+    {
+      "specimenId": "plant-cell",
+      "anatomyTypeId": "ribosome",
+      "sourceSpecimen": "plant-cell",
+      "sourceCategory": "ribosomes",
+      "sourceReference": {
+        "file": "src.js",
+        "line": 20
+      },
+      "originalNameZh": "核糖体",
+      "originalDescriptionZh": "由核糖体 RNA 和蛋白质构成，是细胞中合成蛋白质的场所。",
+      "translatedDescription": "Made of ribosomal RNA and proteins. They are the sites where the cell builds proteins.",
+      "cardDescription": "Reads messenger RNA to build proteins.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "plant_ribosomes"
+      ],
+      "educationalDescription": "Ribosomes use instructions carried by messenger RNA to join amino acids into proteins. Each ribosome has two subunits made of RNA and proteins, with no enclosing membrane. Ribosomes can work freely in the cytoplasm or attach to the rough endoplasmic reticulum."
+    },
+    {
+      "specimenId": "plant-cell",
+      "anatomyTypeId": "chloroplast",
+      "sourceSpecimen": "plant-cell",
+      "sourceCategory": "chloroplast",
+      "sourceReference": {
+        "file": "specimens.js",
+        "line": 15
+      },
+      "originalNameZh": "叶绿体",
+      "originalDescriptionZh": "叶绿体是叶肉细胞进行光合作用的细胞器。内部类囊体堆叠成基粒，基粒之间有基质片层连接。",
+      "translatedDescription": "Chloroplasts are the organelles that carry out photosynthesis in leaf mesophyll cells. Their internal thylakoids stack into grana, connected by stroma lamellae.",
+      "cardDescription": "Uses light energy to make sugars. Stacked membranes inside capture the light.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "plant_chloroplast_01",
+        "plant_chloroplast_02",
+        "plant_chloroplast_03",
+        "plant_chloroplast_04",
+        "plant_chloroplast_05"
+      ],
+      "educationalDescription": "Chloroplasts capture light energy for photosynthesis. Inside, flattened membranes called thylakoids form stacks called grana, linked by other membrane sheets. The light reactions on these membranes help supply the energy needed to build sugars from carbon dioxide."
+    },
+    {
+      "specimenId": "plant-cell",
+      "anatomyTypeId": "central-vacuole",
+      "sourceSpecimen": "plant-cell",
+      "sourceCategory": "vacuole",
+      "sourceReference": {
+        "file": "specimens.js",
+        "line": 71
+      },
+      "originalNameZh": "中央液泡",
+      "originalDescriptionZh": "成熟植物细胞中常见的大型膜性结构，液泡内含有细胞液。",
+      "translatedDescription": "A large membrane-bound structure common in mature plant cells. It contains cell sap.",
+      "cardDescription": "Stores water and helps keep the plant cell firm by pressing its contents against the wall.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "plant_vacuole"
+      ],
+      "educationalDescription": "The central vacuole is a large compartment filled with cell sap and enclosed by a membrane called the tonoplast. It stores water and dissolved substances. As it fills, it helps maintain the pressure that presses the cell contents against the wall and keeps the tissue firm."
+    },
+    {
+      "specimenId": "plant-cell",
+      "anatomyTypeId": "cell-wall",
+      "sourceSpecimen": "plant-cell",
+      "sourceCategory": "wall",
+      "sourceReference": {
+        "file": "specimens.js",
+        "line": 16
+      },
+      "originalNameZh": "细胞壁",
+      "originalDescriptionZh": "位于细胞膜外侧，主要含纤维素等多糖，为植物细胞提供支持和保护。",
+      "translatedDescription": "Outside the plasma membrane and composed mainly of polysaccharides such as cellulose. It provides the plant cell with support and protection.",
+      "cardDescription": "Supports and protects the plant cell and helps it keep its shape.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "plant_wall"
+      ],
+      "educationalDescription": "The plant cell wall lies outside the plasma membrane. It contains cellulose and other carbohydrates that support and protect the cell. The wall helps hold its shape as water inside pushes outward. The thick cut edge distinguishes it from the thinner membrane."
+    },
+    {
+      "specimenId": "cyanobacterium",
+      "anatomyTypeId": "cytoplasm",
+      "sourceSpecimen": "cyanobacterium",
+      "sourceCategory": "cytoplasm",
+      "sourceReference": {
+        "file": "specimens.js",
+        "line": 53
+      },
+      "originalNameZh": "细胞质",
+      "originalDescriptionZh": "细胞膜内部的细胞质包含核糖体、DNA以及多种代谢相关物质。",
+      "translatedDescription": "Inside the plasma membrane, the cytoplasm contains ribosomes, DNA, and many substances involved in metabolism.",
+      "cardDescription": "Contains the cell's machinery and supports many metabolic reactions.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "cyanobacterium:cytoplasm"
+      ],
+      "educationalDescription": "The cytoplasm contains ribosomes, DNA, and molecules involved in the chemistry that keeps the cell working. There is no membrane-bound nucleus, mitochondrion, or chloroplast. The colored bed in the cutaway represents the cell interior rather than another boundary."
+    },
+    {
+      "specimenId": "cyanobacterium",
+      "anatomyTypeId": "plasma-membrane",
+      "sourceSpecimen": "cyanobacterium",
+      "sourceCategory": "membrane",
+      "sourceReference": {
+        "file": "specimens.js",
+        "line": 51
+      },
+      "originalNameZh": "细胞膜",
+      "originalDescriptionZh": "细胞膜包围细胞质，位于细胞壁内侧。蓝细菌具有细胞膜，但没有包围遗传物质的核膜。",
+      "translatedDescription": "The plasma membrane surrounds the cytoplasm and lies inside the cell wall. Cyanobacteria have a plasma membrane but no nuclear envelope around their genetic material.",
+      "cardDescription": "Controls the movement of substances between the cell and its surroundings.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "cyanobacterium:membrane"
+      ],
+      "educationalDescription": "The plasma membrane encloses the cytoplasm just inside the cell wall. Its lipids and proteins regulate which substances enter or leave and help maintain conditions inside. This boundary is separate from the photosynthetic membranes deeper in the cyanobacterium."
+    },
+    {
+      "specimenId": "cyanobacterium",
+      "anatomyTypeId": "nucleoid",
+      "sourceSpecimen": "cyanobacterium",
+      "sourceCategory": "nucleoid",
+      "sourceReference": {
+        "file": "specimens.js",
+        "line": 48
+      },
+      "originalNameZh": "拟核（DNA集中区域）",
+      "originalDescriptionZh": "蓝细菌的遗传物质主要集中在拟核区域。拟核没有核膜包围，不是细胞核。",
+      "translatedDescription": "Most of the cyanobacterium's genetic material is concentrated in the nucleoid region. The nucleoid has no enclosing nuclear membrane and is not a nucleus.",
+      "cardDescription": "Contains the principal bacterial chromosome without a surrounding nuclear membrane.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "cyanobacterium:nucleoid"
+      ],
+      "educationalDescription": "The nucleoid is the region containing most of the cyanobacterium's DNA. It has no surrounding nuclear membrane. The gold curves are a diagram of how DNA occupies the region. They do not show the chromosome's exact shape, length, or copy number."
+    },
+    {
+      "specimenId": "cyanobacterium",
+      "anatomyTypeId": "ribosome",
+      "sourceSpecimen": "cyanobacterium",
+      "sourceCategory": "ribosomes",
+      "sourceReference": {
+        "file": "specimens.js",
+        "line": 49
+      },
+      "originalNameZh": "核糖体",
+      "originalDescriptionZh": "蓝细菌具有核糖体，能够合成自身的蛋白质。原核细胞并非没有任何细胞器。",
+      "translatedDescription": "Cyanobacteria have ribosomes and can synthesize their own proteins. Prokaryotic cells are not devoid of all organelles.",
+      "cardDescription": "Assemble proteins by reading messenger RNA.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": "Describes the ribosome as a non-membrane-bound structure without relying on differing conventions for the word organelle.",
+      "fallback": null,
+      "instanceIds": [
+        "cyanobacterium:ribosomes"
+      ],
+      "educationalDescription": "Cyanobacteria use ribosomes to read messenger RNA and build proteins. These small structures have no enclosing membrane and are dispersed through the cytoplasm. The purple dots in the model are enlarged for visibility and do not represent the number of ribosomes in a cell."
+    },
+    {
+      "specimenId": "cyanobacterium",
+      "anatomyTypeId": "thylakoid",
+      "sourceSpecimen": "cyanobacterium",
+      "sourceCategory": "thylakoids",
+      "sourceReference": {
+        "file": "specimens.js",
+        "line": 50
+      },
+      "originalNameZh": "类囊体",
+      "originalDescriptionZh": "本示意蓝细菌的类囊体膜承载光合色素和相关反应体系，参与光合作用。它们直接分布在细胞内部，不被叶绿体包裹。",
+      "translatedDescription": "The thylakoid membranes of this illustrated cyanobacterium hold photosynthetic pigments and associated reaction machinery. They are distributed directly inside the cell, without a chloroplast around them.",
+      "cardDescription": "Internal membranes that capture light energy for photosynthesis.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "cyanobacterium:thylakoids"
+      ],
+      "educationalDescription": "Thylakoids are internal membranes that hold light-catching pigments and machinery for photosynthesis. In this cyanobacterium they lie directly in the cell interior. The curved sheets depict the membranes, and the small particles represent light-harvesting complexes."
+    },
+    {
+      "specimenId": "cyanobacterium",
+      "anatomyTypeId": "cell-wall",
+      "sourceSpecimen": "cyanobacterium",
+      "sourceCategory": "wall",
+      "sourceReference": {
+        "file": "specimens.js",
+        "line": 52
+      },
+      "originalNameZh": "细胞壁与外膜",
+      "originalDescriptionZh": "蓝细菌细胞壁含肽聚糖，外侧还有外膜；与植物主要含纤维素等成分的细胞壁不同。",
+      "translatedDescription": "The cyanobacterial wall contains peptidoglycan and has an outer membrane beyond it. It differs from the plant cell wall, which is composed largely of cellulose and other substances.",
+      "cardDescription": "Supports the cell envelope and helps resist osmotic pressure.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": "The imported outer shell represents the wall and outer membrane together.",
+      "fallback": null,
+      "instanceIds": [
+        "cyanobacterium:wall"
+      ],
+      "educationalDescription": "The cyanobacterial wall contains peptidoglycan, which supports the envelope and helps it withstand internal pressure. An outer membrane also forms part of the envelope. The dark shell combines these two layers in one mesh. A plant cell wall is built mainly from different materials."
+    },
+    {
+      "specimenId": "neuron",
+      "anatomyTypeId": "axon",
+      "sourceSpecimen": "neuron",
+      "sourceCategory": "axon",
+      "sourceReference": {
+        "file": "specimens.js",
+        "line": 74
+      },
+      "originalNameZh": "轴突",
+      "originalDescriptionZh": "从胞体伸出的较长突起，将神经冲动传向远端。",
+      "translatedDescription": "A long extension from the cell body that transmits nerve impulses toward its far end.",
+      "cardDescription": "Carries electrical signals away from the cell body.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "neuron:axon"
+      ],
+      "educationalDescription": "The axon is a long extension that carries electrical signals called action potentials away from the cell body. Some axons have an insulating myelin sheath in segments. In the model, the thin fiber continues through the gaps and the insulated segments."
+    },
+    {
+      "specimenId": "neuron",
+      "anatomyTypeId": "dendrite",
+      "sourceSpecimen": "neuron",
+      "sourceCategory": "dendrites",
+      "sourceReference": {
+        "file": "specimens.js",
+        "line": 73
+      },
+      "originalNameZh": "树突",
+      "originalDescriptionZh": "从神经元胞体伸出的分支结构，通常参与接收其他细胞传来的信号。",
+      "translatedDescription": "Branches extending from the neuron's cell body. They usually take part in receiving signals from other cells.",
+      "cardDescription": "Receive and relay input toward the cell body.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "neuron:dendrites"
+      ],
+      "educationalDescription": "Dendrites are branches that extend from the neuron's cell body. They usually receive input from other cells and carry its effects toward the soma, where different inputs can be combined. The tree of branches represents the arrangement schematically."
+    },
+    {
+      "specimenId": "neuron",
+      "anatomyTypeId": "plasma-membrane",
+      "sourceSpecimen": "neuron",
+      "sourceCategory": "membrane",
+      "sourceReference": {
+        "file": "src.js",
+        "line": 16
+      },
+      "originalNameZh": "细胞膜",
+      "originalDescriptionZh": "细胞与外部环境之间的选择性边界，参与物质运输、细胞识别和信号交流。",
+      "translatedDescription": "A selective boundary between the cell and its environment. It participates in material transport, cell recognition, and signaling.",
+      "cardDescription": "Regulates ion movement across the neuronal boundary.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": "Only the soma membrane is independently grouped in the model. The plasma membrane continues around the other processes.",
+      "fallback": null,
+      "instanceIds": [
+        "neuron:membrane"
+      ],
+      "educationalDescription": "The plasma membrane is a selective boundary between the cell and its surroundings. Its double layer of lipids and embedded proteins regulate what moves through it. Proteins at the surface also help cells recognize signals and respond to them."
+    },
+    {
+      "specimenId": "neuron",
+      "anatomyTypeId": "myelin",
+      "sourceSpecimen": "neuron",
+      "sourceCategory": "myelin",
+      "sourceReference": {
+        "file": "specimens.js",
+        "line": 75
+      },
+      "originalNameZh": "髓鞘",
+      "originalDescriptionZh": "围绕部分轴突的多层膜结构，由胶质细胞形成。",
+      "translatedDescription": "A multilayered membrane structure formed by glial cells around some axons.",
+      "cardDescription": "Insulates the axon and speeds electrical signal conduction.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "neuron:myelin"
+      ],
+      "educationalDescription": "Glial cells form myelin by wrapping layers of membrane around some axons. This insulation speeds the movement of electrical signals along the axon. The separated segments leave small gaps known as nodes of Ranvier, where the signal is renewed."
+    },
+    {
+      "specimenId": "neuron",
+      "anatomyTypeId": "nucleolus",
+      "sourceSpecimen": "neuron",
+      "sourceCategory": "nucleus",
+      "sourceReference": {
+        "file": "src.js",
+        "line": 12
+      },
+      "originalNameZh": "细胞核",
+      "originalDescriptionZh": "细胞的遗传信息中心。核膜包裹着染色质，内部的核仁参与核糖体的形成。",
+      "translatedDescription": "The center of the cell's genetic information. The nuclear envelope encloses chromatin, and the nucleolus inside participates in forming ribosomes.",
+      "cardDescription": "Assembles parts of the ribosome.",
+      "translationStatus": "parent_category_only",
+      "summarizationStatus": "supplemented",
+      "scientificOrModelNotes": null,
+      "fallback": "The source nucleus entry mentions the nucleolus. The separate native instance uses locally verified supplemental content.",
+      "instanceIds": [
+        "neuron:nucleolus"
+      ],
+      "educationalDescription": "The nucleolus is a dense region inside the nucleus with no membrane of its own. It makes and processes ribosomal RNA and combines it with proteins to assemble ribosome subunits. These subunits leave the nucleus and take part in protein production."
+    },
+    {
+      "specimenId": "neuron",
+      "anatomyTypeId": "nucleus",
+      "sourceSpecimen": "neuron",
+      "sourceCategory": "nucleus",
+      "sourceReference": {
+        "file": "src.js",
+        "line": 12
+      },
+      "originalNameZh": "细胞核",
+      "originalDescriptionZh": "细胞的遗传信息中心。核膜包裹着染色质，内部的核仁参与核糖体的形成。",
+      "translatedDescription": "The center of the cell's genetic information. The nuclear envelope encloses chromatin, and the nucleolus inside participates in forming ribosomes.",
+      "cardDescription": "Houses the neuron's DNA and helps regulate gene expression.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "neuron:nucleus"
+      ],
+      "educationalDescription": "The nucleus holds most of the cell's DNA and helps regulate which genes are active. A two-layered membrane surrounds the DNA and its associated proteins. The dark sphere in the cutaway represents the nucleolus, which helps assemble ribosomes."
+    },
+    {
+      "specimenId": "neuron",
+      "anatomyTypeId": "soma",
+      "sourceSpecimen": "neuron",
+      "sourceCategory": "soma",
+      "sourceReference": {
+        "file": "specimens.js",
+        "line": 68
+      },
+      "originalNameZh": "胞体",
+      "originalDescriptionZh": "神经元含细胞核及多种细胞器的主体部分，不等同于细胞膜。",
+      "translatedDescription": "The main part of the neuron, containing the nucleus and various organelles. It is distinct from the cell membrane.",
+      "cardDescription": "Contains the nucleus and supports the neuron's metabolism.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "neuron:soma"
+      ],
+      "educationalDescription": "The cell body, or soma, contains the nucleus, cytoplasm, and many of the neuron's organelles. It keeps the cell functioning and helps integrate signals arriving from its branches. The open cutaway shows a simplified interior rather than a complete organelle inventory."
+    },
+    {
+      "specimenId": "neuron",
+      "anatomyTypeId": "axon-terminal",
+      "sourceSpecimen": "neuron",
+      "sourceCategory": "terminals",
+      "sourceReference": {
+        "file": "specimens.js",
+        "line": 76
+      },
+      "originalNameZh": "轴突末梢",
+      "originalDescriptionZh": "轴突远端的分支及终末结构，可通过突触与其他细胞通信。",
+      "translatedDescription": "Branches and terminal structures at the far end of the axon. They communicate with other cells through synapses.",
+      "cardDescription": "Send signals to other cells by releasing chemical messengers at synapses.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "neuron:terminals"
+      ],
+      "educationalDescription": "Axon terminals are branches and endings at the far end of the axon. They communicate with other cells at junctions called synapses. At many synapses, an arriving electrical signal causes the terminal to release chemical messengers."
+    },
+    {
+      "specimenId": "neutrophil",
+      "anatomyTypeId": "cytoplasm",
+      "sourceSpecimen": "white-blood-cell",
+      "sourceCategory": null,
+      "sourceReference": null,
+      "originalNameZh": null,
+      "originalDescriptionZh": null,
+      "translatedDescription": null,
+      "cardDescription": "Supports metabolism and surrounds the cell's internal structures.",
+      "translationStatus": "no_direct_source",
+      "summarizationStatus": "supplemented",
+      "scientificOrModelNotes": null,
+      "fallback": "No dedicated Cell Atelier interactive entry for this depicted cytoplasm. The English card uses locally verified supplemental content.",
+      "instanceIds": [
+        "neutrophil:cytoplasm"
+      ],
+      "educationalDescription": "The cytoplasm is the material inside the cell membrane outside the nucleus. It includes the fluid called cytosol and the structures suspended in it. Many chemical reactions take place in the cytosol, while the model shows the cytoplasm as a simplified colored region."
+    },
+    {
+      "specimenId": "neutrophil",
+      "anatomyTypeId": "granule",
+      "sourceSpecimen": "white-blood-cell",
+      "sourceCategory": "granules",
+      "sourceReference": {
+        "file": "specimens.js",
+        "line": 69
+      },
+      "originalNameZh": "胞质颗粒",
+      "originalDescriptionZh": "中性粒细胞内的膜包裹颗粒，含有参与抗微生物防御的多种成分。",
+      "translatedDescription": "Membrane-enclosed granules in neutrophils that contain various components involved in antimicrobial defense.",
+      "cardDescription": "Store proteins and enzymes that help the neutrophil respond to invading microbes.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "neutrophil:granules"
+      ],
+      "educationalDescription": "Neutrophil granules are membrane-bound packages of proteins and enzymes used in defense against microbes. Different types contain different mixtures and can deliver their contents where they are needed. The model uses one simplified group and color for these granules."
+    },
+    {
+      "specimenId": "neutrophil",
+      "anatomyTypeId": "plasma-membrane",
+      "sourceSpecimen": "white-blood-cell",
+      "sourceCategory": "membrane",
+      "sourceReference": {
+        "file": "src.js",
+        "line": 16
+      },
+      "originalNameZh": "细胞膜",
+      "originalDescriptionZh": "细胞与外部环境之间的选择性边界，参与物质运输、细胞识别和信号交流。",
+      "translatedDescription": "A selective boundary between the cell and its environment. It participates in material transport, cell recognition, and signaling.",
+      "cardDescription": "Regulates traffic across the cell boundary and participates in sensing the environment.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": "No website membrane visibility instructions are reused.",
+      "fallback": null,
+      "instanceIds": [
+        "neutrophil:membrane"
+      ],
+      "educationalDescription": "The plasma membrane is a selective boundary between the cell and its surroundings. Its double layer of lipids and embedded proteins regulate what moves through it. Proteins at the surface also help cells recognize signals and respond to them."
+    },
+    {
+      "specimenId": "neutrophil",
+      "anatomyTypeId": "mitochondrion",
+      "sourceSpecimen": "white-blood-cell",
+      "sourceCategory": "mitochondria",
+      "sourceReference": {
+        "file": "src.js",
+        "line": 13
+      },
+      "originalNameZh": "线粒体",
+      "originalDescriptionZh": "细胞进行有氧呼吸的重要场所。内部膜折叠形成嵴，为能量转换提供更大的表面积。",
+      "translatedDescription": "An important site of aerobic respiration in the cell. The inner membrane folds into cristae, providing more surface area for energy conversion.",
+      "cardDescription": "Help regulate the cell. The neutrophil gets most of its ATP from glycolysis.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": "A generic mitochondrial source description does not describe this model's grouped mesh or the cell's main ATP source. Mature neutrophils rely mainly on glycolysis.",
+      "fallback": null,
+      "instanceIds": [
+        "neutrophil:mitochondria"
+      ],
+      "educationalDescription": "Neutrophils contain mitochondria, which contribute to metabolism and other cell processes. They rely mainly on glycolysis for their ATP, so the general animal-cell energy explanation needs that qualification here. In the cutaway, the depicted mitochondria are grouped into one selectable assembly."
+    },
+    {
+      "specimenId": "neutrophil",
+      "anatomyTypeId": "nucleus",
+      "sourceSpecimen": "white-blood-cell",
+      "sourceCategory": "nucleus",
+      "sourceReference": {
+        "file": "src.js",
+        "line": 12
+      },
+      "originalNameZh": "细胞核",
+      "originalDescriptionZh": "细胞的遗传信息中心。核膜包裹着染色质，内部的核仁参与核糖体的形成。",
+      "translatedDescription": "The center of the cell's genetic information. The nuclear envelope encloses chromatin, and the nucleolus inside participates in forming ribosomes.",
+      "cardDescription": "Contains DNA. Its connected lobes form a single mature nucleus.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": "The general source explanation is adapted to the connected lobes in this mature neutrophil. No separate nucleolus is claimed.",
+      "fallback": null,
+      "instanceIds": [
+        "neutrophil:nucleus"
+      ],
+      "educationalDescription": "The nucleus contains DNA and regulates which genes are active. In a mature neutrophil it is divided into several connected lobes that make up one nucleus. This shape distinguishes it from the round nucleus shown in the general animal-cell model."
+    },
+    {
+      "specimenId": "red-blood-cell",
+      "anatomyTypeId": "plasma-membrane",
+      "sourceSpecimen": "red-blood-cell",
+      "sourceCategory": "membrane",
+      "sourceReference": {
+        "file": "specimens.js",
+        "line": 28
+      },
+      "originalNameZh": "细胞膜",
+      "originalDescriptionZh": "红细胞的选择性边界，与膜骨架共同帮助细胞维持形态和发生形变。",
+      "translatedDescription": "The red blood cell's selective boundary. Together with the membrane skeleton, it helps the cell maintain its shape and deform.",
+      "cardDescription": "Keeps the cell intact while allowing it to flex through small vessels.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": "Adds the mature mammalian cell context from the source's cytoplasm category. The supporting membrane skeleton is not separately modeled.",
+      "fallback": null,
+      "instanceIds": [
+        "red-blood-cell:membrane"
+      ],
+      "educationalDescription": "A flexible plasma membrane and its supporting protein network help the red blood cell keep its shape and squeeze through narrow vessels. The cell is a disc with a depression on each face and no hole. Its mature interior lacks a nucleus and mitochondria."
+    },
+    {
+      "specimenId": "red-blood-cell",
+      "anatomyTypeId": "cytoplasm",
+      "sourceSpecimen": "red-blood-cell",
+      "sourceCategory": "rbc_cytoplasm",
+      "sourceReference": {
+        "file": "specimens.js",
+        "line": 67
+      },
+      "originalNameZh": "细胞质（含血红蛋白）",
+      "originalDescriptionZh": "成熟红细胞的细胞质富含血红蛋白。血红蛋白可与氧可逆结合，参与氧气运输；细胞主要通过糖酵解获得 ATP。",
+      "translatedDescription": "The mature red blood cell cytoplasm is rich in hemoglobin. Hemoglobin binds oxygen reversibly and participates in oxygen transport. The cell obtains ATP mainly through glycolysis.",
+      "cardDescription": "Contains hemoglobin, which binds oxygen for transport.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "red-blood-cell:rbc_cytoplasm"
+      ],
+      "educationalDescription": "The cytoplasm is rich in hemoglobin, a soluble protein that binds oxygen reversibly for transport. The mature cell has no nucleus or mitochondria and obtains ATP mainly through glycolysis. The light red solid depicts the space filled by cytoplasm, with no separate hemoglobin particles."
+    },
+    {
+      "specimenId": "sperm-cell",
+      "anatomyTypeId": "acrosome",
+      "sourceSpecimen": "sperm-cell",
+      "sourceCategory": "acrosome",
+      "sourceReference": {
+        "file": "specimens.js",
+        "line": 77
+      },
+      "originalNameZh": "顶体",
+      "originalDescriptionZh": "位于精子头部前端的帽状结构，由高尔基体相关囊泡发育形成，含有参与受精过程的多种蛋白质。",
+      "translatedDescription": "A cap at the front of the sperm head. It develops from Golgi-associated vesicles and contains various proteins involved in fertilization.",
+      "cardDescription": "Stores enzymes that help the sperm cross layers around the egg.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "sperm-cell:acrosome"
+      ],
+      "educationalDescription": "The acrosome is a cap on the front of the sperm head. It develops from Golgi-associated vesicles and contains proteins involved in fertilization. During the acrosome reaction, its contents help the sperm interact with and pass through layers around the egg."
+    },
+    {
+      "specimenId": "sperm-cell",
+      "anatomyTypeId": "flagellum",
+      "sourceSpecimen": "sperm-cell",
+      "sourceCategory": "flagellum",
+      "sourceReference": {
+        "file": "specimens.js",
+        "line": 78
+      },
+      "originalNameZh": "鞭毛（尾部）",
+      "originalDescriptionZh": "从精子中段向后延伸的细长运动结构，内部轴丝由微管系统构成。",
+      "translatedDescription": "A slender structure involved in movement that extends back from the sperm midpiece. Its internal axoneme consists of a microtubule system.",
+      "cardDescription": "Microtubules inside the flagellum help it beat and propel the sperm cell.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "sperm-cell:flagellum"
+      ],
+      "educationalDescription": "The flagellum extends behind the sperm head. A microtubule assembly called the axoneme runs along its interior and helps produce the beating motion that propels the cell. The model shows the tail as a whole without separately modeling its microscopic layers."
+    },
+    {
+      "specimenId": "sperm-cell",
+      "anatomyTypeId": "mitochondrial-sheath",
+      "sourceSpecimen": "sperm-cell",
+      "sourceCategory": "mitochondria",
+      "sourceReference": {
+        "file": "specimens.js",
+        "line": 38
+      },
+      "originalNameZh": "线粒体",
+      "originalDescriptionZh": "线粒体集中分布在精子中段，围绕鞭毛轴形成线粒体鞘，参与为运动提供能量。",
+      "translatedDescription": "Mitochondria are concentrated in the sperm midpiece. They wrap around the flagellar axis to form the mitochondrial sheath and help supply energy for movement.",
+      "cardDescription": "Contains the mitochondria arranged around the sperm midpiece.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": "Mitochondria contribute to energy production. The card does not imply that the sheath is the sole source of ATP for motion.",
+      "fallback": null,
+      "instanceIds": [
+        "sperm-cell:mitochondria"
+      ],
+      "educationalDescription": "Mitochondria wind around the base of the flagellum in the sperm midpiece, forming a sheath. They contribute energy for movement, alongside other energy-producing pathways. The orange structures illustrate their spiral arrangement with simplified sizes and numbers."
+    },
+    {
+      "specimenId": "sperm-cell",
+      "anatomyTypeId": "nucleus",
+      "sourceSpecimen": "sperm-cell",
+      "sourceCategory": "nucleus",
+      "sourceReference": {
+        "file": "specimens.js",
+        "line": 37
+      },
+      "originalNameZh": "细胞核",
+      "originalDescriptionZh": "精子头部的大部分空间由高度浓缩的单倍体细胞核占据，携带父方遗传信息。",
+      "translatedDescription": "A highly condensed haploid nucleus occupies most of the sperm head and carries paternal genetic information.",
+      "cardDescription": "Holds the sperm's haploid set of chromosomes.",
+      "translationStatus": "translated",
+      "summarizationStatus": "adapted_for_single_view_card",
+      "scientificOrModelNotes": null,
+      "fallback": null,
+      "instanceIds": [
+        "sperm-cell:nucleus"
+      ],
+      "educationalDescription": "A tightly packed nucleus occupies most of the sperm head. It holds one set of chromosomes that can contribute genetic information to an embryo. The purple oval represents the compressed nucleus, without depicting individual chromosomes or the fine detail of their packaging."
+    }
+  ]
+}

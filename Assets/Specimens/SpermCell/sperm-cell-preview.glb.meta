@@ -1,0 +1,267 @@
+- !<AssetImportMetadata/1992b2e4-0729-40d1-bbb4-62e679b2fd87>
+  ImportedAssetIds:
+    .hidden/Acrosome cap: !<reference> f798e5b1-0fcc-4906-a45c-fd95697dcb60
+    0ee18fbb94edf1f1: !<reference> c05e381f-cb88-4531-8b1a-fd44d3c0e3be
+    26ba073d67b9d0dd: !<reference> a8bd0d65-3980-46a6-b728-16403bda71b9
+    3265f548827f53da: !<reference> 1697e2a5-ebd2-4b2b-a26c-94afad4d458f
+    3718f0372db53430: !<reference> 7f29f9bc-8c00-413f-9979-adf9b5157a0e
+    657c264db4d38ac9: !<reference> 5bca0dce-b23a-437f-a5af-7e167daaf63c
+    7cdf6681755a8f7e: !<reference> c995f40d-2292-4a21-86fe-5a32b747ca47
+    7d8b3fc3dda64191: !<reference> 1108bf5d-5dda-4a72-8d6c-160664006ddb
+    81c88951a7284d98: !<reference> 8546a6c7-f31a-4b28-bb13-f1b0d1fd2dff
+    83783cf7d1c285c3: !<reference> e67dd258-9c6d-4cc8-afb7-2dc6db838426
+    88ab437fd121cc69: !<reference> f885d5d3-ff9b-41a4-9f4e-7e4d6e6dc266
+    Materials/Acrosome cap: !<reference> fc83124d-b128-411d-8e2c-6fa28ba2cd39
+    Materials/Acrosome cap|Acrosome cap|GraphPassInfo: !<reference> dfa217bc-316f-4043-a805-50d9342ccd48
+    Materials/Condensed nucleus: !<reference> b6b7cfbd-2562-4146-9e08-94572dd559fe
+    Materials/Condensed nucleus|Condensed nucleus|GraphPassInfo: !<reference> a043f36d-ab5e-4ba8-a9c8-0e5ddb4ef2dc
+    Materials/Flagellum: !<reference> 248c03e8-642e-4cbe-aac9-a3cb39d2de6f
+    Materials/Flagellum|Flagellum|GraphPassInfo: !<reference> cd327677-c77c-4e02-b979-3a7b4599b0e0
+    Materials/Mitochondrial sheath: !<reference> ac5c1584-895f-4071-b934-7a75a13a106f
+    Materials/Mitochondrial sheath|Mitochondrial sheath|GraphPassInfo: !<reference> 81d82a30-9750-4754-8cb7-955c71ad8e16
+    Meshes/Acrosome cap: !<reference> b44ae26d-cfd7-4ae5-9584-911bf7f4053b
+    Meshes/Sphere: !<reference> 4fbd6a6d-b5c4-477d-a78d-afa71d1521bf
+    Meshes/Sphere.001: !<reference> 8b0a6f23-1377-46b2-9233-5dfbf17953a3
+    Meshes/flagellum: !<reference> 651576ba-0797-416f-8b3a-8aa6494242d6
+    Scene: !<reference> 190264c6-d45d-4612-a005-63e762c7e236
+    afac43c30b80609b: !<reference> 928a3eec-eaf1-4c85-bc40-d45125d3e002
+    e929190357ec044b: !<reference> 90951f91-256b-4d56-a374-a96304cfc78c
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 190264c6-d45d-4612-a005-63e762c7e236
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 3a04f81d-b685-45d2-90a5-b2cfaeea7004
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<RenderMeshVisual/1108bf5d-5dda-4a72-7293-e9f99bff9224>
+  PrefabRemaps:
+    []
+  Name: Sphere.001
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> ac5c1584-895f-4071-b934-7a75a13a106f
+  Mesh: !<reference> 8b0a6f23-1377-46b2-9233-5dfbf17953a3
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/1697e2a5-ebd2-4b2b-5d93-6b5052b2ba70>
+  PrefabRemaps:
+    []
+  Name: acrosome
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -3.250000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> c05e381f-cb88-4531-74e5-02bb2c3f1c41
+- !<ObjectPrefabAssetData/3a04f81d-b685-45d2-90a5-b2cfaeea7004>
+  Prototype: !<ObjectOwner/5d767eff-0f01-4a74-968d-ce0f2b406ff8>
+    PackagePath: ""
+    objects:
+      - !<own> a8bd0d65-3980-46a6-48d7-e9bfc4258e46
+- !<SceneObject/5bca0dce-b23a-437f-5a50-81e9825509c3>
+  PrefabRemaps:
+    []
+  Name: Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 7f29f9bc-8c00-413f-6686-52064aea85f1
+  Components:
+    []
+- !<SceneObject/7f29f9bc-8c00-413f-6686-52064aea85f1>
+  PrefabRemaps:
+    []
+  Name: sperm_cell
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 1697e2a5-ebd2-4b2b-5d93-6b5052b2ba70
+    - !<own> 8546a6c7-f31a-4b28-44ec-0e4f2e02d200
+    - !<own> 928a3eec-eaf1-4c85-43bf-2baeda2c1ffd
+    - !<own> 90951f91-256b-4d56-5c8b-569cfb303873
+  Components:
+    []
+- !<SceneObject/8546a6c7-f31a-4b28-44ec-0e4f2e02d200>
+  PrefabRemaps:
+    []
+  Name: flagellum
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> c995f40d-2292-4a21-7901-a5cd48b835b8
+- !<SceneObject/90951f91-256b-4d56-5c8b-569cfb303873>
+  PrefabRemaps:
+    []
+  Name: nucleus
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -3.250000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> e67dd258-9c6d-4cc8-5048-d239247c7bd9
+- !<SceneObject/928a3eec-eaf1-4c85-43bf-2baeda2c1ffd>
+  PrefabRemaps:
+    []
+  Name: mitochondria
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -2.050000, y: 0.000000, z: -0.210000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 1108bf5d-5dda-4a72-7293-e9f99bff9224
+- !<SceneObject/a8bd0d65-3980-46a6-48d7-e9bfc4258e46>
+  PrefabRemaps:
+    []
+  Name: sperm-cell-preview
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> f885d5d3-ff9b-41a4-60b1-81b291923d99
+  Components:
+    []
+- !<RenderMeshVisual/c05e381f-cb88-4531-74e5-02bb2c3f1c41>
+  PrefabRemaps:
+    []
+  Name: Acrosome cap
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> fc83124d-b128-411d-8e2c-6fa28ba2cd39
+  Mesh: !<reference> b44ae26d-cfd7-4ae5-9584-911bf7f4053b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/c995f40d-2292-4a21-7901-a5cd48b835b8>
+  PrefabRemaps:
+    []
+  Name: flagellum
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 248c03e8-642e-4cbe-aac9-a3cb39d2de6f
+  Mesh: !<reference> 651576ba-0797-416f-8b3a-8aa6494242d6
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/e67dd258-9c6d-4cc8-5048-d239247c7bd9>
+  PrefabRemaps:
+    []
+  Name: Sphere
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> b6b7cfbd-2562-4146-9e08-94572dd559fe
+  Mesh: !<reference> 4fbd6a6d-b5c4-477d-a78d-afa71d1521bf
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/f885d5d3-ff9b-41a4-60b1-81b291923d99>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 5bca0dce-b23a-437f-5a50-81e9825509c3
+  Components:
+    []

@@ -1,0 +1,59 @@
+- !<AssetImportMetadata/db6c08fb-b205-45b0-aeda-11766d7186c3>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 5b67e41f-f8f9-4321-aef9-bf0d6a24a554
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 5b67e41f-f8f9-4321-aef9-bf0d6a24a554
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> ad65eb68-4429-4ea1-a9b1-87f1b2dd4fc3
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/ad65eb68-4429-4ea1-a9b1-87f1b2dd4fc3>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: fadb2639-cdbb-4d8f-9ee3-556753d5699a
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    enableMicrophoneDiagnostics: false
+    holoMaterial: false
+    microphoneTrack: false
+    speaker: false
+    workspace: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - microphoneTrack: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      speaker: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      workspace: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      holoMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      enableMicrophoneDiagnostics: false
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input Asset.AudioTrackAsset microphoneTrack
+    - // @input AssignableType_1 speaker
+    - // @input AssignableType_2 workspace
+    - // @input Asset.Material holoMaterial
+    - // @input bool enableMicrophoneDiagnostics

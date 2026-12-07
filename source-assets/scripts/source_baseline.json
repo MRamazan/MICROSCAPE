@@ -1,0 +1,1117 @@
+﻿[
+    {
+        "path":  ".gitignore",
+        "sha256":  "7f5028e941ca221108bbf2dbbe30630f441174e56a4a456883be55d1cb04441a",
+        "bytes":  57
+    },
+    {
+        "path":  "animal-cell.blend",
+        "sha256":  "d042205895069959792094848f90b244ecdce0f73157c99d459d352cb5c28a6d",
+        "bytes":  5697917
+    },
+    {
+        "path":  "build_animal_detailed.py",
+        "sha256":  "9068e123aca216a6d04b53c21bc721735e2fe1798e70cffb8ede5aedbc830040",
+        "bytes":  10828
+    },
+    {
+        "path":  "build_cell.py",
+        "sha256":  "68a66da5203e33b76346b34bd234588ce3af1e65521b5d638a3a4253d8fcf846",
+        "bytes":  8368
+    },
+    {
+        "path":  "build_cyanobacterium.py",
+        "sha256":  "85e68e66921ac39b081a824a4b2c311dbf6646fb289c6a7021c08fe0bf01ae55",
+        "bytes":  5988
+    },
+    {
+        "path":  "build_plant_detailed.py",
+        "sha256":  "25f5587fdcd2a7cb607f18aa5bbb131d0733dcdc78e209945b88cd399adaa3e9",
+        "bytes":  7439
+    },
+    {
+        "path":  "build_plant_shells.py",
+        "sha256":  "34796ec05d177715416c3a9dd02de6b3899a87eb6b66c4d6448994fac7e10d25",
+        "bytes":  1667
+    },
+    {
+        "path":  "build_red_blood_cell.py",
+        "sha256":  "a0daca45af9745140a94d000727c098962c5ad0bb24b1c1a13e2f852a8130700",
+        "bytes":  2712
+    },
+    {
+        "path":  "build_sperm_cell.py",
+        "sha256":  "69010932523b28b28bedbcb02fe896ee554700d235ff895e8334f109c2ae24b3",
+        "bytes":  5877
+    },
+    {
+        "path":  "build_variants.py",
+        "sha256":  "1a53d1d5ac2b00d0c868b194449d80f692b84cd303660e1ebd04773b2fb8cf79",
+        "bytes":  6473
+    },
+    {
+        "path":  "cyanobacterium.blend",
+        "sha256":  "cd5ff3db7712547a29ad418f032558f5324ac16b80a5e1cdda830439081ed187",
+        "bytes":  2489941
+    },
+    {
+        "path":  "focus-view.js",
+        "sha256":  "d75e6387c8851ad95aa8fcef2efa4a78ed8dbc2b9f3da97c525eda6411b00918",
+        "bytes":  5908
+    },
+    {
+        "path":  "index.html",
+        "sha256":  "bcd8942d8f7c50b820b611a53da6a9df17a4b88f07a59e043e67287d1ba6d609",
+        "bytes":  5009
+    },
+    {
+        "path":  "LICENSE",
+        "sha256":  "8c002c42950168d38bbb3dbd8001387cef5165397572b6b917b30c87a8c7572b",
+        "bytes":  1086
+    },
+    {
+        "path":  "neuron.blend",
+        "sha256":  "23c9fda6657b272ebdf60b21e83265b934c13157d20925ebbae70e758649ebf8",
+        "bytes":  365251
+    },
+    {
+        "path":  "package-lock.json",
+        "sha256":  "9acb0ecde98f04b5983224e33946cc6b730669b8c601fed7f9adff97ad023454",
+        "bytes":  33976
+    },
+    {
+        "path":  "package.json",
+        "sha256":  "18968d00868a92ad988c4acddad75dac399fe4a464d3da6df6c1df72d71a7c5a",
+        "bytes":  403
+    },
+    {
+        "path":  "plant-cell.blend",
+        "sha256":  "0e6d0f64766183bcd2c0c5cff2b54784549508ed28a3ab0484392e304f5b6810",
+        "bytes":  4259613
+    },
+    {
+        "path":  "plant-shells.blend",
+        "sha256":  "2ac2a63f08ad5cf9805e6552f84a0b628954bc8d6c835fd3c165a068f214f264",
+        "bytes":  303462
+    },
+    {
+        "path":  "procedural-models.js",
+        "sha256":  "01e06f77bfe61f998aac158bcf1a3cd3d7b454ae2aa679f7a37e69e3d32bf3f4",
+        "bytes":  2204
+    },
+    {
+        "path":  "README.md",
+        "sha256":  "143f8a80626e18ee9ca1749d0cf3a4a6b9bd24176d52d4d568512a1f182367f2",
+        "bytes":  16577
+    },
+    {
+        "path":  "red-blood-cell.blend",
+        "sha256":  "99e47649ca66b3698701db4ce414aa39dfd8d81b1a2bc5bb93ff953600ffba4a",
+        "bytes":  303086
+    },
+    {
+        "path":  "refinements.css",
+        "sha256":  "021f46c83dec32fb03d49c8413724dba03268a4650b54f05e6ebe7b7cdc98c57",
+        "bytes":  7276
+    },
+    {
+        "path":  "render_gallery.py",
+        "sha256":  "cba34573e945f1ac6e2b2aa321221f3d7aa36e94e1323fa9b6e4c6e40286af77",
+        "bytes":  1887
+    },
+    {
+        "path":  "render_thumbnails.py",
+        "sha256":  "1f61458e5a09788f62095be4dce0b53dde8d62c7d87e8ab46a71c4fcbfb50a71",
+        "bytes":  1878
+    },
+    {
+        "path":  "specimens.js",
+        "sha256":  "6921cf4b56c6c328161762f4b07658d9d076d21c7a938a5990143d3032ac8fc0",
+        "bytes":  13030
+    },
+    {
+        "path":  "sperm-cell.blend",
+        "sha256":  "b3be442586cbcd202ba5a7694d4f4e6e3aa42470e93655466a6071522effb5fa",
+        "bytes":  656619
+    },
+    {
+        "path":  "src.js",
+        "sha256":  "f372923e43f680a5dc0018773677afa75ee44711eac984545a98a1eb7e22ff7f",
+        "bytes":  18620
+    },
+    {
+        "path":  "style.css",
+        "sha256":  "1b3fb3c04f6f3fb7fe40dd9aacc74e887e2fb66227ab44a43233f39b35a3ea0a",
+        "bytes":  6213
+    },
+    {
+        "path":  "THIRD_PARTY_NOTICES.md",
+        "sha256":  "9b7bf358d5a5e2d75fa4de4b131cb87c2d0ad7c3218c8ed38481bb39489b36ea",
+        "bytes":  102528
+    },
+    {
+        "path":  "view-labels.js",
+        "sha256":  "31a721b652f347af3eb7d4dfd58cf5ae8c7b547a2839b75a92acaa476ab4fe79",
+        "bytes":  2327
+    },
+    {
+        "path":  "vite.config.js",
+        "sha256":  "57333027d584660b5720b4f325b2e9d77cdafa790ca7d87ca8144b016507d8d6",
+        "bytes":  502
+    },
+    {
+        "path":  "white-blood-cell.blend",
+        "sha256":  "94da9f1d8132b3e35df72b62b8a659b38261552bbf905feb88dbe92393c61d2c",
+        "bytes":  1188305
+    },
+    {
+        "path":  "asset-audit/ASSET_AUDIT.md",
+        "sha256":  "d6cc2df71bfd2da531bafba5c0438108503d8fdd6b49363e182c6e140c6af8b8",
+        "bytes":  30344
+    },
+    {
+        "path":  "asset-audit/asset_audit.zip",
+        "sha256":  "65b1168e9d1f02571281da8a7ccba13a784374e4336d56ef223d5814f11f7f7d",
+        "bytes":  117684090
+    },
+    {
+        "path":  "asset-audit/asset_inventory.json",
+        "sha256":  "c5137659f26007538196b9073c7a196fad8e3269527a390b5c3a79ae672754e2",
+        "bytes":  687738
+    },
+    {
+        "path":  "asset-audit/MODEL_RECOMMENDATIONS.md",
+        "sha256":  "142e80a41a41900059f9590cfbd722857670a6db6cc5316e3a014113ffdefefe",
+        "bytes":  5196
+    },
+    {
+        "path":  "asset-audit/organelle_manifest.json",
+        "sha256":  "04137295e0425b2d606ef7f1bb4c9da6ab3a0b88d41e10d9705b01f8f2adbd4f",
+        "bytes":  240456
+    },
+    {
+        "path":  "asset-audit/renders/index.html",
+        "sha256":  "c38a613cce95df7753cdc3160cf02ea0cbfa57ba74475fcefbd0656acfa93998",
+        "bytes":  17296
+    },
+    {
+        "path":  "asset-audit/renders/source-export-comparison.png",
+        "sha256":  "ebd2964501499b1a1684663074feff1091a3bd6fbf4443f5e6599b98ddf29ddc",
+        "bytes":  1231264
+    },
+    {
+        "path":  "asset-audit/renders/specimen-overview.png",
+        "sha256":  "58e5b408e5b20b86d3998055a2348f7b16acb12525fd2556555b32059859c8e3",
+        "bytes":  1392107
+    },
+    {
+        "path":  "asset-audit/renders/animal-cell/contact-sheet.png",
+        "sha256":  "913e08f041b995fd9202d784fae703473cb9e288cf62fee692d8a4d7e7662a49",
+        "bytes":  1745917
+    },
+    {
+        "path":  "asset-audit/renders/animal-cell/internal-anatomy-three-quarter.png",
+        "sha256":  "a6e62887b9e9856ee2fa5a54049b9843b97ab835a2d08c7d652df22bfef39081",
+        "bytes":  2266847
+    },
+    {
+        "path":  "asset-audit/renders/animal-cell/internal-anatomy-top.png",
+        "sha256":  "207c4d398c4e9b50daba438f2a742a5cad957eb74b235b1b9d5e1ff0da0957fe",
+        "bytes":  2494646
+    },
+    {
+        "path":  "asset-audit/renders/animal-cell/isolated-centrioles-three-quarter.png",
+        "sha256":  "78df4425095503a84e0bc4056d3c78b70fe05466c64da3ba084f96df1b383108",
+        "bytes":  1796783
+    },
+    {
+        "path":  "asset-audit/renders/animal-cell/isolated-er-three-quarter.png",
+        "sha256":  "3563b426a13e603549a34a7ce26415405839bf1744dc06a079ee7200f7c0ffcb",
+        "bytes":  1959503
+    },
+    {
+        "path":  "asset-audit/renders/animal-cell/isolated-fibers-three-quarter.png",
+        "sha256":  "0e2ca61288e18fe5f691038587449017fbadf118a719b10c3a717f9bcc911560",
+        "bytes":  2187971
+    },
+    {
+        "path":  "asset-audit/renders/animal-cell/isolated-golgi-three-quarter.png",
+        "sha256":  "fdf1431f03f2dca21fa8aa1288e9c2f868b7b269e35baa1c61c2d99e83c35955",
+        "bytes":  1791427
+    },
+    {
+        "path":  "asset-audit/renders/animal-cell/isolated-mitochondria-three-quarter.png",
+        "sha256":  "549714dfa33f07ac47d147dc3425857560766431d1c2978f382d4eaebe20d08e",
+        "bytes":  1756564
+    },
+    {
+        "path":  "asset-audit/renders/animal-cell/isolated-nucleus-three-quarter.png",
+        "sha256":  "66cc9e84e6281f9ec6ff521c9f820b81939ea45f003e6e4df85d07585093fdd4",
+        "bytes":  1787420
+    },
+    {
+        "path":  "asset-audit/renders/animal-cell/isolated-ribosomes-three-quarter.png",
+        "sha256":  "1ed212a1aae34f5ea82b633ca53de23cbe80aca82c250c3827fe9edccaf32516",
+        "bytes":  1665033
+    },
+    {
+        "path":  "asset-audit/renders/animal-cell/isolated-vesicles-three-quarter.png",
+        "sha256":  "266fe5bf5bfedca69965a24bcc912261cff91fcc8faa0f79ac2ef82a185723bc",
+        "bytes":  1625875
+    },
+    {
+        "path":  "asset-audit/renders/animal-cell/organelle-sheet.png",
+        "sha256":  "07653a5b929cddbaabb1b5e6c7a577964d9de5912ab879bdea2fc529a3f497ce",
+        "bytes":  1155171
+    },
+    {
+        "path":  "asset-audit/renders/animal-cell/overview-front.png",
+        "sha256":  "29a6ec5adeb6999aa042b7809cc6d1d7b5fea4c64e125a55c7033f97b4503462",
+        "bytes":  1842062
+    },
+    {
+        "path":  "asset-audit/renders/animal-cell/overview-side.png",
+        "sha256":  "b45d8f4abccc93977a1ea360e9e9f6fd4e9154c41e1d5631f19cb521f0060efc",
+        "bytes":  1884753
+    },
+    {
+        "path":  "asset-audit/renders/animal-cell/overview-three-quarter.png",
+        "sha256":  "e6b43c9b8878c82fc59dfaceeb257a85e0103ad34c8683e3a22aa53f5520c5e4",
+        "bytes":  2257680
+    },
+    {
+        "path":  "asset-audit/renders/animal-cell/overview-top.png",
+        "sha256":  "d2506fb2d960d49531e6df96c3d5a49ce5fdc252160c730520e6b54748ba1f59",
+        "bytes":  2697662
+    },
+    {
+        "path":  "asset-audit/renders/animal-cell/source-blend-three-quarter.png",
+        "sha256":  "57069547377678571399a16d0daa91c3c644d54f948c112e024cd64be57bc6a2",
+        "bytes":  2257909
+    },
+    {
+        "path":  "asset-audit/renders/cyanobacterium/contact-sheet.png",
+        "sha256":  "9d6c417ba676d03047596cbf9352e25218e9bdf83e6689d052503dd7ed2becbb",
+        "bytes":  1283262
+    },
+    {
+        "path":  "asset-audit/renders/cyanobacterium/overview-front.png",
+        "sha256":  "1a8177e110da18bf22eccc13b07b7b315592d0bb23e208b595650de5d16489dc",
+        "bytes":  1628358
+    },
+    {
+        "path":  "asset-audit/renders/cyanobacterium/overview-side.png",
+        "sha256":  "775b08793bd91bfa49e6c25dbf858bf390d6f35e840c42e1b8ba262a641cbc25",
+        "bytes":  1695995
+    },
+    {
+        "path":  "asset-audit/renders/cyanobacterium/overview-three-quarter.png",
+        "sha256":  "21afd13c2cb9e38ec3deece4002cc4c31109177ce1090bb0b4cbcb7f09cf4c5f",
+        "bytes":  1910367
+    },
+    {
+        "path":  "asset-audit/renders/cyanobacterium/overview-top.png",
+        "sha256":  "8fd59637805ab5113a844b58ae771e65ae427a7dd52c1b2de2f6124f5bbf1d34",
+        "bytes":  2098223
+    },
+    {
+        "path":  "asset-audit/renders/cyanobacterium/source-blend-three-quarter.png",
+        "sha256":  "6c496f7c8d699801404be1e66be8c1b890102b0c463efb4c19c1d53fbe4796ab",
+        "bytes":  1910282
+    },
+    {
+        "path":  "asset-audit/renders/neuron/contact-sheet.png",
+        "sha256":  "fc9a39c3495345cc0b0d2d21e5c2c0c7c48a043d1f370912cf622a6f6c388a53",
+        "bytes":  816961
+    },
+    {
+        "path":  "asset-audit/renders/neuron/overview-front.png",
+        "sha256":  "8d889428a3383158ff74109063e5b88391913c9c2532ac25e767ce6cc95c0921",
+        "bytes":  1634857
+    },
+    {
+        "path":  "asset-audit/renders/neuron/overview-side.png",
+        "sha256":  "b0c31976da8c5c2f5487b676f45dfb357b5d1c6a1fc317740dada08e8607dec7",
+        "bytes":  1741905
+    },
+    {
+        "path":  "asset-audit/renders/neuron/overview-three-quarter.png",
+        "sha256":  "f64156c115e781011c1077867ddf3116fbfa824864fff3a5e2db31292e96df44",
+        "bytes":  1770984
+    },
+    {
+        "path":  "asset-audit/renders/neuron/overview-top.png",
+        "sha256":  "04a12d171afe03095c0256ccdafc44354347d93a0d017216ea436d62a54f6580",
+        "bytes":  1766294
+    },
+    {
+        "path":  "asset-audit/renders/neuron/source-blend-three-quarter.png",
+        "sha256":  "1cb745c98c26f5faf1695a41a4b1b5d31c933bec2395c58c472418e9c754a65e",
+        "bytes":  1771075
+    },
+    {
+        "path":  "asset-audit/renders/plant-cell/contact-sheet.png",
+        "sha256":  "a433f35681ee0db7ff090f6a2506ff3d6a9ed32fefece85fa73b4ca54c842beb",
+        "bytes":  1324760
+    },
+    {
+        "path":  "asset-audit/renders/plant-cell/internal-anatomy-three-quarter.png",
+        "sha256":  "612eb0d17f5b3f824745ee05a0a57ef0df67eed0114badd8c3b002008fc7e684",
+        "bytes":  1997068
+    },
+    {
+        "path":  "asset-audit/renders/plant-cell/internal-anatomy-top.png",
+        "sha256":  "123fe25fd3f01f7969989180f5a1859fbc087d164ad6015a2708ba60dbdb408e",
+        "bytes":  1923285
+    },
+    {
+        "path":  "asset-audit/renders/plant-cell/isolated-chloroplast-three-quarter.png",
+        "sha256":  "45c802aa88abc91342b65716cfe83f9194bd2e43108437bcce221dcf92ca5fff",
+        "bytes":  1764814
+    },
+    {
+        "path":  "asset-audit/renders/plant-cell/isolated-er-three-quarter.png",
+        "sha256":  "5d23f383481929f03712f37eb324a9be8691453760424034855db3cd186de0fe",
+        "bytes":  1883077
+    },
+    {
+        "path":  "asset-audit/renders/plant-cell/isolated-golgi-three-quarter.png",
+        "sha256":  "439e79e03427228c3f123ec56b387d5188a1a2fcc1f0cb65db636a553e4325db",
+        "bytes":  1781077
+    },
+    {
+        "path":  "asset-audit/renders/plant-cell/isolated-membrane-three-quarter.png",
+        "sha256":  "aa79547bf29875120c91a9b955283fc5ba6e8254071fbcca59acc89dd8ffa9b2",
+        "bytes":  1634912
+    },
+    {
+        "path":  "asset-audit/renders/plant-cell/isolated-mitochondria-three-quarter.png",
+        "sha256":  "e1747fe88a27d66d839c172461400a36d4c7595998cc36b20c4db76af3e5741c",
+        "bytes":  1596512
+    },
+    {
+        "path":  "asset-audit/renders/plant-cell/isolated-nucleus-three-quarter.png",
+        "sha256":  "332832cf431522dbc412cbfd05895e44d61d6873c8e1f85af4483b1410981221",
+        "bytes":  1748273
+    },
+    {
+        "path":  "asset-audit/renders/plant-cell/isolated-ribosomes-three-quarter.png",
+        "sha256":  "031f7e137931a7462541c7b92353492c3d1cd1f82925bdb15c57edef7ad9b3fc",
+        "bytes":  1593261
+    },
+    {
+        "path":  "asset-audit/renders/plant-cell/isolated-vacuole-three-quarter.png",
+        "sha256":  "33d3add50e28ca7346ede07d7064b7caed0058e18afd33063c396a53f109ebcb",
+        "bytes":  1613791
+    },
+    {
+        "path":  "asset-audit/renders/plant-cell/isolated-wall-three-quarter.png",
+        "sha256":  "053b1f732889d904a9836f304c454c2316324dcb2557ede89c1b428c822db643",
+        "bytes":  1753762
+    },
+    {
+        "path":  "asset-audit/renders/plant-cell/organelle-sheet.png",
+        "sha256":  "32480af0f3e9e56d62a9f9cfc7bd7a03eca9699d5560317426e532dff921858d",
+        "bytes":  1018153
+    },
+    {
+        "path":  "asset-audit/renders/plant-cell/overview-front.png",
+        "sha256":  "109f990a128c11a18c243297a4c94017f2fb2f87fbf64a1dd79ad89bbdefc786",
+        "bytes":  1692329
+    },
+    {
+        "path":  "asset-audit/renders/plant-cell/overview-side.png",
+        "sha256":  "ae5dea16e2320744955772accdb9f8f245bf63eaa2c6fa8c4e2a2e447ffbeb31",
+        "bytes":  1668633
+    },
+    {
+        "path":  "asset-audit/renders/plant-cell/overview-three-quarter.png",
+        "sha256":  "f2a6d61da4aaf25f42830973756aeeeca0a2585ab40cb2bb37b7a1ead6dd0b16",
+        "bytes":  2166593
+    },
+    {
+        "path":  "asset-audit/renders/plant-cell/overview-top.png",
+        "sha256":  "994a45ef0e06b10c8b9706dceef25b21e4e05e30bfa06c93f6049ee4c38e0ad8",
+        "bytes":  2078912
+    },
+    {
+        "path":  "asset-audit/renders/plant-cell/source-blend-three-quarter.png",
+        "sha256":  "93c9ede5c4e6e0a1483c255596165ada3a2e597d93322bc852f9f8dc5f73e4da",
+        "bytes":  2166410
+    },
+    {
+        "path":  "asset-audit/renders/plant-shells/contact-sheet.png",
+        "sha256":  "f837d3f063bc78f579680fd3c4a27bf39db43ed541ce5574210ac084c5cc20e4",
+        "bytes":  257373
+    },
+    {
+        "path":  "asset-audit/renders/plant-shells/overview-three-quarter.png",
+        "sha256":  "46e5cd106f77ae677d525a142f3eb3841ff460e37bec18ff44b4eeea2cd67d17",
+        "bytes":  1630011
+    },
+    {
+        "path":  "asset-audit/renders/red-blood-cell/contact-sheet.png",
+        "sha256":  "db15f35f446ef1cd8f2c8331bd30a4e0d9bb67c28b72e291e9d69174c17506e9",
+        "bytes":  1001651
+    },
+    {
+        "path":  "asset-audit/renders/red-blood-cell/overview-front.png",
+        "sha256":  "1b1fe210ed7f557cdbd571f88a00511dfa99e5450d2208f925eb269a105e06a8",
+        "bytes":  1640013
+    },
+    {
+        "path":  "asset-audit/renders/red-blood-cell/overview-side.png",
+        "sha256":  "3f3d4652b94db76bb00a2cbfa7c541a2cce675bc6c6ce5f1145e919840087493",
+        "bytes":  1626718
+    },
+    {
+        "path":  "asset-audit/renders/red-blood-cell/overview-three-quarter.png",
+        "sha256":  "c26e5e5aaae5a7db5beb191a58c9ca847f50707da96a4f6c0389a1b54233ebd3",
+        "bytes":  1636566
+    },
+    {
+        "path":  "asset-audit/renders/red-blood-cell/overview-top.png",
+        "sha256":  "30478c2812be9d1509d3e2c3e658129ed35b0f0cf30fecb3fafd07f733a03d38",
+        "bytes":  1703066
+    },
+    {
+        "path":  "asset-audit/renders/red-blood-cell/source-blend-three-quarter.png",
+        "sha256":  "03efa6854c21fd8fec0c7161421c198bb8cc1f19e8302034cc2f7da3a883d591",
+        "bytes":  1636300
+    },
+    {
+        "path":  "asset-audit/renders/sperm-cell/contact-sheet.png",
+        "sha256":  "d778f42c3d8baac13f097fb0bc14ebd81cd20310f07604f687d165f33c9ef911",
+        "bytes":  955971
+    },
+    {
+        "path":  "asset-audit/renders/sperm-cell/overview-front.png",
+        "sha256":  "5aa8b4d0b54fcdd4a0c9bb0941995771255e4f2a655c9b7907b48745a812c523",
+        "bytes":  1611657
+    },
+    {
+        "path":  "asset-audit/renders/sperm-cell/overview-side.png",
+        "sha256":  "0b85850693c19c08d7750d2eedf66cf9925d5ed029d58348fe08894fb2b5f428",
+        "bytes":  1952868
+    },
+    {
+        "path":  "asset-audit/renders/sperm-cell/overview-three-quarter.png",
+        "sha256":  "5f4f40e756f22515a20e569fb6ef3d551e8753882a451ac6ec5979163d8382e8",
+        "bytes":  1602939
+    },
+    {
+        "path":  "asset-audit/renders/sperm-cell/overview-top.png",
+        "sha256":  "e30d1d3f555bb215e7eb3f9bb5839a7457004612f3c7ba94a1ecdc6ee25aca9f",
+        "bytes":  1616248
+    },
+    {
+        "path":  "asset-audit/renders/sperm-cell/source-blend-three-quarter.png",
+        "sha256":  "85f6be86b8e8c08b0d9b35567e18bd5bc664fb220b92a37e5d8cc8a089c0aecc",
+        "bytes":  1603036
+    },
+    {
+        "path":  "asset-audit/renders/white-blood-cell/contact-sheet.png",
+        "sha256":  "78109dcaed0de44d5e5d4e2b5c21d6be0e1a1786f6fd65eb205b09da848f56a9",
+        "bytes":  1246809
+    },
+    {
+        "path":  "asset-audit/renders/white-blood-cell/overview-front.png",
+        "sha256":  "a2ea1aaf1485110d1072d51f6354ce56ccc10b3a128c8e6518556613ba8febdd",
+        "bytes":  1727565
+    },
+    {
+        "path":  "asset-audit/renders/white-blood-cell/overview-side.png",
+        "sha256":  "44de97c4cc4d13f44de5390c8d1bb6beef87ce7d411d28292e40fdcf7d6c6c65",
+        "bytes":  1746181
+    },
+    {
+        "path":  "asset-audit/renders/white-blood-cell/overview-three-quarter.png",
+        "sha256":  "fc1945f7c4df0ad4d4713756105c31846ef51ea69ddb078aa747a01c8ffc8cd9",
+        "bytes":  1801261
+    },
+    {
+        "path":  "asset-audit/renders/white-blood-cell/overview-top.png",
+        "sha256":  "efb0ce966322fd2e6bbed265f2379d66a1e0212abace0fef334fc903de7fc93e",
+        "bytes":  1976375
+    },
+    {
+        "path":  "asset-audit/renders/white-blood-cell/source-blend-three-quarter.png",
+        "sha256":  "92a81d39f0dfb3caad70cf407dab890660dfc3980facc6d9ee9075e2dbd172b9",
+        "bytes":  1801208
+    },
+    {
+        "path":  "asset-audit/scripts/audit_blender.py",
+        "sha256":  "1c9dd7bcc2fcd6d1b1e96783a73c9ea057e4e5d53f70bd60da729ef7a85ada72",
+        "bytes":  16435
+    },
+    {
+        "path":  "asset-audit/scripts/build_gallery.py",
+        "sha256":  "69a2b94c988900ed0c45217ac4ef4e68dbf643eb902439e3f2df1d6356435a5b",
+        "bytes":  8709
+    },
+    {
+        "path":  "asset-audit/scripts/build_reports.py",
+        "sha256":  "3f5b36565b0b5b1a74bc278c038bb8a409aa67b250c15d9e5c1d0cf4fd1ef845",
+        "bytes":  37679
+    },
+    {
+        "path":  "asset-audit/scripts/device-check.log",
+        "sha256":  "7a7cf590a714123f32d0528ac9ef1cb5939d122ab9950fd6fece03a7b763bf3a",
+        "bytes":  506
+    },
+    {
+        "path":  "asset-audit/scripts/educational_source.json",
+        "sha256":  "35a5de4c05caba1da554303684eacb1ebcaae3933fc1c7487e1206358f3fc79f",
+        "bytes":  28448
+    },
+    {
+        "path":  "asset-audit/scripts/extract_education.mjs",
+        "sha256":  "c93bdf88e374e9ed6c37b1f211f9e19bccb5699b51bff48bb6750b7b7ac9c757",
+        "bytes":  1204
+    },
+    {
+        "path":  "asset-audit/scripts/final_quality.py",
+        "sha256":  "2253492d593d769ae8c04c5ab5164c66491b98fe8a551b7f12d94e9f1a0f64b9",
+        "bytes":  2176
+    },
+    {
+        "path":  "asset-audit/scripts/gallery.log",
+        "sha256":  "ea02511fcc6d7633d923f9f2cd8989c9cb320ce4a894f2d20735c6f33781d4a6",
+        "bytes":  1216
+    },
+    {
+        "path":  "asset-audit/scripts/inspection.log",
+        "sha256":  "aa5a7326a4f2ec6f7217e2f8c947c167946a0697942c9093a832b37c2e0e576b",
+        "bytes":  13080
+    },
+    {
+        "path":  "asset-audit/scripts/label_sheets.ps1",
+        "sha256":  "d6d98f3a4045cfe0c3582db2efdc29572eb9812bde0ae8b55a90c75266baaa8c",
+        "bytes":  1662
+    },
+    {
+        "path":  "asset-audit/scripts/quality_checks.json",
+        "sha256":  "e115c55aeb55a26fdc03b98c387fb0e656250efcc8e3cf1941dbe1d011b612f4",
+        "bytes":  2323
+    },
+    {
+        "path":  "asset-audit/scripts/renders-animal.log",
+        "sha256":  "52b0cd7d42787d2bb1560bcabe95c86eb93a337c4478d5762a07c213fc107553",
+        "bytes":  10104
+    },
+    {
+        "path":  "asset-audit/scripts/renders-remaining.log",
+        "sha256":  "875d7f5c027a79db0f6b97e9d7a3e68bc798246945a1b555d458761a1d25bf55",
+        "bytes":  27870
+    },
+    {
+        "path":  "asset-audit/scripts/repository-tests.log",
+        "sha256":  "a7991e279e522e4a5987da49ceb0b83e2ee29a4d94cbd719dcea1dc8550f5ae3",
+        "bytes":  1758
+    },
+    {
+        "path":  "asset-audit/scripts/sheet_labels.json",
+        "sha256":  "3f88a6189a6b2d704fd2802368fc493e66755df70d1ac384f81e9e1a71e3dc73",
+        "bytes":  5971
+    },
+    {
+        "path":  "asset-audit/scripts/source_integrity_before.json",
+        "sha256":  "9cb9cbf5ee93c2bfe082c3071699a7408576df5e6903945b7eb23c7626301ac7",
+        "bytes":  19561
+    },
+    {
+        "path":  "asset-audit/scripts/validation.json",
+        "sha256":  "ef7ad71a0abac6a9e69870f735b3c2eaa153890f75eabf9c9253e95beb9b6365",
+        "bytes":  28397
+    },
+    {
+        "path":  "asset-audit/scripts/visual_review.md",
+        "sha256":  "6b52611c81253e3802885e37abb3feca3ae2ef1d44473e2fabd3a5b58bf70ae2",
+        "bytes":  3770
+    },
+    {
+        "path":  "cell-atelier-main/.gitignore",
+        "sha256":  "7f5028e941ca221108bbf2dbbe30630f441174e56a4a456883be55d1cb04441a",
+        "bytes":  57
+    },
+    {
+        "path":  "cell-atelier-main/animal-cell.blend",
+        "sha256":  "d042205895069959792094848f90b244ecdce0f73157c99d459d352cb5c28a6d",
+        "bytes":  5697917
+    },
+    {
+        "path":  "cell-atelier-main/build_animal_detailed.py",
+        "sha256":  "9068e123aca216a6d04b53c21bc721735e2fe1798e70cffb8ede5aedbc830040",
+        "bytes":  10828
+    },
+    {
+        "path":  "cell-atelier-main/build_cell.py",
+        "sha256":  "68a66da5203e33b76346b34bd234588ce3af1e65521b5d638a3a4253d8fcf846",
+        "bytes":  8368
+    },
+    {
+        "path":  "cell-atelier-main/build_cyanobacterium.py",
+        "sha256":  "85e68e66921ac39b081a824a4b2c311dbf6646fb289c6a7021c08fe0bf01ae55",
+        "bytes":  5988
+    },
+    {
+        "path":  "cell-atelier-main/build_plant_detailed.py",
+        "sha256":  "25f5587fdcd2a7cb607f18aa5bbb131d0733dcdc78e209945b88cd399adaa3e9",
+        "bytes":  7439
+    },
+    {
+        "path":  "cell-atelier-main/build_plant_shells.py",
+        "sha256":  "34796ec05d177715416c3a9dd02de6b3899a87eb6b66c4d6448994fac7e10d25",
+        "bytes":  1667
+    },
+    {
+        "path":  "cell-atelier-main/build_red_blood_cell.py",
+        "sha256":  "a0daca45af9745140a94d000727c098962c5ad0bb24b1c1a13e2f852a8130700",
+        "bytes":  2712
+    },
+    {
+        "path":  "cell-atelier-main/build_sperm_cell.py",
+        "sha256":  "69010932523b28b28bedbcb02fe896ee554700d235ff895e8334f109c2ae24b3",
+        "bytes":  5877
+    },
+    {
+        "path":  "cell-atelier-main/build_variants.py",
+        "sha256":  "1a53d1d5ac2b00d0c868b194449d80f692b84cd303660e1ebd04773b2fb8cf79",
+        "bytes":  6473
+    },
+    {
+        "path":  "cell-atelier-main/cyanobacterium.blend",
+        "sha256":  "cd5ff3db7712547a29ad418f032558f5324ac16b80a5e1cdda830439081ed187",
+        "bytes":  2489941
+    },
+    {
+        "path":  "cell-atelier-main/focus-view.js",
+        "sha256":  "d75e6387c8851ad95aa8fcef2efa4a78ed8dbc2b9f3da97c525eda6411b00918",
+        "bytes":  5908
+    },
+    {
+        "path":  "cell-atelier-main/index.html",
+        "sha256":  "bcd8942d8f7c50b820b611a53da6a9df17a4b88f07a59e043e67287d1ba6d609",
+        "bytes":  5009
+    },
+    {
+        "path":  "cell-atelier-main/LICENSE",
+        "sha256":  "8c002c42950168d38bbb3dbd8001387cef5165397572b6b917b30c87a8c7572b",
+        "bytes":  1086
+    },
+    {
+        "path":  "cell-atelier-main/neuron.blend",
+        "sha256":  "23c9fda6657b272ebdf60b21e83265b934c13157d20925ebbae70e758649ebf8",
+        "bytes":  365251
+    },
+    {
+        "path":  "cell-atelier-main/package-lock.json",
+        "sha256":  "9acb0ecde98f04b5983224e33946cc6b730669b8c601fed7f9adff97ad023454",
+        "bytes":  33976
+    },
+    {
+        "path":  "cell-atelier-main/package.json",
+        "sha256":  "18968d00868a92ad988c4acddad75dac399fe4a464d3da6df6c1df72d71a7c5a",
+        "bytes":  403
+    },
+    {
+        "path":  "cell-atelier-main/plant-cell.blend",
+        "sha256":  "0e6d0f64766183bcd2c0c5cff2b54784549508ed28a3ab0484392e304f5b6810",
+        "bytes":  4259613
+    },
+    {
+        "path":  "cell-atelier-main/plant-shells.blend",
+        "sha256":  "2ac2a63f08ad5cf9805e6552f84a0b628954bc8d6c835fd3c165a068f214f264",
+        "bytes":  303462
+    },
+    {
+        "path":  "cell-atelier-main/procedural-models.js",
+        "sha256":  "01e06f77bfe61f998aac158bcf1a3cd3d7b454ae2aa679f7a37e69e3d32bf3f4",
+        "bytes":  2204
+    },
+    {
+        "path":  "cell-atelier-main/README.md",
+        "sha256":  "143f8a80626e18ee9ca1749d0cf3a4a6b9bd24176d52d4d568512a1f182367f2",
+        "bytes":  16577
+    },
+    {
+        "path":  "cell-atelier-main/red-blood-cell.blend",
+        "sha256":  "99e47649ca66b3698701db4ce414aa39dfd8d81b1a2bc5bb93ff953600ffba4a",
+        "bytes":  303086
+    },
+    {
+        "path":  "cell-atelier-main/refinements.css",
+        "sha256":  "021f46c83dec32fb03d49c8413724dba03268a4650b54f05e6ebe7b7cdc98c57",
+        "bytes":  7276
+    },
+    {
+        "path":  "cell-atelier-main/render_gallery.py",
+        "sha256":  "cba34573e945f1ac6e2b2aa321221f3d7aa36e94e1323fa9b6e4c6e40286af77",
+        "bytes":  1887
+    },
+    {
+        "path":  "cell-atelier-main/render_thumbnails.py",
+        "sha256":  "1f61458e5a09788f62095be4dce0b53dde8d62c7d87e8ab46a71c4fcbfb50a71",
+        "bytes":  1878
+    },
+    {
+        "path":  "cell-atelier-main/specimens.js",
+        "sha256":  "6921cf4b56c6c328161762f4b07658d9d076d21c7a938a5990143d3032ac8fc0",
+        "bytes":  13030
+    },
+    {
+        "path":  "cell-atelier-main/sperm-cell.blend",
+        "sha256":  "b3be442586cbcd202ba5a7694d4f4e6e3aa42470e93655466a6071522effb5fa",
+        "bytes":  656619
+    },
+    {
+        "path":  "cell-atelier-main/src.js",
+        "sha256":  "f372923e43f680a5dc0018773677afa75ee44711eac984545a98a1eb7e22ff7f",
+        "bytes":  18620
+    },
+    {
+        "path":  "cell-atelier-main/style.css",
+        "sha256":  "1b3fb3c04f6f3fb7fe40dd9aacc74e887e2fb66227ab44a43233f39b35a3ea0a",
+        "bytes":  6213
+    },
+    {
+        "path":  "cell-atelier-main/THIRD_PARTY_NOTICES.md",
+        "sha256":  "9b7bf358d5a5e2d75fa4de4b131cb87c2d0ad7c3218c8ed38481bb39489b36ea",
+        "bytes":  102528
+    },
+    {
+        "path":  "cell-atelier-main/view-labels.js",
+        "sha256":  "31a721b652f347af3eb7d4dfd58cf5ae8c7b547a2839b75a92acaa476ab4fe79",
+        "bytes":  2327
+    },
+    {
+        "path":  "cell-atelier-main/vite.config.js",
+        "sha256":  "57333027d584660b5720b4f325b2e9d77cdafa790ca7d87ca8144b016507d8d6",
+        "bytes":  502
+    },
+    {
+        "path":  "cell-atelier-main/white-blood-cell.blend",
+        "sha256":  "94da9f1d8132b3e35df72b62b8a659b38261552bbf905feb88dbe92393c61d2c",
+        "bytes":  1188305
+    },
+    {
+        "path":  "cell-atelier-main/docs/images/animal-cell-detailed.png",
+        "sha256":  "a12d68823dfa91f02c8dcf656de41046b4d2fff613a0d90b0156be8ee8de7144",
+        "bytes":  1214801
+    },
+    {
+        "path":  "cell-atelier-main/docs/images/plant-cell-detailed.png",
+        "sha256":  "37324d165a693699ac6549dedebf741d351ae5dbb1b5d65664f40c1b19fb8f69",
+        "bytes":  991290
+    },
+    {
+        "path":  "cell-atelier-main/docs/images/gallery/animal-cell.png",
+        "sha256":  "d8b2146c07b87c58a8bffbe0448cd9fba098ad8ae606a445adabef17521a8fe0",
+        "bytes":  969196
+    },
+    {
+        "path":  "cell-atelier-main/docs/images/gallery/cyanobacterium.png",
+        "sha256":  "b0a9c82cafee229c590f09c6812eb8764d38da3db5e9dd20d773ebd54a649726",
+        "bytes":  586981
+    },
+    {
+        "path":  "cell-atelier-main/docs/images/gallery/neuron.png",
+        "sha256":  "1f679b984903a9e8e6110d3938c82aa7ea85806cae84f51a6ee8da7185458048",
+        "bytes":  385766
+    },
+    {
+        "path":  "cell-atelier-main/docs/images/gallery/plant-cell.png",
+        "sha256":  "d355012635dfaebab5ca6c5b09a8cc85ba62eb1ab4d718f4d05be8f26eb79d16",
+        "bytes":  814101
+    },
+    {
+        "path":  "cell-atelier-main/docs/images/gallery/red-blood-cell.png",
+        "sha256":  "ba6b0f657d0d1265e9ae9458e244b53f673935ad147ae4512dc622b544eb16fa",
+        "bytes":  633910
+    },
+    {
+        "path":  "cell-atelier-main/docs/images/gallery/sperm-cell.png",
+        "sha256":  "ce64ebceb8c77218850c76ba0dd07b923113c70040c4ce69282a1d7351073796",
+        "bytes":  256981
+    },
+    {
+        "path":  "cell-atelier-main/docs/images/gallery/white-blood-cell.png",
+        "sha256":  "33cb078f15c6d6dcfb0b4ccf66de5a2b3869b6d1b52d8044ffcd28f6ccf07cb3",
+        "bytes":  676990
+    },
+    {
+        "path":  "cell-atelier-main/docs/images/web/animal-overview.jpg",
+        "sha256":  "a161daf241c7f4bc93fc5949849f64bf6fefecf3cc7027a8d8d69b50efadcb32",
+        "bytes":  89699
+    },
+    {
+        "path":  "cell-atelier-main/docs/images/web/plant-cutaway.jpg",
+        "sha256":  "ab990b5e24e72a0014a1abde294016671a426cfbf84cee0f6f0a02e0cc62fe1e",
+        "bytes":  80145
+    },
+    {
+        "path":  "cell-atelier-main/docs/images/web/plant-transparent-labels.jpg",
+        "sha256":  "984f72c0835f18d0a37c9b4727a9ef7d6a37ba434cba67009245553936df0a41",
+        "bytes":  84776
+    },
+    {
+        "path":  "cell-atelier-main/docs/images/web/plant-whole.jpg",
+        "sha256":  "68e4b85c59ede808547ddf57115edf2b1ab82ca6977bf76dfe7aeb4b718fe6ad",
+        "bytes":  68871
+    },
+    {
+        "path":  "cell-atelier-main/public/animal-cell.glb",
+        "sha256":  "db6a6f16050bda906fddded36dc56844d35bb244711d7641a2475997ab8b07c9",
+        "bytes":  9780956
+    },
+    {
+        "path":  "cell-atelier-main/public/cyanobacterium.glb",
+        "sha256":  "8407925706897213645bc4209259a417b280dbf40b49c7efae4e77011105844c",
+        "bytes":  4135896
+    },
+    {
+        "path":  "cell-atelier-main/public/neuron.glb",
+        "sha256":  "f7ded88d5f4babf3c99936017831bb4cce52020251fb866a0de406c96df27206",
+        "bytes":  533588
+    },
+    {
+        "path":  "cell-atelier-main/public/plant-cell.glb",
+        "sha256":  "0f596e338604df8a43bec8c059f5f666c06b47abfb86760c708a520e2cb14d38",
+        "bytes":  6819728
+    },
+    {
+        "path":  "cell-atelier-main/public/plant-shells.glb",
+        "sha256":  "de07dac314b3d2ac392acf2def568e4c39f32ffabd736dbd5a323363c3a7be84",
+        "bytes":  453260
+    },
+    {
+        "path":  "cell-atelier-main/public/red-blood-cell.glb",
+        "sha256":  "9358d92958c0ec389468f3b28e71a237754d8481edecd0854f09e322c43b36c0",
+        "bytes":  485884
+    },
+    {
+        "path":  "cell-atelier-main/public/sperm-cell.glb",
+        "sha256":  "217c311f71d1710cece417a27d7445d4dde983a10fb50eb141cb068855630099",
+        "bytes":  828468
+    },
+    {
+        "path":  "cell-atelier-main/public/white-blood-cell.glb",
+        "sha256":  "0b6654edf96472ad81963ccf4b1c11bdf6cb6c5330de41f0871a98355f2390fa",
+        "bytes":  2232228
+    },
+    {
+        "path":  "cell-atelier-main/public/thumbnails/animal-cell.png",
+        "sha256":  "3a8f258e9f9fc660413fbc5d94c33a4a7a5daacbb153f15f589cf32ab5ed50ac",
+        "bytes":  67446
+    },
+    {
+        "path":  "cell-atelier-main/public/thumbnails/cyanobacterium.png",
+        "sha256":  "e2070400305711dbdaab707c5b78651255c3827ee48e2c2e29e86029e0b330ae",
+        "bytes":  45842
+    },
+    {
+        "path":  "cell-atelier-main/public/thumbnails/neuron.png",
+        "sha256":  "c45cceff9e4ba64b543fe7fdfde1bc0774a9cd4560b2c685567df2c19b84941d",
+        "bytes":  30052
+    },
+    {
+        "path":  "cell-atelier-main/public/thumbnails/plant-cell.png",
+        "sha256":  "fa65a96b88f9bb10c4d414853c5e12ad0114e41e788efb1b7ace2b01dbf9f291",
+        "bytes":  58230
+    },
+    {
+        "path":  "cell-atelier-main/public/thumbnails/red-blood-cell.png",
+        "sha256":  "6c08e8733124cc294d15006c47c5dd174e920d297d1cdb4fb58c366b13655ea7",
+        "bytes":  44943
+    },
+    {
+        "path":  "cell-atelier-main/public/thumbnails/sperm-cell.png",
+        "sha256":  "d8db8ca58686c0def04eacfc8701cc54a3de5847e6e869acf6f2bcb7c313c684",
+        "bytes":  19410
+    },
+    {
+        "path":  "cell-atelier-main/public/thumbnails/white-blood-cell.png",
+        "sha256":  "bea7bb6207a7a0b1327054d8570d37096832de9fd9ce35910951f8136b7f75a3",
+        "bytes":  51769
+    },
+    {
+        "path":  "cell-atelier-main/tests/cyanobacterium.test.js",
+        "sha256":  "c893afbf666b9349daf913525cab3597ab3c5b4e486fb43a55cfbb77269b2876",
+        "bytes":  1362
+    },
+    {
+        "path":  "cell-atelier-main/tests/plant-shells.test.js",
+        "sha256":  "ea37175041e16781afb1eddd843613a38b216cb71c50f103950596d97a084a48",
+        "bytes":  1408
+    },
+    {
+        "path":  "cell-atelier-main/tests/red-blood-cell.test.js",
+        "sha256":  "6f491ea05e1485d9ff4f827ed3697ef763feb50193a092e4d149e6cf873173b2",
+        "bytes":  3108
+    },
+    {
+        "path":  "cell-atelier-main/tests/sperm-cell.test.js",
+        "sha256":  "218d1b3ec802719797cf86300a357ac3659cfb2992235bf5a9827c47b3a09ac3",
+        "bytes":  1727
+    },
+    {
+        "path":  "docs/images/animal-cell-detailed.png",
+        "sha256":  "a12d68823dfa91f02c8dcf656de41046b4d2fff613a0d90b0156be8ee8de7144",
+        "bytes":  1214801
+    },
+    {
+        "path":  "docs/images/plant-cell-detailed.png",
+        "sha256":  "37324d165a693699ac6549dedebf741d351ae5dbb1b5d65664f40c1b19fb8f69",
+        "bytes":  991290
+    },
+    {
+        "path":  "docs/images/gallery/animal-cell.png",
+        "sha256":  "d8b2146c07b87c58a8bffbe0448cd9fba098ad8ae606a445adabef17521a8fe0",
+        "bytes":  969196
+    },
+    {
+        "path":  "docs/images/gallery/cyanobacterium.png",
+        "sha256":  "b0a9c82cafee229c590f09c6812eb8764d38da3db5e9dd20d773ebd54a649726",
+        "bytes":  586981
+    },
+    {
+        "path":  "docs/images/gallery/neuron.png",
+        "sha256":  "1f679b984903a9e8e6110d3938c82aa7ea85806cae84f51a6ee8da7185458048",
+        "bytes":  385766
+    },
+    {
+        "path":  "docs/images/gallery/plant-cell.png",
+        "sha256":  "d355012635dfaebab5ca6c5b09a8cc85ba62eb1ab4d718f4d05be8f26eb79d16",
+        "bytes":  814101
+    },
+    {
+        "path":  "docs/images/gallery/red-blood-cell.png",
+        "sha256":  "ba6b0f657d0d1265e9ae9458e244b53f673935ad147ae4512dc622b544eb16fa",
+        "bytes":  633910
+    },
+    {
+        "path":  "docs/images/gallery/sperm-cell.png",
+        "sha256":  "ce64ebceb8c77218850c76ba0dd07b923113c70040c4ce69282a1d7351073796",
+        "bytes":  256981
+    },
+    {
+        "path":  "docs/images/gallery/white-blood-cell.png",
+        "sha256":  "33cb078f15c6d6dcfb0b4ccf66de5a2b3869b6d1b52d8044ffcd28f6ccf07cb3",
+        "bytes":  676990
+    },
+    {
+        "path":  "docs/images/web/animal-overview.jpg",
+        "sha256":  "a161daf241c7f4bc93fc5949849f64bf6fefecf3cc7027a8d8d69b50efadcb32",
+        "bytes":  89699
+    },
+    {
+        "path":  "docs/images/web/plant-cutaway.jpg",
+        "sha256":  "ab990b5e24e72a0014a1abde294016671a426cfbf84cee0f6f0a02e0cc62fe1e",
+        "bytes":  80145
+    },
+    {
+        "path":  "docs/images/web/plant-transparent-labels.jpg",
+        "sha256":  "984f72c0835f18d0a37c9b4727a9ef7d6a37ba434cba67009245553936df0a41",
+        "bytes":  84776
+    },
+    {
+        "path":  "docs/images/web/plant-whole.jpg",
+        "sha256":  "68e4b85c59ede808547ddf57115edf2b1ab82ca6977bf76dfe7aeb4b718fe6ad",
+        "bytes":  68871
+    },
+    {
+        "path":  "public/animal-cell.glb",
+        "sha256":  "db6a6f16050bda906fddded36dc56844d35bb244711d7641a2475997ab8b07c9",
+        "bytes":  9780956
+    },
+    {
+        "path":  "public/cyanobacterium.glb",
+        "sha256":  "8407925706897213645bc4209259a417b280dbf40b49c7efae4e77011105844c",
+        "bytes":  4135896
+    },
+    {
+        "path":  "public/neuron.glb",
+        "sha256":  "f7ded88d5f4babf3c99936017831bb4cce52020251fb866a0de406c96df27206",
+        "bytes":  533588
+    },
+    {
+        "path":  "public/plant-cell.glb",
+        "sha256":  "0f596e338604df8a43bec8c059f5f666c06b47abfb86760c708a520e2cb14d38",
+        "bytes":  6819728
+    },
+    {
+        "path":  "public/plant-shells.glb",
+        "sha256":  "de07dac314b3d2ac392acf2def568e4c39f32ffabd736dbd5a323363c3a7be84",
+        "bytes":  453260
+    },
+    {
+        "path":  "public/red-blood-cell.glb",
+        "sha256":  "9358d92958c0ec389468f3b28e71a237754d8481edecd0854f09e322c43b36c0",
+        "bytes":  485884
+    },
+    {
+        "path":  "public/sperm-cell.glb",
+        "sha256":  "217c311f71d1710cece417a27d7445d4dde983a10fb50eb141cb068855630099",
+        "bytes":  828468
+    },
+    {
+        "path":  "public/white-blood-cell.glb",
+        "sha256":  "0b6654edf96472ad81963ccf4b1c11bdf6cb6c5330de41f0871a98355f2390fa",
+        "bytes":  2232228
+    },
+    {
+        "path":  "public/thumbnails/animal-cell.png",
+        "sha256":  "3a8f258e9f9fc660413fbc5d94c33a4a7a5daacbb153f15f589cf32ab5ed50ac",
+        "bytes":  67446
+    },
+    {
+        "path":  "public/thumbnails/cyanobacterium.png",
+        "sha256":  "e2070400305711dbdaab707c5b78651255c3827ee48e2c2e29e86029e0b330ae",
+        "bytes":  45842
+    },
+    {
+        "path":  "public/thumbnails/neuron.png",
+        "sha256":  "c45cceff9e4ba64b543fe7fdfde1bc0774a9cd4560b2c685567df2c19b84941d",
+        "bytes":  30052
+    },
+    {
+        "path":  "public/thumbnails/plant-cell.png",
+        "sha256":  "fa65a96b88f9bb10c4d414853c5e12ad0114e41e788efb1b7ace2b01dbf9f291",
+        "bytes":  58230
+    },
+    {
+        "path":  "public/thumbnails/red-blood-cell.png",
+        "sha256":  "6c08e8733124cc294d15006c47c5dd174e920d297d1cdb4fb58c366b13655ea7",
+        "bytes":  44943
+    },
+    {
+        "path":  "public/thumbnails/sperm-cell.png",
+        "sha256":  "d8db8ca58686c0def04eacfc8701cc54a3de5847e6e869acf6f2bcb7c313c684",
+        "bytes":  19410
+    },
+    {
+        "path":  "public/thumbnails/white-blood-cell.png",
+        "sha256":  "bea7bb6207a7a0b1327054d8570d37096832de9fd9ce35910951f8136b7f75a3",
+        "bytes":  51769
+    },
+    {
+        "path":  "tests/cyanobacterium.test.js",
+        "sha256":  "c893afbf666b9349daf913525cab3597ab3c5b4e486fb43a55cfbb77269b2876",
+        "bytes":  1362
+    },
+    {
+        "path":  "tests/plant-shells.test.js",
+        "sha256":  "ea37175041e16781afb1eddd843613a38b216cb71c50f103950596d97a084a48",
+        "bytes":  1408
+    },
+    {
+        "path":  "tests/red-blood-cell.test.js",
+        "sha256":  "6f491ea05e1485d9ff4f827ed3697ef763feb50193a092e4d149e6cf873173b2",
+        "bytes":  3108
+    },
+    {
+        "path":  "tests/sperm-cell.test.js",
+        "sha256":  "218d1b3ec802719797cf86300a357ac3659cfb2992235bf5a9827c47b3a09ac3",
+        "bytes":  1727
+    }
+]

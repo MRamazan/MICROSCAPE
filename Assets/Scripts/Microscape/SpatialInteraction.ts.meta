@@ -1,0 +1,50 @@
+- !<AssetImportMetadata/608072ee-55c9-4ebe-a24b-820427d28b68>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> ec52d67e-8bb6-4a12-a401-d62f8f7cd6e0
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> ec52d67e-8bb6-4a12-a401-d62f8f7cd6e0
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 282ae611-05fd-43ad-9f99-39bf57b8e90c
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/282ae611-05fd-43ad-9f99-39bf57b8e90c>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 0f0e42c2-9e69-4a85-ad43-ad4048946858
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    lineMaterial: false
+    workspace: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - workspace: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      lineMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input AssignableType_1 workspace
+    - // @input Asset.Material lineMaterial

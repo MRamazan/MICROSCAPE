@@ -1,0 +1,1077 @@
+- !<AssetImportMetadata/facf2cfb-806c-4207-8689-28a4e5cf3ca9>
+  ImportedAssetIds:
+    .hidden/Central vacuole: !<reference> 2f49e6c7-5223-49f5-9451-c6194ccaaf74
+    0778669d829bab2d: !<reference> f8e1ca15-5f8e-4413-9008-78671cd0a278
+    0d16e49d34b214aa: !<reference> 0e8f71ed-ef50-4717-bf82-46c61590e69e
+    1656d451baf78952: !<reference> c9a05e2b-66f3-499e-9a12-4a1648486ea2
+    1a3a5a912878cec1: !<reference> f3046887-e647-436d-8393-de609897198e
+    1be391b7ac0ceba7: !<reference> 38c63f08-d52d-4f6c-adeb-953977fae335
+    1f78cc7cb9a9e57c: !<reference> 05f7c864-485a-46b5-8fd6-52d8ea56eadb
+    21d1b620688fbf36: !<reference> 0def036f-a32f-4617-9280-5570bcfaaefb
+    26ba073d67b9d0dd: !<reference> a53a35e8-435f-4bbe-a857-0ed9fb04503c
+    337e152e4328105d: !<reference> 8c9d45f2-21f9-4874-8cdf-543c3327f9d2
+    347793af963c5356: !<reference> 9a188b43-a986-4ca8-854d-cb4d837c0e4c
+    3da58dff7411a9a0: !<reference> eb888281-195c-4638-8052-d7b6c207daa3
+    3de6223e544a1f16: !<reference> defc7b53-d39d-4335-862b-5f4d9dc800ab
+    422427cfc950e6c1: !<reference> 18c5a5bb-15cc-40e1-ae51-a2de60497412
+    469c610c556a8b09: !<reference> 7cea3e41-5e46-4367-a583-92d0bbd1600b
+    4a8304bf7ed05996: !<reference> 4015813b-3de5-4037-8ea1-b6b3280e7730
+    509e00cb5bcd83af: !<reference> 480117f4-c9ab-449d-b689-4d62ef8e8774
+    5c9e0d9186404e31: !<reference> 9d51d677-83e1-4b5b-bca2-418430252412
+    614f30c8a3230c8c: !<reference> 1ab09bad-eff1-4d3d-aede-22fd2712c77d
+    645fba653f815e2b: !<reference> a39be2c1-bc1c-4306-a09d-173a53cce96e
+    657c264db4d38ac9: !<reference> 8e864f7b-48d8-40b0-9e37-028dc777f54d
+    6610366fdf05c0b9: !<reference> d5b380f8-771c-4c62-9271-7bc1ba29856c
+    683a7a6188307b14: !<reference> 7c02e739-5703-43df-bb97-be51ed30ac2c
+    6a94095f0fb4fdee: !<reference> 8f9ff265-3819-4531-8e95-799a119927b5
+    6cd037fe561fa25a: !<reference> b2e66969-560b-442c-97f8-d9ece8a49ce5
+    6eb008816fd57fbd: !<reference> 15b25e6b-1afc-4fed-b73a-01bca248e65f
+    7263afeebb4c4a66: !<reference> a7ac55c1-bd27-4a2c-ac5d-a5c13872b314
+    798148d391c5780f: !<reference> 01a67a67-c191-4bbe-950c-28fb2d90291f
+    7a173ce1a2b06671: !<reference> ccd76337-010e-47f0-9262-810e28742966
+    8257a76553aa641d: !<reference> 8c10a819-55eb-45af-8b14-fe23996fa119
+    828be4e72cd3b9c6: !<reference> bf23a876-ec78-4bda-b1b0-36a2296eb66f
+    82cab2b8fecc6372: !<reference> b8507c72-fb0e-4a60-b74a-42d68aa9d9b3
+    88ab437fd121cc69: !<reference> 066065b3-df50-424a-80d0-c14c6fade308
+    94e6570612208fc8: !<reference> 39a5116f-78ac-482a-a188-c585a89b6961
+    9e5bd181ea5c4c54: !<reference> 242bcaae-7491-45f7-b9fe-9551950b32aa
+    Materials/Central vacuole: !<reference> 275f8d3f-c6e1-45cf-8a63-362860146b71
+    Materials/Central vacuole|Central vacuole|GraphPassInfo: !<reference> af05a4e0-93e0-41f1-82cb-61cbda403d4c
+    Materials/Chloroplast inner cut: !<reference> 4944a5b2-b5f6-4fd5-96de-9fac50db2baa
+    Materials/Chloroplast inner cut|Chloroplast inner cut|GraphPassInfo: !<reference> dc649393-284f-4eea-9924-1aa2c32e54de
+    Materials/Chloroplast outer envelope: !<reference> a10387e2-8780-45df-8917-8cd4d8f17ca6
+    Materials/Chloroplast outer envelope|Chloroplast outer envelope|GraphPassInfo: !<reference> ad0ef53a-459d-48c3-95c0-4c57c70b8671
+    Materials/Coral mitochondria: !<reference> e9c07bb2-db29-4429-87b5-7e8d38fa261d
+    Materials/Coral mitochondria|Coral mitochondria|GraphPassInfo: !<reference> 70881538-47e9-4fa8-a795-7266f22c6cb4
+    Materials/Deep violet nucleolus: !<reference> f7091544-5830-4719-9a49-f67a0fdd1998
+    Materials/Deep violet nucleolus|Deep violet nucleolus|GraphPassInfo: !<reference> aadf004e-12b8-41a0-9988-9c640b1215f4
+    Materials/Fresh wall cut: !<reference> 81de9c05-c423-46c5-a566-58698322355a
+    Materials/Fresh wall cut|Fresh wall cut|GraphPassInfo: !<reference> d09dff93-14e0-4385-a2c8-2ad8dca4c6d5
+    Materials/Olive plasma membrane: !<reference> f98345ab-b423-43a2-aae1-8af13daa3d0b
+    Materials/Olive plasma membrane|Olive plasma membrane|GraphPassInfo: !<reference> c39f4591-a35f-4589-a0ea-cb02ee1f2727
+    Materials/Pale ribosomes: !<reference> dd7798f9-6591-4200-85a3-da8c96b28553
+    Materials/Pale ribosomes|Pale ribosomes|GraphPassInfo: !<reference> 67aa1a00-8213-408d-8fcd-9377d0725e01
+    Materials/Peach cristae: !<reference> bac3bc26-bfcc-4371-b8fa-34ec8984d0d6
+    Materials/Peach cristae|Peach cristae|GraphPassInfo: !<reference> 762219bd-69b4-4f68-a2e6-12af69b09d1d
+    Materials/Purple endoplasmic reticulum: !<reference> 224894f8-9a78-466c-867c-acb261093fa0
+    Materials/Purple endoplasmic reticulum|Purple endoplasmic reticulum|GraphPassInfo: !<reference> cb85a013-fcd9-47cd-b9b9-885cc22f80ac
+    Materials/Rose Golgi apparatus: !<reference> f81b2a41-0bb6-4537-a74e-6b7e47da451a
+    Materials/Rose Golgi apparatus|Rose Golgi apparatus|GraphPassInfo: !<reference> 422f9e17-d66a-4a7e-b785-ee8fb8348e72
+    Materials/Sage cell wall: !<reference> 5940c18b-29e7-4492-bb76-d83e19142ed9
+    Materials/Sage cell wall|Sage cell wall|GraphPassInfo: !<reference> 5e611a8f-0a45-4892-a6d5-63b338d31a31
+    Materials/Thylakoid stacks: !<reference> 590d4f1b-dad1-4b94-bcad-964a91fce812
+    Materials/Thylakoid stacks|Thylakoid stacks|GraphPassInfo: !<reference> 88668f04-366f-4114-b40a-40b0c5541f43
+    Materials/Violet nucleus: !<reference> beb98f91-2e39-4659-bd07-3217455ccf60
+    Materials/Violet nucleus|Violet nucleus|GraphPassInfo: !<reference> 91502ace-f3fb-4ac4-8e3f-e1c5f6b5bd02
+    Materials/Warm green cytoplasm: !<reference> 85a77db6-6270-4a24-b67a-a4209adddecd
+    Materials/Warm green cytoplasm|Warm green cytoplasm|GraphPassInfo: !<reference> b96bffe0-e1d6-4955-a7d9-c546ecddfb3d
+    Meshes/plant_chloroplast_01: !<reference> 5472efb6-6fb1-4855-a386-06f162ccddf3
+    Meshes/plant_chloroplast_011: !<reference> 5d032901-407a-4121-b859-b6d5a94c9340
+    Meshes/plant_chloroplast_012: !<reference> 7459cc2a-ea8c-4f64-bd3f-c5e61a5da4ad
+    Meshes/plant_chloroplast_02: !<reference> 01de316b-be06-41f8-b0c7-d30e15fffa08
+    Meshes/plant_chloroplast_021: !<reference> f3b4e1e6-98dd-4863-b943-6bf7f2751372
+    Meshes/plant_chloroplast_022: !<reference> a6c369b9-1712-4e9e-8235-14329f18964d
+    Meshes/plant_chloroplast_03: !<reference> 2bd5c964-d560-4084-8083-9ee498b42aa3
+    Meshes/plant_chloroplast_031: !<reference> 840fc390-c4bd-43a7-ab72-43abe924a5ab
+    Meshes/plant_chloroplast_032: !<reference> b89b3da8-aa0b-4a94-ad19-84ab07da92bd
+    Meshes/plant_chloroplast_04: !<reference> 5c564c45-f41d-4491-9de9-d2ad8d7a490b
+    Meshes/plant_chloroplast_041: !<reference> 02bfb9cb-2543-498a-9df8-46f36482a810
+    Meshes/plant_chloroplast_042: !<reference> b8be83db-0251-478c-9df2-741a3069cd2a
+    Meshes/plant_chloroplast_05: !<reference> e8c903f8-481b-4cda-be70-b2e3b00a8276
+    Meshes/plant_chloroplast_051: !<reference> 1b1fc9e5-1ec5-4079-b493-e5c1ee99bc8f
+    Meshes/plant_chloroplast_052: !<reference> bea865e6-7e95-4a04-9331-9d0dc3237aef
+    Meshes/plant_cytoplasm: !<reference> 2a75ba54-12e5-4182-ac01-bbf1172f55dc
+    Meshes/plant_er: !<reference> 1bb9ae5e-26c5-4a04-887f-1f09a601fd75
+    Meshes/plant_golgi: !<reference> b058c7b4-340f-4136-9d2d-2454e304467d
+    Meshes/plant_membrane: !<reference> d52b1498-746a-4105-8d04-9d0288dc0c7c
+    Meshes/plant_mitochondrion_01: !<reference> 06714ad0-1a71-4584-87ba-5741b21b4504
+    Meshes/plant_mitochondrion_011: !<reference> ab3cb8be-89d9-4654-b22c-45ce8d9ec6b8
+    Meshes/plant_mitochondrion_02: !<reference> f77d2129-138b-4b97-82a5-dc75b7fc6f6a
+    Meshes/plant_mitochondrion_021: !<reference> e0b24870-37f3-4558-a110-6cf20d40eba6
+    Meshes/plant_nucleolus: !<reference> bd7e2ae9-7390-4f65-9ed0-c2322f89010f
+    Meshes/plant_nucleus: !<reference> e053cfc8-0207-4cf5-aa8e-a893353ba94f
+    Meshes/plant_nucleus1: !<reference> 3170d580-98e7-4725-8531-0b9df29935fb
+    Meshes/plant_ribosomes: !<reference> 35591279-e601-4240-a887-9ee431380125
+    Meshes/plant_vacuole: !<reference> 934054ab-e167-4b6b-9e9c-b7c94baf2d40
+    Meshes/plant_wall: !<reference> afe98f1f-aff1-47b6-a4e5-9b3f64fecdc3
+    Meshes/plant_wall1: !<reference> 69518549-29b3-4043-8579-d4210fe4e77d
+    Scene: !<reference> b1e57df0-8ab8-4298-ac84-e7f6438ac676
+    a0ca9e95b7ca915e: !<reference> 19522cf9-a41c-4a5e-9f0a-2a5c638feefb
+    a6ebbb8214bb09bc: !<reference> b99e2e43-31f9-40a9-b95e-965b7ec3dab3
+    a87ff74021e45f30: !<reference> 3f101d9d-1c55-47b7-831e-0a96d547f66b
+    af1920e6f597dfec: !<reference> 494f7b51-eee7-4eb2-b3ef-97ce18f889be
+    bbe31f395a90bad2: !<reference> 980cf793-1b0e-4223-9231-daa11df423f8
+    be80e7c411b52bf8: !<reference> 3cba258a-0d1f-4225-9154-17660ffdd7ee
+    beef839712c210d0: !<reference> b8dcfa34-033a-468c-84b2-31e86d7812ad
+    c041af8a2af0626c: !<reference> e3ceb3c5-4aa7-4fd8-a191-db73f95ea571
+    d8f789d59222770b: !<reference> d5dfbaf5-657a-424a-b22a-092c09985dd5
+    e0861a284711c859: !<reference> d2a07b93-2798-4330-927a-470907fa9ff0
+    e0e1d9972f3505bc: !<reference> b7521962-2b08-4157-a7b7-de1a53a4dbbb
+    e34b2396e1a9ac15: !<reference> 8844c822-772d-4b47-b51b-bfed32b75093
+    e6a57925da8af6ad: !<reference> a78beb59-4561-41fd-ae2e-ac9f182ed951
+    e93ac249b3eb31aa: !<reference> b92933d7-a936-40e0-b478-590794246969
+    f34f32875ad1ac6a: !<reference> d42e36e2-7bcb-42db-a0f6-1a123ebc11ae
+    fe0c1e542c3de3b3: !<reference> ed7e9937-afb9-4f68-b5ce-434d1ced0dbe
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> b1e57df0-8ab8-4298-ac84-e7f6438ac676
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> c209b603-8ee9-4c63-bb90-52a3050f3a8e
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<RenderMeshVisual/01a67a67-c191-4bbe-6af3-d704d26fd6e0>
+  PrefabRemaps:
+    []
+  Name: plant_chloroplast_05
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 4944a5b2-b5f6-4fd5-96de-9fac50db2baa
+  Mesh: !<reference> 1b1fc9e5-1ec5-4079-b493-e5c1ee99bc8f
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/05f7c864-485a-46b5-7029-ad2715a91524>
+  PrefabRemaps:
+    []
+  Name: plant_chloroplast_04
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 590d4f1b-dad1-4b94-bcad-964a91fce812
+  Mesh: !<reference> b8be83db-0251-478c-9df2-741a3069cd2a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/066065b3-df50-424a-7f2f-3eb390521cf7>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 8e864f7b-48d8-40b0-61c8-fd7238880ab2
+  Components:
+    []
+- !<RenderMeshVisual/0def036f-a32f-4617-6d7f-aa8f43055104>
+  PrefabRemaps:
+    []
+  Name: plant_chloroplast_03
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 590d4f1b-dad1-4b94-bcad-964a91fce812
+  Mesh: !<reference> b89b3da8-aa0b-4a94-ad19-84ab07da92bd
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/0e8f71ed-ef50-4717-407d-b939ea6f1961>
+  PrefabRemaps:
+    []
+  Name: plant_golgi
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> f81b2a41-0bb6-4537-a74e-6b7e47da451a
+  Mesh: !<reference> b058c7b4-340f-4136-9d2d-2454e304467d
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/15b25e6b-1afc-4fed-48c5-fe435db719a0>
+  PrefabRemaps:
+    []
+  Name: plant_wall
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 81de9c05-c423-46c5-a566-58698322355a
+  Mesh: !<reference> 69518549-29b3-4043-8579-d4210fe4e77d
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/18c5a5bb-15cc-40e1-51ae-5d219fb68bed>
+  PrefabRemaps:
+    []
+  Name: plant_chloroplast_04
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> a10387e2-8780-45df-8917-8cd4d8f17ca6
+  Mesh: !<reference> 5c564c45-f41d-4491-9de9-d2ad8d7a490b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/19522cf9-a41c-4a5e-60f5-d5a39c701104>
+  PrefabRemaps:
+    []
+  Name: plant_mitochondrion_01
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> bac3bc26-bfcc-4371-b8fa-34ec8984d0d6
+  Mesh: !<reference> ab3cb8be-89d9-4654-b22c-45ce8d9ec6b8
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/1ab09bad-eff1-4d3d-5121-dd02d8ed3882>
+  PrefabRemaps:
+    []
+  Name: plant_chloroplast_01
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -2.146876, y: 0.101148, z: -0.645391}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 8c10a819-55eb-45af-74eb-01dc66905ee6
+    - !<own> d42e36e2-7bcb-42db-5f09-e5edc143ee51
+    - !<own> 39a5116f-78ac-482a-5e77-3a7a5764969e
+- !<SceneObject/242bcaae-7491-45f7-4601-6aae6af4cd55>
+  PrefabRemaps:
+    []
+  Name: plant_golgi
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -1.103075, y: 0.224912, z: -1.496409}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 0e8f71ed-ef50-4717-407d-b939ea6f1961
+- !<SceneObject/38c63f08-d52d-4f6c-5214-6ac688051cca>
+  PrefabRemaps:
+    []
+  Name: plant_chloroplast_05
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.665269, y: 0.101148, z: 1.854187}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> ccd76337-010e-47f0-6d9d-7ef1d78bd699
+    - !<own> 01a67a67-c191-4bbe-6af3-d704d26fd6e0
+    - !<own> f8e1ca15-5f8e-4413-6ff7-8798e32f5d87
+- !<RenderMeshVisual/39a5116f-78ac-482a-5e77-3a7a5764969e>
+  PrefabRemaps:
+    []
+  Name: plant_chloroplast_01
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 590d4f1b-dad1-4b94-bcad-964a91fce812
+  Mesh: !<reference> 7459cc2a-ea8c-4f64-bd3f-c5e61a5da4ad
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/3cba258a-0d1f-4225-6eab-e899f0022811>
+  PrefabRemaps:
+    []
+  Name: plant_vacuole
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 275f8d3f-c6e1-45cf-8a63-362860146b71
+  Mesh: !<reference> 934054ab-e167-4b6b-9e9c-b7c94baf2d40
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/3f101d9d-1c55-47b7-7ce1-f5692ab80994>
+  PrefabRemaps:
+    []
+  Name: plant_er
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.550129, y: 0.292316, z: -1.730164}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> bf23a876-ec78-4bda-4e4f-c95dd6914990
+  Components:
+    - !<own> 980cf793-1b0e-4223-6dce-255ee20bdc07
+- !<RenderMeshVisual/4015813b-3de5-4037-715e-494cd7f188cf>
+  PrefabRemaps:
+    []
+  Name: plant_chloroplast_04
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 4944a5b2-b5f6-4fd5-96de-9fac50db2baa
+  Mesh: !<reference> 02bfb9cb-2543-498a-9df8-46f36482a810
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/480117f4-c9ab-449d-4976-b29d1071788b>
+  PrefabRemaps:
+    []
+  Name: plant_chloroplast_02
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 4944a5b2-b5f6-4fd5-96de-9fac50db2baa
+  Mesh: !<reference> f3b4e1e6-98dd-4863-b943-6bf7f2751372
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/494f7b51-eee7-4eb2-4c10-6831e7077641>
+  PrefabRemaps:
+    []
+  Name: plant_nucleolus
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000018, y: 0.012453, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b2e66969-560b-442c-6807-2613175b631a
+- !<SceneObject/7c02e739-5703-43df-4468-41ae12cf53d3>
+  PrefabRemaps:
+    []
+  Name: plant_chloroplast_03
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 2.047710, y: 0.101148, z: 0.945971}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> a39be2c1-bc1c-4306-5f62-e8c5ac331691
+    - !<own> defc7b53-d39d-4335-79d4-a0b26237ff54
+    - !<own> 0def036f-a32f-4617-6d7f-aa8f43055104
+- !<SceneObject/7cea3e41-5e46-4367-5a7c-6d2f442e9ff4>
+  PrefabRemaps:
+    []
+  Name: plant_nucleus
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.549982, y: 0.597547, z: -1.460000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 494f7b51-eee7-4eb2-4c10-6831e7077641
+  Components:
+    - !<own> a78beb59-4561-41fd-51d1-5360e7d126ae
+    - !<own> c9a05e2b-66f3-499e-65ed-b5e9b7b7915d
+- !<SceneObject/8844c822-772d-4b47-4ae4-4012cd48af6c>
+  PrefabRemaps:
+    []
+  Name: plant_membrane
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: -0.236048, z: -0.000004}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b92933d7-a936-40e0-4b87-a6f86bdb9696
+- !<RenderMeshVisual/8c10a819-55eb-45af-74eb-01dc66905ee6>
+  PrefabRemaps:
+    []
+  Name: plant_chloroplast_01
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> a10387e2-8780-45df-8917-8cd4d8f17ca6
+  Mesh: !<reference> 5472efb6-6fb1-4855-a386-06f162ccddf3
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/8c9d45f2-21f9-4874-7320-abc3ccd8062d>
+  PrefabRemaps:
+    []
+  Name: plant_cytoplasm
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 85a77db6-6270-4a24-b67a-a4209adddecd
+  Mesh: !<reference> 2a75ba54-12e5-4182-ac01-bbf1172f55dc
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/8e864f7b-48d8-40b0-61c8-fd7238880ab2>
+  PrefabRemaps:
+    []
+  Name: Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d5b380f8-771c-4c62-6d8e-843e45d67a93
+  Components:
+    []
+- !<SceneObject/8f9ff265-3819-4531-716a-8665ee66d84a>
+  PrefabRemaps:
+    []
+  Name: plant_mitochondrion_02
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -1.980000, y: 0.107515, z: -1.710000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b8507c72-fb0e-4a60-48b5-bd297556264c
+    - !<own> f3046887-e647-436d-7c6c-219f6768e671
+- !<RenderMeshVisual/980cf793-1b0e-4223-6dce-255ee20bdc07>
+  PrefabRemaps:
+    []
+  Name: plant_er
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 224894f8-9a78-466c-867c-acb261093fa0
+  Mesh: !<reference> 1bb9ae5e-26c5-4a04-887f-1f09a601fd75
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/9a188b43-a986-4ca8-7ab2-34b27c83f1b3>
+  PrefabRemaps:
+    []
+  Name: plant_chloroplast_02
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 590d4f1b-dad1-4b94-bcad-964a91fce812
+  Mesh: !<reference> a6c369b9-1712-4e9e-8235-14329f18964d
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/9d51d677-83e1-4b5b-435d-be7bcfdadbed>
+  PrefabRemaps:
+    []
+  Name: plant_chloroplast_04
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 2.024481, y: 0.101148, z: -0.770971}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 18c5a5bb-15cc-40e1-51ae-5d219fb68bed
+    - !<own> 4015813b-3de5-4037-715e-494cd7f188cf
+    - !<own> 05f7c864-485a-46b5-7029-ad2715a91524
+- !<RenderMeshVisual/a39be2c1-bc1c-4306-5f62-e8c5ac331691>
+  PrefabRemaps:
+    []
+  Name: plant_chloroplast_03
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> a10387e2-8780-45df-8917-8cd4d8f17ca6
+  Mesh: !<reference> 2bd5c964-d560-4084-8083-9ee498b42aa3
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/a53a35e8-435f-4bbe-57a8-f12604fbafc3>
+  PrefabRemaps:
+    []
+  Name: plant-cell
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 066065b3-df50-424a-7f2f-3eb390521cf7
+  Components:
+    []
+- !<RenderMeshVisual/a78beb59-4561-41fd-51d1-5360e7d126ae>
+  PrefabRemaps:
+    []
+  Name: plant_nucleus
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> beb98f91-2e39-4659-bd07-3217455ccf60
+  Mesh: !<reference> e053cfc8-0207-4cf5-aa8e-a893353ba94f
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/a7ac55c1-bd27-4a2c-53a2-5a3ec78d4ceb>
+  PrefabRemaps:
+    []
+  Name: plant_ribosomes
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> dd7798f9-6591-4200-85a3-da8c96b28553
+  Mesh: !<reference> 35591279-e601-4240-a887-9ee431380125
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/b2e66969-560b-442c-6807-2613175b631a>
+  PrefabRemaps:
+    []
+  Name: plant_nucleolus
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> f7091544-5830-4719-9a49-f67a0fdd1998
+  Mesh: !<reference> bd7e2ae9-7390-4f65-9ed0-c2322f89010f
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/b7521962-2b08-4157-5848-21e5ac5b2444>
+  PrefabRemaps:
+    []
+  Name: plant_wall
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 5940c18b-29e7-4492-bb76-d83e19142ed9
+  Mesh: !<reference> afe98f1f-aff1-47b6-a4e5-9b3f64fecdc3
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/b8507c72-fb0e-4a60-48b5-bd297556264c>
+  PrefabRemaps:
+    []
+  Name: plant_mitochondrion_02
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> e9c07bb2-db29-4429-87b5-7e8d38fa261d
+  Mesh: !<reference> f77d2129-138b-4b97-82a5-dc75b7fc6f6a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/b8dcfa34-033a-468c-7b4d-ce179287ed52>
+  PrefabRemaps:
+    []
+  Name: plant_chloroplast_02
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -2.028840, y: 0.101148, z: 1.287200}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> ed7e9937-afb9-4f68-4a31-bcb2e312f241
+    - !<own> 480117f4-c9ab-449d-4976-b29d1071788b
+    - !<own> 9a188b43-a986-4ca8-7ab2-34b27c83f1b3
+- !<RenderMeshVisual/b92933d7-a936-40e0-4b87-a6f86bdb9696>
+  PrefabRemaps:
+    []
+  Name: plant_membrane
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> f98345ab-b423-43a2-aae1-8af13daa3d0b
+  Mesh: !<reference> d52b1498-746a-4105-8d04-9d0288dc0c7c
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/b99e2e43-31f9-40a9-46a1-69a4813c254c>
+  PrefabRemaps:
+    []
+  Name: plant_wall
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: -0.212121, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b7521962-2b08-4157-5848-21e5ac5b2444
+    - !<own> 15b25e6b-1afc-4fed-48c5-fe435db719a0
+- !<SceneObject/bf23a876-ec78-4bda-4e4f-c95dd6914990>
+  PrefabRemaps:
+    []
+  Name: plant_ribosomes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.628032, y: -0.127519, z: 1.625772}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> a7ac55c1-bd27-4a2c-53a2-5a3ec78d4ceb
+- !<ObjectPrefabAssetData/c209b603-8ee9-4c63-bb90-52a3050f3a8e>
+  Prototype: !<ObjectOwner/e2540039-80b8-4c19-81e0-614270704977>
+    PackagePath: ""
+    objects:
+      - !<own> a53a35e8-435f-4bbe-57a8-f12604fbafc3
+- !<RenderMeshVisual/c9a05e2b-66f3-499e-65ed-b5e9b7b7915d>
+  PrefabRemaps:
+    []
+  Name: plant_nucleus
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> f7091544-5830-4719-9a49-f67a0fdd1998
+  Mesh: !<reference> 3170d580-98e7-4725-8531-0b9df29935fb
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/ccd76337-010e-47f0-6d9d-7ef1d78bd699>
+  PrefabRemaps:
+    []
+  Name: plant_chloroplast_05
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> a10387e2-8780-45df-8917-8cd4d8f17ca6
+  Mesh: !<reference> e8c903f8-481b-4cda-be70-b2e3b00a8276
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/d2a07b93-2798-4330-6d85-b8f6f805600f>
+  PrefabRemaps:
+    []
+  Name: plant_vacuole
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.120000, y: -0.120000, z: 0.280000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 3cba258a-0d1f-4225-6eab-e899f0022811
+- !<RenderMeshVisual/d42e36e2-7bcb-42db-5f09-e5edc143ee51>
+  PrefabRemaps:
+    []
+  Name: plant_chloroplast_01
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 4944a5b2-b5f6-4fd5-96de-9fac50db2baa
+  Mesh: !<reference> 5d032901-407a-4121-b859-b6d5a94c9340
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/d5b380f8-771c-4c62-6d8e-843e45d67a93>
+  PrefabRemaps:
+    []
+  Name: plant_cell
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 1ab09bad-eff1-4d3d-5121-dd02d8ed3882
+    - !<own> b8dcfa34-033a-468c-7b4d-ce179287ed52
+    - !<own> 7c02e739-5703-43df-4468-41ae12cf53d3
+    - !<own> 9d51d677-83e1-4b5b-435d-be7bcfdadbed
+    - !<own> 38c63f08-d52d-4f6c-5214-6ac688051cca
+    - !<own> e3ceb3c5-4aa7-4fd8-5e6e-248c06a15a8e
+    - !<own> 3f101d9d-1c55-47b7-7ce1-f5692ab80994
+    - !<own> 242bcaae-7491-45f7-4601-6aae6af4cd55
+    - !<own> 8844c822-772d-4b47-4ae4-4012cd48af6c
+    - !<own> d5dfbaf5-657a-424a-4dd5-f6d3f667a22a
+    - !<own> 8f9ff265-3819-4531-716a-8665ee66d84a
+    - !<own> 7cea3e41-5e46-4367-5a7c-6d2f442e9ff4
+    - !<own> d2a07b93-2798-4330-6d85-b8f6f805600f
+    - !<own> b99e2e43-31f9-40a9-46a1-69a4813c254c
+  Components:
+    []
+- !<SceneObject/d5dfbaf5-657a-424a-4dd5-f6d3f667a22a>
+  PrefabRemaps:
+    []
+  Name: plant_mitochondrion_01
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.200000, y: 0.107515, z: 1.950000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> eb888281-195c-4638-7fad-28493df8255c
+    - !<own> 19522cf9-a41c-4a5e-60f5-d5a39c701104
+- !<RenderMeshVisual/defc7b53-d39d-4335-79d4-a0b26237ff54>
+  PrefabRemaps:
+    []
+  Name: plant_chloroplast_03
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 4944a5b2-b5f6-4fd5-96de-9fac50db2baa
+  Mesh: !<reference> 840fc390-c4bd-43a7-ab72-43abe924a5ab
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/e3ceb3c5-4aa7-4fd8-5e6e-248c06a15a8e>
+  PrefabRemaps:
+    []
+  Name: plant_cytoplasm
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: -0.615000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 8c9d45f2-21f9-4874-7320-abc3ccd8062d
+- !<RenderMeshVisual/eb888281-195c-4638-7fad-28493df8255c>
+  PrefabRemaps:
+    []
+  Name: plant_mitochondrion_01
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> e9c07bb2-db29-4429-87b5-7e8d38fa261d
+  Mesh: !<reference> 06714ad0-1a71-4584-87ba-5741b21b4504
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/ed7e9937-afb9-4f68-4a31-bcb2e312f241>
+  PrefabRemaps:
+    []
+  Name: plant_chloroplast_02
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> a10387e2-8780-45df-8917-8cd4d8f17ca6
+  Mesh: !<reference> 01de316b-be06-41f8-b0c7-d30e15fffa08
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/f3046887-e647-436d-7c6c-219f6768e671>
+  PrefabRemaps:
+    []
+  Name: plant_mitochondrion_02
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> bac3bc26-bfcc-4371-b8fa-34ec8984d0d6
+  Mesh: !<reference> e0b24870-37f3-4558-a110-6cf20d40eba6
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/f8e1ca15-5f8e-4413-6ff7-8798e32f5d87>
+  PrefabRemaps:
+    []
+  Name: plant_chloroplast_05
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 590d4f1b-dad1-4b94-bcad-964a91fce812
+  Mesh: !<reference> bea865e6-7e95-4a04-9331-9d0dc3237aef
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}

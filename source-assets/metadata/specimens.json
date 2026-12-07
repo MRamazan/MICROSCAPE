@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "specimens": [
+    {
+      "id": "animal-cell",
+      "english_name": "Animal cell",
+      "description": "An illustrated cutaway of a nucleated animal cell.",
+      "scope": "The teaching cutaway exaggerates sizes and colors. Lysosomes and peroxisomes are omitted.",
+      "scene_root": {
+        "name": "animal_cell",
+        "gltf_node_index": 15
+      },
+      "assets": {
+        "blender": "models/animal-cell.blend",
+        "hero_glb": "models/animal-cell.glb",
+        "gallery_preview_glb": "models/animal-cell-preview.glb"
+      },
+      "asset_stats": {
+        "hero_glb": {
+          "bytes": 1424936,
+          "triangles": 79942,
+          "accessor_vertices": 41300,
+          "mesh_nodes": 15,
+          "nodes": 16,
+          "material_primitives": 21,
+          "materials": 12,
+          "extensions_used": [],
+          "textures": 0
+        },
+        "preview_glb": {
+          "bytes": 500580,
+          "triangles": 27150,
+          "accessor_vertices": 14390,
+          "mesh_nodes": 15,
+          "nodes": 16,
+          "material_primitives": 21,
+          "materials": 12,
+          "extensions_used": [],
+          "textures": 0
+        }
+      },
+      "coordinates": {
+        "blender": "Right-handed Z-up, instructional source units",
+        "gltf": "Right-handed Y-up. Blender (x,y,z) maps to glTF (x,z,-y). The source uses illustrative units at 1:1 numerical export.",
+        "blender_to_gltf_reference": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#coordinate-system-and-units",
+        "extent_blender_xyz": [
+          6.79732608795166,
+          5.833530426025391,
+          2.1548136472702026
+        ],
+        "extent_gltf_xyz": [
+          6.79732608795166,
+          2.1548136472702026,
+          5.833530426025391
+        ],
+        "bounds_blender": {
+          "min": [
+            -3.39866304397583,
+            -2.797450542449951,
+            -1.1498136520385742
+          ],
+          "max": [
+            3.39866304397583,
+            3.0360798835754395,
+            1.0049999952316284
+          ]
+        },
+        "recommended_display": {
+          "width_meters": 0.32,
+          "root_uniform_scale": 0.04707733539033882,
+          "display_size_meters_blender_xyz": [
+            0.32,
+            0.2746270683757434,
+            0.10144288477621857
+          ],
+          "instructions": "Apply scale once at the specimen root. Keep authored child transforms. With meter-to-centimeter import, the same unitless factor gives a width of 32 cm. Verify scale after importing."
+        }
+      },
+      "source_files": [
+        "animal-cell.blend",
+        "build_animal_detailed.py",
+        "asset-audit/organelle_manifest.json",
+        "LICENSE"
+      ],
+      "instance_ids": [
+        "membrane",
+        "cytoplasm",
+        "nucleus",
+        "nucleolus",
+        "er",
+        "golgi",
+        "fibers",
+        "vesicles",
+        "centrioles",
+        "ribosomes_free",
+        "ribosomes_er",
+        "mitochondrion_01",
+        "mitochondrion_02",
+        "mitochondrion_03",
+        "mitochondrion_04"
+      ]
+    }
+  ]
+}

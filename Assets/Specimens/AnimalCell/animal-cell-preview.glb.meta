@@ -1,0 +1,848 @@
+- !<AssetImportMetadata/7c124006-6fce-42c6-bd71-319393d6afeb>
+  ImportedAssetIds:
+    .hidden/Blue cytoplasm: !<reference> 73033c86-01b9-47f7-98a1-3613809422f8
+    11ceaf31abdd71ce: !<reference> d0f6726a-9c50-4c03-ae7f-03caa5ae066a
+    176c919eff92232e: !<reference> 075d85a0-ddc4-4ec4-b3d2-139ab80b19e6
+    193cf06b0efa3939: !<reference> 46eefd0f-8e81-4251-9757-778e708c61f3
+    1d2756457f804526: !<reference> d9aa8b17-a11b-4d95-b3a0-5c4fbce12937
+    1dea7b5728570201: !<reference> 3d7ea56a-7d9c-4117-b413-84ef4e640158
+    2515efb7236fa1cf: !<reference> d9ca21c4-7cef-4de3-9a0b-31668e4f5dae
+    26ba073d67b9d0dd: !<reference> 1a3c46eb-4455-4eae-a8ea-f5a359408205
+    2a84263ade7f16e8: !<reference> d452afd3-f87e-456d-a102-42921c4f48ff
+    35b59c2e97b2fbd7: !<reference> e216f979-9bd8-4fe0-9fcf-ad06a5709e72
+    378cbd5cc5382987: !<reference> c14a3cdf-9414-4940-90b7-d39828e2f08b
+    3c441b485971c1ce: !<reference> 94fb40e0-ad8c-4e2c-9c57-428fceafce9a
+    4538c21e7f8da74f: !<reference> ab34f0ad-7993-42be-aba0-21f3de15c46e
+    49fc6e7b7b481678: !<reference> 689923ce-eacb-459c-8498-d7b93e21e9cf
+    4cebc72a12ff197b: !<reference> f9adc635-8c52-40a4-a4ff-b9b0a3c26cce
+    51d363cb9f5bd0d0: !<reference> 9f3b453e-8014-481f-acca-9d90ce4b3e42
+    55441985ba74bf6b: !<reference> b1f9a4a1-ea2f-411b-a4c4-8431f97879b8
+    5956c40e67469875: !<reference> 16776dc7-a2bc-4c50-b717-3c5618fa5471
+    5ca6f1da97432bb8: !<reference> 42434918-3cdf-4be7-8c31-abab45692de4
+    67d1e1353a59b06c: !<reference> a3d89b73-bcd0-4798-a269-b087db564b67
+    6b9de520eae293eb: !<reference> 654e237d-91a7-4d6c-b0d4-27439e88c19d
+    76a86d32ca0bee0b: !<reference> f3cdc47f-70e3-4922-9934-b49dced2e812
+    7b49bf652b010847: !<reference> d6a6b914-d271-491e-b7a1-a753771b37f7
+    7b761c85edf3ca94: !<reference> be8700fd-7430-445b-ade9-eac06de89243
+    8422233794359bc8: !<reference> 08dd97c6-28bf-4428-906b-38fc7c2d8023
+    869f2344aa8c78f6: !<reference> df42257f-8dec-4c52-9aa4-9b48622d9dfd
+    88ab437fd121cc69: !<reference> 70d78994-8e80-412a-8707-cd62bac61bc5
+    95e12aa13cad5105: !<reference> 6584a4ad-0524-45a7-91a7-58f954709f6f
+    Materials/Blue cytoplasm: !<reference> 67579805-cc32-453f-b9e2-8d653677e917
+    Materials/Blue cytoplasm|Blue cytoplasm|GraphPassInfo: !<reference> 9130615a-0ca7-4bb0-817a-1cfb4f5a5818
+    Materials/Coral mitochondria: !<reference> ed170790-acb0-4b93-969d-c3a97cd8dd18
+    Materials/Coral mitochondria|Coral mitochondria|GraphPassInfo: !<reference> 3013b70f-0d1b-4954-a846-e91a3e9285d4
+    Materials/Deep violet nucleolus: !<reference> 7c77b065-8672-480f-8df7-070274bf766b
+    Materials/Deep violet nucleolus|Deep violet nucleolus|GraphPassInfo: !<reference> 9357d3aa-6a7c-4191-9245-0a3ceaf10422
+    Materials/Golden vesicles: !<reference> 21a1f4be-5244-4cb1-8f0a-2e4299631c2a
+    Materials/Golden vesicles|Golden vesicles|GraphPassInfo: !<reference> 71afea4a-88c0-4528-9a99-d69e30a0ba68
+    Materials/Lavender membrane: !<reference> 702daae3-5894-46cb-87c1-14b8e62cc221
+    Materials/Lavender membrane|Lavender membrane|GraphPassInfo: !<reference> e56adf7e-eff5-46db-b8b9-a4665f8ef616
+    Materials/Ochre centrioles: !<reference> e899e05b-9b2e-4e69-b2ed-b1708130600f
+    Materials/Ochre centrioles|Ochre centrioles|GraphPassInfo: !<reference> 1bf31421-c74a-40ad-afee-d6b1e518f9d8
+    Materials/Pale ribosomes: !<reference> 9fa253c7-6c62-405a-b5e0-9278d753b634
+    Materials/Pale ribosomes|Pale ribosomes|GraphPassInfo: !<reference> f446127e-1bb6-48c1-946d-02af11083b9a
+    Materials/Peach cristae: !<reference> d551a98e-6e42-46b5-aeea-7f5762eb8c90
+    Materials/Peach cristae|Peach cristae|GraphPassInfo: !<reference> 3a2da307-6411-486c-8978-425509d97909
+    Materials/Powder blue cytoskeleton: !<reference> aa2c8672-2f60-49b3-b7ac-4a6f4cff280c
+    Materials/Powder blue cytoskeleton|Powder blue cytoskeleton|GraphPassInfo: !<reference> 968630bf-b3df-476b-a355-91c2a79e8f76
+    Materials/Purple endoplasmic reticulum: !<reference> 85a88de8-e888-4d5a-86e5-cf74cb4a9ca0
+    Materials/Purple endoplasmic reticulum|Purple endoplasmic reticulum|GraphPassInfo: !<reference> 91517af2-32a5-4439-a974-ad1e8cbd8144
+    Materials/Rose Golgi apparatus: !<reference> 8275354a-2fb5-43e7-933e-6e088db4d2ba
+    Materials/Rose Golgi apparatus|Rose Golgi apparatus|GraphPassInfo: !<reference> b0989a3a-b27f-4654-bce2-10a8943b2121
+    Materials/Violet nucleus: !<reference> 8dca22fa-59fa-4482-9c96-64b3408f400c
+    Materials/Violet nucleus|Violet nucleus|GraphPassInfo: !<reference> 9d67112c-868b-4b0f-8dda-47692bd77d60
+    Meshes/centrioles_mesh: !<reference> d62903a9-a8b4-43c5-97fa-c429b40bd1ed
+    Meshes/cytoplasm_mesh: !<reference> f4d02ed8-2fa6-43aa-87f9-7468a2dba799
+    Meshes/er_mesh: !<reference> 2cf5ee13-09f3-4c9c-af3e-e71b63ebe4b1
+    Meshes/er_mesh1: !<reference> adecaf94-b29a-49a2-b556-77931fff9548
+    Meshes/fibers_mesh: !<reference> 9feea288-c79c-493c-be2e-e4614a09d7db
+    Meshes/golgi_mesh: !<reference> acc64d21-0e7f-4417-afa8-12dda0d6eca9
+    Meshes/membrane_mesh: !<reference> b52f5452-e5f5-4936-a568-cbd5ccb46a3e
+    Meshes/mitochondrion_01_mesh: !<reference> 83de418c-bf62-4aa4-9501-1e7f1aa2d33b
+    Meshes/mitochondrion_01_mesh1: !<reference> fc489adc-b9bd-49eb-8e40-1521b11466ab
+    Meshes/mitochondrion_02_mesh: !<reference> 70a974c9-fc43-4309-beec-bab6506a0c55
+    Meshes/mitochondrion_02_mesh1: !<reference> fed30ed2-29c8-4d81-b291-129f9e1bb4b4
+    Meshes/mitochondrion_03_mesh: !<reference> bfb5d12b-43a3-454f-8c2b-f135e45370e0
+    Meshes/mitochondrion_03_mesh1: !<reference> b8d20931-c805-4b51-9e3b-bfde8aad8656
+    Meshes/mitochondrion_04_mesh: !<reference> 83c52258-8d70-4ef1-8719-8993d92fb61f
+    Meshes/mitochondrion_04_mesh1: !<reference> b6b1649c-63b8-4865-aa04-601e78dcd360
+    Meshes/nucleolus_mesh: !<reference> 947cb36f-729f-484f-b60a-23a8d36bad13
+    Meshes/nucleus_mesh: !<reference> 53bb0dc8-df84-4e7b-808e-a175523f0112
+    Meshes/nucleus_mesh1: !<reference> f5d9e96c-9347-4edb-b274-ee651d5ce533
+    Meshes/ribosomes_er_mesh: !<reference> adb4e020-7b54-40f3-8af9-b433ec4cb2df
+    Meshes/ribosomes_free_mesh: !<reference> b0c0ad5a-40e0-4f7e-bb76-8faee01fa81b
+    Meshes/vesicles_mesh: !<reference> 8a39a898-77d9-48c0-8005-b7283d5978bd
+    Scene: !<reference> fc999bc1-8bbb-4e68-a513-b533f953cdc9
+    a40bea6350ad099f: !<reference> f56ce76f-19a9-433d-a87f-aa16300bccbb
+    ad2c2e6554df44ce: !<reference> 51c8f8ae-a794-4332-b83e-a100daddb186
+    c22092dce66db18e: !<reference> a4fcc71b-5389-4499-b1cb-6f0e090de219
+    c7553f6e32f11e32: !<reference> 19b04a4f-fe3c-4d03-a1da-536044df576b
+    c86dcf8a47f4b04c: !<reference> a20a2a97-2fa3-4a89-a9d3-c677a4649c2b
+    d127a88646df01cf: !<reference> 0f7ec3c4-49db-49b2-9517-40ef9f8281de
+    d57186694cca3a2d: !<reference> 9177bea6-138e-4188-9b24-66a5f3fa6364
+    e25a788d110fd9b6: !<reference> 2a79dd54-c4ac-4e59-b4d7-8ed2279e542f
+    e3afcf5ff919225e: !<reference> 6e240c8f-7396-49c1-85cd-3874e95aa4ed
+    e7c6ca516bb6489f: !<reference> de3a5bba-d0dd-4c3e-9ea6-1066b6795b8e
+    f109163ce262f7e9: !<reference> 9168bc3e-ab1b-452e-8cb3-c665ee72a9fc
+    f2e6a388ac3019a6: !<reference> cb9fc108-2044-4f1d-8df8-1627b33e9d22
+    f49d2a6033e14fec: !<reference> f2c559c4-e3b5-442e-97ea-1fd13d3128e3
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> fc999bc1-8bbb-4e68-a513-b533f953cdc9
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> de897983-b489-4306-a925-7895a903f0f0
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/075d85a0-ddc4-4ec4-4c2d-ec6547f4e619>
+  PrefabRemaps:
+    []
+  Name: animal_cell
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> f2c559c4-e3b5-442e-6815-e02ec2ced71c
+    - !<own> 9168bc3e-ab1b-452e-734c-399a118d5603
+    - !<own> 16776dc7-a2bc-4c50-48e8-c3a9e705ab8e
+    - !<own> 51c8f8ae-a794-4332-47c1-5eff25224e79
+    - !<own> d6a6b914-d271-491e-485e-58ac88e4c808
+    - !<own> f3cdc47f-70e3-4922-66cb-4b62312d17ed
+    - !<own> be8700fd-7430-445b-5216-153f92176dbc
+    - !<own> d9aa8b17-a11b-4d95-4c5f-a3b0431ed6c8
+    - !<own> ab34f0ad-7993-42be-545f-de0c21ea3b91
+    - !<own> a20a2a97-2fa3-4a89-562c-39885b9b63d4
+    - !<own> 689923ce-eacb-459c-7b67-2846c1de1630
+    - !<own> a4fcc71b-5389-4499-4e34-90f1f6f21de6
+    - !<own> df42257f-8dec-4c52-655b-64b79dd26202
+  Components:
+    []
+- !<RenderMeshVisual/08dd97c6-28bf-4428-6f94-c70383d27fdc>
+  PrefabRemaps:
+    []
+  Name: mitochondrion_04_mesh
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> d551a98e-6e42-46b5-aeea-7f5762eb8c90
+  Mesh: !<reference> b6b1649c-63b8-4865-aa04-601e78dcd360
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/0f7ec3c4-49db-49b2-6ae8-bf10607d7e21>
+  PrefabRemaps:
+    []
+  Name: nucleolus_mesh
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 7c77b065-8672-480f-8df7-070274bf766b
+  Mesh: !<reference> 947cb36f-729f-484f-b60a-23a8d36bad13
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/16776dc7-a2bc-4c50-48e8-c3a9e705ab8e>
+  PrefabRemaps:
+    []
+  Name: er
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.119505, y: 0.197189, z: -0.792670}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> f9adc635-8c52-40a4-5b00-464f5c3d9331
+  Components:
+    - !<own> a3d89b73-bcd0-4798-5d96-4f7824a9b498
+    - !<own> f56ce76f-19a9-433d-5780-55e9cff43344
+- !<RenderMeshVisual/19b04a4f-fe3c-4d03-5e25-ac9fbb20a894>
+  PrefabRemaps:
+    []
+  Name: mitochondrion_01_mesh
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> ed170790-acb0-4b93-969d-c3a97cd8dd18
+  Mesh: !<reference> 83de418c-bf62-4aa4-9501-1e7f1aa2d33b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/1a3c46eb-4455-4eae-5715-0a5ca6bf7dfa>
+  PrefabRemaps:
+    []
+  Name: animal-cell-preview
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 70d78994-8e80-412a-78f8-329d4539e43a
+  Components:
+    []
+- !<RenderMeshVisual/2a79dd54-c4ac-4e59-4b28-712dd861abd0>
+  PrefabRemaps:
+    []
+  Name: golgi_mesh
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 8275354a-2fb5-43e7-933e-6e088db4d2ba
+  Mesh: !<reference> acc64d21-0e7f-4417-afa8-12dda0d6eca9
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/3d7ea56a-7d9c-4117-4bec-7b10b19bfea7>
+  PrefabRemaps:
+    []
+  Name: nucleus_mesh
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 8dca22fa-59fa-4482-9c96-64b3408f400c
+  Mesh: !<reference> 53bb0dc8-df84-4e7b-808e-a175523f0112
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/42434918-3cdf-4be7-73ce-5454ba96d21b>
+  PrefabRemaps:
+    []
+  Name: Animal Cell
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 075d85a0-ddc4-4ec4-4c2d-ec6547f4e619
+  Components:
+    []
+- !<RenderMeshVisual/46eefd0f-8e81-4251-68a8-88718f739e0c>
+  PrefabRemaps:
+    []
+  Name: vesicles_mesh
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 21a1f4be-5244-4cb1-8f0a-2e4299631c2a
+  Mesh: !<reference> 8a39a898-77d9-48c0-8005-b7283d5978bd
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/51c8f8ae-a794-4332-47c1-5eff25224e79>
+  PrefabRemaps:
+    []
+  Name: fibers
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.004327, y: -0.501751, z: -0.056671}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> de3a5bba-d0dd-4c3e-6159-ef994986a471
+- !<RenderMeshVisual/654e237d-91a7-4d6c-4f2b-d8bc61773e62>
+  PrefabRemaps:
+    []
+  Name: cytoplasm_mesh
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 67579805-cc32-453f-b9e2-8d653677e917
+  Mesh: !<reference> f4d02ed8-2fa6-43aa-87f9-7468a2dba799
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/6584a4ad-0524-45a7-6e58-a706ab8f6090>
+  PrefabRemaps:
+    []
+  Name: mitochondrion_01_mesh
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> d551a98e-6e42-46b5-aeea-7f5762eb8c90
+  Mesh: !<reference> fc489adc-b9bd-49eb-8e40-1521b11466ab
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/689923ce-eacb-459c-7b67-2846c1de1630>
+  PrefabRemaps:
+    []
+  Name: nucleus
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.250000, y: 0.525751, z: -0.800000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d452afd3-f87e-456d-5efd-bd6de3b0b700
+  Components:
+    - !<own> 3d7ea56a-7d9c-4117-4bec-7b10b19bfea7
+    - !<own> cb9fc108-2044-4f1d-7207-e9d84cc162dd
+- !<RenderMeshVisual/6e240c8f-7396-49c1-7a32-c78b16a55b12>
+  PrefabRemaps:
+    []
+  Name: centrioles_mesh
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> e899e05b-9b2e-4e69-b2ed-b1708130600f
+  Mesh: !<reference> d62903a9-a8b4-43c5-97fa-c429b40bd1ed
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/70d78994-8e80-412a-78f8-329d4539e43a>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 42434918-3cdf-4be7-73ce-5454ba96d21b
+  Components:
+    []
+- !<SceneObject/9168bc3e-ab1b-452e-734c-399a118d5603>
+  PrefabRemaps:
+    []
+  Name: cytoplasm
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: -0.479916, z: -0.114350}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 654e237d-91a7-4d6c-4f2b-d8bc61773e62
+- !<RenderMeshVisual/9177bea6-138e-4188-64db-995a0c059c9b>
+  PrefabRemaps:
+    []
+  Name: membrane_mesh
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 702daae3-5894-46cb-87c1-14b8e62cc221
+  Mesh: !<reference> b52f5452-e5f5-4936-a568-cbd5ccb46a3e
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/94fb40e0-ad8c-4e2c-63a8-bd7031503165>
+  PrefabRemaps:
+    []
+  Name: mitochondrion_02_mesh
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> ed170790-acb0-4b93-969d-c3a97cd8dd18
+  Mesh: !<reference> 70a974c9-fc43-4309-beec-bab6506a0c55
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/9f3b453e-8014-481f-5335-626f31b4c1bd>
+  PrefabRemaps:
+    []
+  Name: mitochondrion_03_mesh
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> ed170790-acb0-4b93-969d-c3a97cd8dd18
+  Mesh: !<reference> bfb5d12b-43a3-454f-8c2b-f135e45370e0
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/a20a2a97-2fa3-4a89-562c-39885b9b63d4>
+  PrefabRemaps:
+    []
+  Name: mitochondrion_04
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.100000, y: -0.064822, z: 1.900000}
+    Rotation: {x: 0.000000, y: 11.459157, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> b1f9a4a1-ea2f-411b-5b3b-7bce06878647
+    - !<own> 08dd97c6-28bf-4428-6f94-c70383d27fdc
+- !<RenderMeshVisual/a3d89b73-bcd0-4798-5d96-4f7824a9b498>
+  PrefabRemaps:
+    []
+  Name: er_mesh
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 85a88de8-e888-4d5a-86e5-cf74cb4a9ca0
+  Mesh: !<reference> 2cf5ee13-09f3-4c9c-af3e-e71b63ebe4b1
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/a4fcc71b-5389-4499-4e34-90f1f6f21de6>
+  PrefabRemaps:
+    []
+  Name: ribosomes_free
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.384424, y: -0.372223, z: 0.189318}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> e216f979-9bd8-4fe0-6030-52f95a8f618d
+- !<SceneObject/ab34f0ad-7993-42be-545f-de0c21ea3b91>
+  PrefabRemaps:
+    []
+  Name: mitochondrion_03
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.450000, y: 0.065178, z: 1.320000}
+    Rotation: {x: 0.000000, y: -28.647894, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 9f3b453e-8014-481f-5335-626f31b4c1bd
+    - !<own> c14a3cdf-9414-4940-6f48-2c67d71d0f74
+- !<RenderMeshVisual/b1f9a4a1-ea2f-411b-5b3b-7bce06878647>
+  PrefabRemaps:
+    []
+  Name: mitochondrion_04_mesh
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> ed170790-acb0-4b93-969d-c3a97cd8dd18
+  Mesh: !<reference> 83c52258-8d70-4ef1-8719-8993d92fb61f
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/be8700fd-7430-445b-5216-153f92176dbc>
+  PrefabRemaps:
+    []
+  Name: mitochondrion_01
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -1.850000, y: 0.085178, z: -1.050000}
+    Rotation: {x: 0.000000, y: 22.918314, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 19b04a4f-fe3c-4d03-5e25-ac9fbb20a894
+    - !<own> 6584a4ad-0524-45a7-6e58-a706ab8f6090
+- !<RenderMeshVisual/c14a3cdf-9414-4940-6f48-2c67d71d0f74>
+  PrefabRemaps:
+    []
+  Name: mitochondrion_03_mesh
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> d551a98e-6e42-46b5-aeea-7f5762eb8c90
+  Mesh: !<reference> b8d20931-c805-4b51-9e3b-bfde8aad8656
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/cb9fc108-2044-4f1d-7207-e9d84cc162dd>
+  PrefabRemaps:
+    []
+  Name: nucleus_mesh
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 7c77b065-8672-480f-8df7-070274bf766b
+  Mesh: !<reference> f5d9e96c-9347-4edb-b274-ee651d5ce533
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/d0f6726a-9c50-4c03-5180-fc355a51f995>
+  PrefabRemaps:
+    []
+  Name: ribosomes_er_mesh
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 9fa253c7-6c62-405a-b5e0-9278d753b634
+  Mesh: !<reference> adb4e020-7b54-40f3-8af9-b433ec4cb2df
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/d452afd3-f87e-456d-5efd-bd6de3b0b700>
+  PrefabRemaps:
+    []
+  Name: nucleolus
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.094249, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 0f7ec3c4-49db-49b2-6ae8-bf10607d7e21
+- !<SceneObject/d6a6b914-d271-491e-485e-58ac88e4c808>
+  PrefabRemaps:
+    []
+  Name: golgi
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -1.286443, y: 0.351540, z: 0.687918}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 2a79dd54-c4ac-4e59-4b28-712dd861abd0
+- !<SceneObject/d9aa8b17-a11b-4d95-4c5f-a3b0431ed6c8>
+  PrefabRemaps:
+    []
+  Name: mitochondrion_02
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 1.980000, y: 0.085178, z: -0.450000}
+    Rotation: {x: 0.000000, y: 63.025368, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 94fb40e0-ad8c-4e2c-63a8-bd7031503165
+    - !<own> d9ca21c4-7cef-4de3-65f4-ce9971b0a251
+- !<RenderMeshVisual/d9ca21c4-7cef-4de3-65f4-ce9971b0a251>
+  PrefabRemaps:
+    []
+  Name: mitochondrion_02_mesh
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> d551a98e-6e42-46b5-aeea-7f5762eb8c90
+  Mesh: !<reference> fed30ed2-29c8-4d81-b291-129f9e1bb4b4
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/de3a5bba-d0dd-4c3e-6159-ef994986a471>
+  PrefabRemaps:
+    []
+  Name: fibers_mesh
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> aa2c8672-2f60-49b3-b7ac-4a6f4cff280c
+  Mesh: !<reference> 9feea288-c79c-493c-be2e-e4614a09d7db
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/de897983-b489-4306-a925-7895a903f0f0>
+  Prototype: !<ObjectOwner/4324f989-ed4e-4ff3-92ae-949ec87ca250>
+    PackagePath: ""
+    objects:
+      - !<own> 1a3c46eb-4455-4eae-5715-0a5ca6bf7dfa
+- !<SceneObject/df42257f-8dec-4c52-655b-64b79dd26202>
+  PrefabRemaps:
+    []
+  Name: vesicles
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -0.519303, y: -0.409999, z: -0.017223}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 46eefd0f-8e81-4251-68a8-88718f739e0c
+- !<RenderMeshVisual/e216f979-9bd8-4fe0-6030-52f95a8f618d>
+  PrefabRemaps:
+    []
+  Name: ribosomes_free_mesh
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 9fa253c7-6c62-405a-b5e0-9278d753b634
+  Mesh: !<reference> b0c0ad5a-40e0-4f7e-bb76-8faee01fa81b
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/f2c559c4-e3b5-442e-6815-e02ec2ced71c>
+  PrefabRemaps:
+    []
+  Name: centrioles
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.353229, y: 0.112215, z: 0.868119}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 6e240c8f-7396-49c1-7a32-c78b16a55b12
+- !<SceneObject/f3cdc47f-70e3-4922-66cb-4b62312d17ed>
+  PrefabRemaps:
+    []
+  Name: membrane
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: -0.542431, z: -0.110461}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 9177bea6-138e-4188-64db-995a0c059c9b
+- !<RenderMeshVisual/f56ce76f-19a9-433d-5780-55e9cff43344>
+  PrefabRemaps:
+    []
+  Name: er_mesh
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 8275354a-2fb5-43e7-933e-6e088db4d2ba
+  Mesh: !<reference> adecaf94-b29a-49a2-b556-77931fff9548
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/f9adc635-8c52-40a4-5b00-464f5c3d9331>
+  PrefabRemaps:
+    []
+  Name: ribosomes_er
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.466204, y: 0.049176, z: 0.071448}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> d0f6726a-9c50-4c03-5180-fc355a51f995

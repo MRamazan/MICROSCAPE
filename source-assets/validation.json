@@ -1,0 +1,575 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "blender_version": "5.3.0",
+  "source_blend": {
+    "bytes": 5697917,
+    "scene_objects": 15,
+    "mesh_objects": 11,
+    "triangles": 403244,
+    "materials": 12,
+    "triangle_breakdown": {
+      "membrane": 75280,
+      "cytoplasm": 4224,
+      "nucleus": 25728,
+      "nucleolus": 440,
+      "er": 71088,
+      "ribosomes": 40788,
+      "golgi": 54424,
+      "mitochondria": 59392,
+      "fibers": 57600,
+      "vesicles": 13992,
+      "centrioles": 288
+    },
+    "category_materials": {
+      "membrane": [
+        "Lavender membrane"
+      ],
+      "cytoplasm": [
+        "Blue cytoplasm"
+      ],
+      "nucleus": [
+        "Deep violet nucleolus",
+        "Violet nucleus"
+      ],
+      "nucleolus": [
+        "Deep violet nucleolus"
+      ],
+      "er": [
+        "Purple endoplasmic reticulum",
+        "Rose Golgi apparatus"
+      ],
+      "ribosomes": [
+        "Pale ribosomes"
+      ],
+      "golgi": [
+        "Rose Golgi apparatus"
+      ],
+      "mitochondria": [
+        "Coral mitochondria",
+        "Peach cristae"
+      ],
+      "fibers": [
+        "Powder blue cytoskeleton"
+      ],
+      "vesicles": [
+        "Golden vesicles"
+      ],
+      "centrioles": [
+        "Ochre centrioles"
+      ]
+    },
+    "bounds_blender": {
+      "min": [
+        -3.4031660556793213,
+        -2.799393653869629,
+        -1.1498136520385742
+      ],
+      "max": [
+        3.403165817260742,
+        3.0360798835754395,
+        1.0049999952316284
+      ]
+    }
+  },
+  "source_glb": {
+    "bytes": 9780956,
+    "triangles": 403244,
+    "accessor_vertices": 230140,
+    "mesh_nodes": 11,
+    "nodes": 11,
+    "material_primitives": 14,
+    "materials": 12,
+    "extensions_used": [],
+    "textures": 0
+  },
+  "prepared_blend": {
+    "bytes": 1066087,
+    "vertices": 41300,
+    "mesh_objects": 15,
+    "scene_objects": 16,
+    "triangles": 79942,
+    "materials": 12,
+    "bounds_blender": {
+      "min": [
+        -3.39866304397583,
+        -2.797450542449951,
+        -1.1498136520385742
+      ],
+      "max": [
+        3.39866304397583,
+        3.0360798835754395,
+        1.0049999952316284
+      ]
+    }
+  },
+  "hero_glb": {
+    "bytes": 1424936,
+    "triangles": 79942,
+    "accessor_vertices": 41300,
+    "mesh_nodes": 15,
+    "nodes": 16,
+    "material_primitives": 21,
+    "materials": 12,
+    "extensions_used": [],
+    "textures": 0
+  },
+  "preview_glb": {
+    "bytes": 500580,
+    "triangles": 27150,
+    "accessor_vertices": 14390,
+    "mesh_nodes": 15,
+    "nodes": 16,
+    "material_primitives": 21,
+    "materials": 12,
+    "extensions_used": [],
+    "textures": 0
+  },
+  "hero_instance_triangles": {
+    "membrane": 12076,
+    "cytoplasm": 2086,
+    "nucleus": 8624,
+    "nucleolus": 840,
+    "er": 17208,
+    "golgi": 8532,
+    "fibers": 7344,
+    "vesicles": 3360,
+    "centrioles": 288,
+    "ribosomes_free": 1920,
+    "ribosomes_er": 3024,
+    "mitochondrion_01": 3660,
+    "mitochondrion_02": 3660,
+    "mitochondrion_03": 3660,
+    "mitochondrion_04": 3660
+  },
+  "verified_category_ids": [
+    "centrioles",
+    "cytoplasm",
+    "er",
+    "fibers",
+    "golgi",
+    "membrane",
+    "mitochondria",
+    "nucleolus",
+    "nucleus",
+    "ribosomes",
+    "vesicles"
+  ],
+  "mitochondria_component_checks": {
+    "mitochondrion_01": {
+      "envelope_islands": 1,
+      "rim_and_crista_islands": 8,
+      "expected_crista_folds": 7,
+      "materials_verified": true
+    },
+    "mitochondrion_02": {
+      "envelope_islands": 1,
+      "rim_and_crista_islands": 8,
+      "expected_crista_folds": 7,
+      "materials_verified": true
+    },
+    "mitochondrion_03": {
+      "envelope_islands": 1,
+      "rim_and_crista_islands": 8,
+      "expected_crista_folds": 7,
+      "materials_verified": true
+    },
+    "mitochondrion_04": {
+      "envelope_islands": 1,
+      "rim_and_crista_islands": 8,
+      "expected_crista_folds": 7,
+      "materials_verified": true
+    }
+  },
+  "centriole_tube_islands": 18,
+  "category_material_bindings_and_exact_source_base_colors_verified": true,
+  "mesh_bounds_verified_against_gltf_accessors": true,
+  "node_names_extras_and_hierarchy_verified": true,
+  "hero_blend_vs_glb_reimport_pose_max_abs_error": 5.960464477539063e-08,
+  "glb_reimport_and_manipulation": {
+    "hero": {
+      "centrioles": {
+        "reparented_to_inspection_anchor": true,
+        "modified_world_transforms": [
+          "centrioles"
+        ],
+        "unrelated_transforms_unchanged": true,
+        "descendant_relative_transforms_unchanged": true,
+        "restored_objects_world_max_abs_error": 3.725290298461914e-08,
+        "restored_objects_local_max_abs_error": 3.725290298461914e-08
+      },
+      "er": {
+        "reparented_to_inspection_anchor": true,
+        "modified_world_transforms": [
+          "er",
+          "ribosomes_er"
+        ],
+        "unrelated_transforms_unchanged": true,
+        "descendant_relative_transforms_unchanged": true,
+        "restored_objects_world_max_abs_error": 3.725290298461914e-08,
+        "restored_objects_local_max_abs_error": 3.725290298461914e-08
+      },
+      "ribosomes_er": {
+        "reparented_to_inspection_anchor": false,
+        "modified_world_transforms": [
+          "ribosomes_er"
+        ],
+        "unrelated_transforms_unchanged": true,
+        "descendant_relative_transforms_unchanged": true,
+        "restored_objects_world_max_abs_error": 3.725290298461914e-08,
+        "restored_objects_local_max_abs_error": 3.725290298461914e-08
+      },
+      "fibers": {
+        "reparented_to_inspection_anchor": false,
+        "modified_world_transforms": [
+          "fibers"
+        ],
+        "unrelated_transforms_unchanged": true,
+        "descendant_relative_transforms_unchanged": true,
+        "restored_objects_world_max_abs_error": 3.725290298461914e-08,
+        "restored_objects_local_max_abs_error": 3.725290298461914e-08
+      },
+      "golgi": {
+        "reparented_to_inspection_anchor": true,
+        "modified_world_transforms": [
+          "golgi"
+        ],
+        "unrelated_transforms_unchanged": true,
+        "descendant_relative_transforms_unchanged": true,
+        "restored_objects_world_max_abs_error": 3.725290298461914e-08,
+        "restored_objects_local_max_abs_error": 3.725290298461914e-08
+      },
+      "membrane": {
+        "reparented_to_inspection_anchor": true,
+        "modified_world_transforms": [
+          "membrane"
+        ],
+        "unrelated_transforms_unchanged": true,
+        "descendant_relative_transforms_unchanged": true,
+        "restored_objects_world_max_abs_error": 3.725290298461914e-08,
+        "restored_objects_local_max_abs_error": 3.725290298461914e-08
+      },
+      "mitochondrion_01": {
+        "reparented_to_inspection_anchor": true,
+        "modified_world_transforms": [
+          "mitochondrion_01"
+        ],
+        "unrelated_transforms_unchanged": true,
+        "descendant_relative_transforms_unchanged": true,
+        "restored_objects_world_max_abs_error": 4.470348358154297e-08,
+        "restored_objects_local_max_abs_error": 4.470348358154297e-08
+      },
+      "mitochondrion_02": {
+        "reparented_to_inspection_anchor": true,
+        "modified_world_transforms": [
+          "mitochondrion_02"
+        ],
+        "unrelated_transforms_unchanged": true,
+        "descendant_relative_transforms_unchanged": true,
+        "restored_objects_world_max_abs_error": 4.470348358154297e-08,
+        "restored_objects_local_max_abs_error": 4.470348358154297e-08
+      },
+      "mitochondrion_03": {
+        "reparented_to_inspection_anchor": true,
+        "modified_world_transforms": [
+          "mitochondrion_03"
+        ],
+        "unrelated_transforms_unchanged": true,
+        "descendant_relative_transforms_unchanged": true,
+        "restored_objects_world_max_abs_error": 5.960464477539063e-08,
+        "restored_objects_local_max_abs_error": 5.960464477539063e-08
+      },
+      "mitochondrion_04": {
+        "reparented_to_inspection_anchor": true,
+        "modified_world_transforms": [
+          "mitochondrion_04"
+        ],
+        "unrelated_transforms_unchanged": true,
+        "descendant_relative_transforms_unchanged": true,
+        "restored_objects_world_max_abs_error": 8.195638656616211e-08,
+        "restored_objects_local_max_abs_error": 8.195638656616211e-08
+      },
+      "nucleus": {
+        "reparented_to_inspection_anchor": true,
+        "modified_world_transforms": [
+          "nucleolus",
+          "nucleus"
+        ],
+        "unrelated_transforms_unchanged": true,
+        "descendant_relative_transforms_unchanged": true,
+        "restored_objects_world_max_abs_error": 8.195638656616211e-08,
+        "restored_objects_local_max_abs_error": 8.195638656616211e-08
+      },
+      "nucleolus": {
+        "reparented_to_inspection_anchor": false,
+        "modified_world_transforms": [
+          "nucleolus"
+        ],
+        "unrelated_transforms_unchanged": true,
+        "descendant_relative_transforms_unchanged": true,
+        "restored_objects_world_max_abs_error": 8.195638656616211e-08,
+        "restored_objects_local_max_abs_error": 8.195638656616211e-08
+      },
+      "ribosomes_free": {
+        "reparented_to_inspection_anchor": false,
+        "modified_world_transforms": [
+          "ribosomes_free"
+        ],
+        "unrelated_transforms_unchanged": true,
+        "descendant_relative_transforms_unchanged": true,
+        "restored_objects_world_max_abs_error": 8.195638656616211e-08,
+        "restored_objects_local_max_abs_error": 8.195638656616211e-08
+      },
+      "vesicles": {
+        "reparented_to_inspection_anchor": false,
+        "modified_world_transforms": [
+          "vesicles"
+        ],
+        "unrelated_transforms_unchanged": true,
+        "descendant_relative_transforms_unchanged": true,
+        "restored_objects_world_max_abs_error": 8.195638656616211e-08,
+        "restored_objects_local_max_abs_error": 8.195638656616211e-08
+      }
+    },
+    "preview": {
+      "centrioles": {
+        "reparented_to_inspection_anchor": true,
+        "modified_world_transforms": [
+          "centrioles"
+        ],
+        "unrelated_transforms_unchanged": true,
+        "descendant_relative_transforms_unchanged": true,
+        "restored_objects_world_max_abs_error": 3.725290298461914e-08,
+        "restored_objects_local_max_abs_error": 3.725290298461914e-08
+      },
+      "er": {
+        "reparented_to_inspection_anchor": true,
+        "modified_world_transforms": [
+          "er",
+          "ribosomes_er"
+        ],
+        "unrelated_transforms_unchanged": true,
+        "descendant_relative_transforms_unchanged": true,
+        "restored_objects_world_max_abs_error": 3.725290298461914e-08,
+        "restored_objects_local_max_abs_error": 3.725290298461914e-08
+      },
+      "ribosomes_er": {
+        "reparented_to_inspection_anchor": false,
+        "modified_world_transforms": [
+          "ribosomes_er"
+        ],
+        "unrelated_transforms_unchanged": true,
+        "descendant_relative_transforms_unchanged": true,
+        "restored_objects_world_max_abs_error": 3.725290298461914e-08,
+        "restored_objects_local_max_abs_error": 3.725290298461914e-08
+      },
+      "fibers": {
+        "reparented_to_inspection_anchor": false,
+        "modified_world_transforms": [
+          "fibers"
+        ],
+        "unrelated_transforms_unchanged": true,
+        "descendant_relative_transforms_unchanged": true,
+        "restored_objects_world_max_abs_error": 3.725290298461914e-08,
+        "restored_objects_local_max_abs_error": 3.725290298461914e-08
+      },
+      "golgi": {
+        "reparented_to_inspection_anchor": true,
+        "modified_world_transforms": [
+          "golgi"
+        ],
+        "unrelated_transforms_unchanged": true,
+        "descendant_relative_transforms_unchanged": true,
+        "restored_objects_world_max_abs_error": 3.725290298461914e-08,
+        "restored_objects_local_max_abs_error": 3.725290298461914e-08
+      },
+      "membrane": {
+        "reparented_to_inspection_anchor": true,
+        "modified_world_transforms": [
+          "membrane"
+        ],
+        "unrelated_transforms_unchanged": true,
+        "descendant_relative_transforms_unchanged": true,
+        "restored_objects_world_max_abs_error": 3.725290298461914e-08,
+        "restored_objects_local_max_abs_error": 3.725290298461914e-08
+      },
+      "mitochondrion_01": {
+        "reparented_to_inspection_anchor": true,
+        "modified_world_transforms": [
+          "mitochondrion_01"
+        ],
+        "unrelated_transforms_unchanged": true,
+        "descendant_relative_transforms_unchanged": true,
+        "restored_objects_world_max_abs_error": 4.470348358154297e-08,
+        "restored_objects_local_max_abs_error": 4.470348358154297e-08
+      },
+      "mitochondrion_02": {
+        "reparented_to_inspection_anchor": true,
+        "modified_world_transforms": [
+          "mitochondrion_02"
+        ],
+        "unrelated_transforms_unchanged": true,
+        "descendant_relative_transforms_unchanged": true,
+        "restored_objects_world_max_abs_error": 4.470348358154297e-08,
+        "restored_objects_local_max_abs_error": 4.470348358154297e-08
+      },
+      "mitochondrion_03": {
+        "reparented_to_inspection_anchor": true,
+        "modified_world_transforms": [
+          "mitochondrion_03"
+        ],
+        "unrelated_transforms_unchanged": true,
+        "descendant_relative_transforms_unchanged": true,
+        "restored_objects_world_max_abs_error": 5.960464477539063e-08,
+        "restored_objects_local_max_abs_error": 5.960464477539063e-08
+      },
+      "mitochondrion_04": {
+        "reparented_to_inspection_anchor": true,
+        "modified_world_transforms": [
+          "mitochondrion_04"
+        ],
+        "unrelated_transforms_unchanged": true,
+        "descendant_relative_transforms_unchanged": true,
+        "restored_objects_world_max_abs_error": 8.195638656616211e-08,
+        "restored_objects_local_max_abs_error": 8.195638656616211e-08
+      },
+      "nucleus": {
+        "reparented_to_inspection_anchor": true,
+        "modified_world_transforms": [
+          "nucleolus",
+          "nucleus"
+        ],
+        "unrelated_transforms_unchanged": true,
+        "descendant_relative_transforms_unchanged": true,
+        "restored_objects_world_max_abs_error": 8.195638656616211e-08,
+        "restored_objects_local_max_abs_error": 8.195638656616211e-08
+      },
+      "nucleolus": {
+        "reparented_to_inspection_anchor": false,
+        "modified_world_transforms": [
+          "nucleolus"
+        ],
+        "unrelated_transforms_unchanged": true,
+        "descendant_relative_transforms_unchanged": true,
+        "restored_objects_world_max_abs_error": 8.195638656616211e-08,
+        "restored_objects_local_max_abs_error": 8.195638656616211e-08
+      },
+      "ribosomes_free": {
+        "reparented_to_inspection_anchor": false,
+        "modified_world_transforms": [
+          "ribosomes_free"
+        ],
+        "unrelated_transforms_unchanged": true,
+        "descendant_relative_transforms_unchanged": true,
+        "restored_objects_world_max_abs_error": 8.195638656616211e-08,
+        "restored_objects_local_max_abs_error": 8.195638656616211e-08
+      },
+      "vesicles": {
+        "reparented_to_inspection_anchor": false,
+        "modified_world_transforms": [
+          "vesicles"
+        ],
+        "unrelated_transforms_unchanged": true,
+        "descendant_relative_transforms_unchanged": true,
+        "restored_objects_world_max_abs_error": 8.195638656616211e-08,
+        "restored_objects_local_max_abs_error": 8.195638656616211e-08
+      }
+    }
+  },
+  "isolated_material_override_verified": {
+    "hero": true,
+    "preview": true
+  },
+  "preservation": {
+    "files_checked": 223,
+    "changed": [],
+    "missing": [],
+    "added_outside_delivery": []
+  },
+  "engine_validation_scope": "Blender and GLB only",
+  "geometry_checks_passed": true,
+  "render_validation": {
+    "decoded_full_resolution_images": 10,
+    "images": [
+      {
+        "file": "renders/before-front.png",
+        "width": 1600,
+        "height": 1200,
+        "sha256": "07a004709bdaab9066fbc3d9de958d47457ef010301cba52429aea8ad2f54d95"
+      },
+      {
+        "file": "renders/after-front.png",
+        "width": 1600,
+        "height": 1200,
+        "sha256": "bc6054ebc88d6eddfc764620a01a38c34a485beed426824782cdee009f0a8067"
+      },
+      {
+        "file": "renders/before-top.png",
+        "width": 1600,
+        "height": 1200,
+        "sha256": "f45e326213458f7c89f29cc14680b3cf04318141798e25b50cabf47d1995aaeb"
+      },
+      {
+        "file": "renders/after-top.png",
+        "width": 1600,
+        "height": 1200,
+        "sha256": "71401edad713848c52e77ec7d384412a87d35baa95eee8077c96665093ca8f23"
+      },
+      {
+        "file": "renders/before-side.png",
+        "width": 1600,
+        "height": 1200,
+        "sha256": "1e742848cc603a97b1c391aa261ef767e520daa203d95c16e5dcf4f77cd4ef53"
+      },
+      {
+        "file": "renders/after-side.png",
+        "width": 1600,
+        "height": 1200,
+        "sha256": "acd6e5ca88115a2fd70ee57aeee42f67384b70a596fb658e9dcb5b92b2dd5097"
+      },
+      {
+        "file": "renders/before-three-quarter.png",
+        "width": 1600,
+        "height": 1200,
+        "sha256": "fc8c5d23a3bb14af63ac7a9d1cd0aa66098746782c424effc3884c5d14c74c3f"
+      },
+      {
+        "file": "renders/after-three-quarter.png",
+        "width": 1600,
+        "height": 1200,
+        "sha256": "7728a866cce53e944549e76e862740a361bbb841887730639155e5cdb3f71632"
+      },
+      {
+        "file": "renders/mitochondria-close-up.png",
+        "width": 1600,
+        "height": 1200,
+        "sha256": "fc2fd81f3d417fae4d261f7b1696660c6968ca4138b1b3cb7b5f0dbe752c844c"
+      },
+      {
+        "file": "renders/mitochondrion-extracted.png",
+        "width": 1600,
+        "height": 1200,
+        "sha256": "820f7aa5aac0478d47cde5ec817c98fa8a3fdc26613945653c71dcdc233e7078"
+      }
+    ],
+    "comparison_sheet": "renders/comparison.png",
+    "comparison_layout": "Original left and hero right. Front, top, side, three-quarter from top to bottom.",
+    "approximate_foreground_iou": {
+      "front": 0.9923227234128525,
+      "top": 0.9977598806890773,
+      "side": 0.9926300015849459,
+      "three-quarter": 0.9950649793253652
+    },
+    "approximate_foreground_iou_method": "RGB difference from fixed studio background; includes changed surface detail and shading."
+  },
+  "metadata_validation": {
+    "specimens": 1,
+    "anatomy_types": 11,
+    "instances": 15,
+    "selectable": 14,
+    "extractable": 9,
+    "resolved_ids_and_references": true,
+    "original_mit_license_exact_match": true
+  },
+  "complete": true
+}
